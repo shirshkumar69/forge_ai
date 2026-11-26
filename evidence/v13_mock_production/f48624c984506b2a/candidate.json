@@ -1,0 +1,32 @@
+{
+  "anchor": "src/click/globals.py:resolve_color_default",
+  "behavior": "Use optional fallback only without an active context and preserve existing default; explicit color overrides fallback.",
+  "evidence": {
+    "arguments": [
+      "color"
+    ],
+    "end_line": 67,
+    "excerpt": "def resolve_color_default(color: bool | None = None) -> bool | None:\n    \"\"\"Internal helper to get the default value of the color flag.  If a\n    value is passed it's returned unchanged, otherwise it's looked up from\n    the current context.\n    \"\"\"\n    if color is not None:\n        return color\n\n    ctx = get_current_context(silent=True)\n\n    if ctx is not None:\n        return ctx.color\n\n    return None",
+    "file_sha256": "80cf8d87a0383341c1fd2824685e4ce2770618c0c773f7e51d7bbdfe88781845",
+    "line": 54,
+    "path": "src/click/globals.py",
+    "signature": "color: bool | None=None",
+    "symbol": "resolve_color_default"
+  },
+  "family": "configuration",
+  "id": "f48624c984506b2a",
+  "identifier": "fallback_color",
+  "local_identifier_hits": 0,
+  "novelty_status": "LOCAL_LEXICAL_SCREEN_ONLY",
+  "origin": "model",
+  "score": 77,
+  "score_components": {
+    "anchor_verified": 30,
+    "behavior_specificity": 7,
+    "default_behavior_mentioned": 15,
+    "identifier_absent_locally": 25,
+    "negative_case_mentioned": 0
+  },
+  "title": "Explicit fallback color policy",
+  "validation_status": "UNVALIDATED"
+}

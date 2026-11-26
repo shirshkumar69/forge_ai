@@ -1,0 +1,9 @@
+test_archive_commit (test_intake.IntakeTests.test_archive_commit) ... ok
+test_archive_traversal_rejected (test_intake.IntakeTests.test_archive_traversal_rejected) ... ok
+test_inventory_manifest (test_intake.IntakeTests.test_inventory_manifest) ... ok
+test_junit (test_intake.IntakeTests.test_junit) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK

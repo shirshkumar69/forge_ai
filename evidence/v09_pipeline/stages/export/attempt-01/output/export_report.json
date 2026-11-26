@@ -1,0 +1,13 @@
+{
+  "blockers": [
+    "generalized_generation_verified",
+    "green_git_baseline",
+    "independent_upstream_provenance",
+    "official_harbor_matrix",
+    "semantic_upstream_novelty"
+  ],
+  "draft_count": 5,
+  "status": "DRAFTS_EXPORTED",
+  "submission_count": 0,
+  "submission_ready": false
+}

@@ -1,0 +1,15 @@
+.F.......                                                                [100%]
+=================================== FAILURES ===================================
+____________________________ test_limits[0-values1] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:318: in __init__
+    raise ValueError("completion_limit must be a non-negative integer or None")
+E   ValueError: completion_limit must be a non-negative integer or None
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_limits[0-values1] - ValueError: completion_limit must be a non-negative integer or None
+1 failed, 8 passed in 0.10s

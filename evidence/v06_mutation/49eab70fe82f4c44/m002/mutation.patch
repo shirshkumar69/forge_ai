@@ -1,0 +1,11 @@
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -528,7 +528,7 @@
+     formats: cabc.Sequence[str]
+ 
+     def __init__(self, formats: cabc.Sequence[str] | None = None, *, timezone_policy: str = "preserve"):
+-        if timezone_policy not in ("preserve", "utc", "reject_naive"):
++        if (timezone_policy in ("preserve", "utc", "reject_naive")):
+             raise ValueError("Unknown timezone_policy")
+         self.timezone_policy = timezone_policy
+         self.formats = formats or [

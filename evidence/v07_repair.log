@@ -1,0 +1,69 @@
+Configurable confirmation response vocabulary {'killed': 12, 'survived': 0, 'invalid': 0}
+Opt-in timezone handling for parsed dates {'killed': 8, 'survived': 0, 'invalid': 0}
+Bound completion suggestions {'killed': 11, 'survived': 1, 'invalid': 0}
+Assert acceptable exit codes in CLI tests {'killed': 12, 'survived': 0, 'invalid': 0}
+Support explicit command aliases {'killed': 12, 'survived': 0, 'invalid': 0}
+{
+  "status": "LOCAL_REPAIR_EVIDENCE_ONLY",
+  "official_harbor": false,
+  "inputs_unchanged": true,
+  "same_mutant_set": true,
+  "no_previous_kills_lost": true,
+  "accepted_repairs": 2,
+  "actions": [
+    {
+      "task": "41573c5230d649cf",
+      "title": "Configurable confirmation response vocabulary",
+      "mutant": "m004",
+      "status": "ACCEPTED_LOCAL",
+      "contract_clause": "uppercase the default token",
+      "test": "test_repair_affirmative_hint",
+      "gates": {
+        "all_baseline_tests_fail": true,
+        "all_oracle_tests_pass": true,
+        "target_mutant_killed": true
+      }
+    },
+    {
+      "task": "6925dd94c5b3a760",
+      "title": "Bound completion suggestions",
+      "mutant": "m010",
+      "status": "UNRESOLVED",
+      "reason": "No supported contract-derived repair rule; equivalence not established."
+    },
+    {
+      "task": "f824b1fb0a40b3e2",
+      "title": "Support explicit command aliases",
+      "mutant": "m004",
+      "status": "ACCEPTED_LOCAL",
+      "contract_clause": "Do not change groups without aliases",
+      "test": "test_repair_no_aliases",
+      "gates": {
+        "all_baseline_tests_fail": true,
+        "all_oracle_tests_pass": true,
+        "target_mutant_killed": true
+      }
+    }
+  ],
+  "feature_tests_before": 41,
+  "feature_tests_after": 43,
+  "before": {
+    "killed": 53,
+    "survived": 3,
+    "invalid": 0,
+    "generated": 56,
+    "mutation_score": 0.9464285714285714
+  },
+  "after": {
+    "killed": 55,
+    "survived": 1,
+    "invalid": 0,
+    "generated": 56,
+    "mutation_score": 0.9821428571428571
+  },
+  "limitations": [
+    "Authored repair rules for two known contract gaps, not general autonomous reasoning.",
+    "Unresolved mutants are retained in the denominator.",
+    "No official Harbor or regression rerun in repair stage."
+  ]
+}

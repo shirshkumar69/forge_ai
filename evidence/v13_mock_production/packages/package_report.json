@@ -1,0 +1,9 @@
+{
+  "base_commit_candidate": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "git_checkout_verified_locally": false,
+  "regression_failed": null,
+  "regression_green": false,
+  "source_unchanged": true,
+  "status": "MODEL_DRAFTS_ONLY",
+  "tasks": []
+}

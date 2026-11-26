@@ -1,0 +1,81 @@
+FFFFFFF                                                                  [100%]
+=================================== FAILURES ===================================
+________________________________ test_dispatch _________________________________
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:13: in test_dispatch
+    group=make({"d":"deploy"})
+          ^^^^^^^^^^^^^^^^^^^^
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+_______________________________ test_normalized ________________________________
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:21: in test_normalized
+    group=make({"d":"deploy"},context_settings={"token_normalize_func":str.lower})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+____________________________ test_invalid[aliases0] ____________________________
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+                                    ^^^^^^^^^^^^^
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+____________________________ test_invalid[aliases1] ____________________________
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+                                    ^^^^^^^^^^^^^
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+____________________________ test_invalid[aliases2] ____________________________
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+                                    ^^^^^^^^^^^^^
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+____________________________ test_invalid[aliases3] ____________________________
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+                                    ^^^^^^^^^^^^^
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+__________________________ test_registration_and_copy __________________________
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:31: in test_registration_and_copy
+    group=make(aliases)
+          ^^^^^^^^^^^^^
+/mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_dispatch - TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+FAILED ../../../mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_normalized - TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+FAILED ../../../mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases0] - TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+FAILED ../../../mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases1] - TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+FAILED ../../../mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases2] - TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+FAILED ../../../mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases3] - TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+FAILED ../../../mnt/data/forge_v04/FORGE_AI_v0.4/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_registration_and_copy - TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'
+7 failed in 0.27s

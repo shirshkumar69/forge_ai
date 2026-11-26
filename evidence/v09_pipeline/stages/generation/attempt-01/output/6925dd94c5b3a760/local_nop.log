@@ -1,0 +1,85 @@
+FFFFFFFFF                                                                [100%]
+=================================== FAILURES ===================================
+__________________________ test_limits[None-values0] ___________________________
+test_forge_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+____________________________ test_limits[0-values1] ____________________________
+test_forge_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+____________________________ test_limits[1-values2] ____________________________
+test_forge_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+____________________________ test_limits[8-values3] ____________________________
+test_forge_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+_______________________________ test_invalid[-1] _______________________________
+test_forge_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+                                    ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+______________________________ test_invalid[True] ______________________________
+test_forge_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+                                    ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+______________________________ test_invalid[1.5] _______________________________
+test_forge_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+                                    ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+_______________________________ test_invalid[2] ________________________________
+test_forge_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+                                    ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+________________________________ test_complete _________________________________
+test_forge_feature.py:22: in test_complete
+    comp=make(1)
+         ^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+=========================== short test summary info ============================
+FAILED test_forge_feature.py::test_limits[None-values0] - TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+FAILED test_forge_feature.py::test_limits[0-values1] - TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+FAILED test_forge_feature.py::test_limits[1-values2] - TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+FAILED test_forge_feature.py::test_limits[8-values3] - TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+FAILED test_forge_feature.py::test_invalid[-1] - TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+FAILED test_forge_feature.py::test_invalid[True] - TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+FAILED test_forge_feature.py::test_invalid[1.5] - TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+FAILED test_forge_feature.py::test_invalid[2] - TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+FAILED test_forge_feature.py::test_complete - TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'
+9 failed in 0.08s

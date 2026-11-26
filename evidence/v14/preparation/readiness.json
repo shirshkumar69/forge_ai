@@ -1,0 +1,8 @@
+{
+  "blocker": "Python, Git, Docker or Harbor preflight failed",
+  "model_api_called": false,
+  "official_harbor_validated": false,
+  "official_origin": "https://github.com/pallets/click.git",
+  "status": "BLOCKED",
+  "tag": "8.5.1"
+}

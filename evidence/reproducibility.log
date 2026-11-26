@@ -1,0 +1,1 @@
+PASS: all four discovery JSON files byte-identical across independent archive runs.

@@ -1,0 +1,43 @@
+FFFFF...                                                                 [100%]
+=================================== FAILURES ===================================
+___________________________ test_accept[0-allowed0] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py:13: in test_accept
+    result=CliRunner().invoke(cli,[str(code)],expected_exit_codes=allowed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:691: in invoke
+    raise ValueError("expected_exit_codes must contain integers")
+E   ValueError: expected_exit_codes must contain integers
+___________________________ test_accept[3-allowed1] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py:13: in test_accept
+    result=CliRunner().invoke(cli,[str(code)],expected_exit_codes=allowed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:691: in invoke
+    raise ValueError("expected_exit_codes must contain integers")
+E   ValueError: expected_exit_codes must contain integers
+___________________________ test_accept[2-<genexpr>] ___________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py:13: in test_accept
+    result=CliRunner().invoke(cli,[str(code)],expected_exit_codes=allowed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:691: in invoke
+    raise ValueError("expected_exit_codes must contain integers")
+E   ValueError: expected_exit_codes must contain integers
+_____________________________ test_accept[5-None] ______________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py:13: in test_accept
+    result=CliRunner().invoke(cli,[str(code)],expected_exit_codes=allowed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:691: in invoke
+    raise ValueError("expected_exit_codes must contain integers")
+E   ValueError: expected_exit_codes must contain integers
+_________________________________ test_reject __________________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py:20: in test_reject
+    CliRunner().invoke(cli,["7"],expected_exit_codes=[3,1])
+src/click/testing.py:691: in invoke
+    raise ValueError("expected_exit_codes must contain integers")
+E   ValueError: expected_exit_codes must contain integers
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[0-allowed0] - ValueError: expected_exit_codes must contain integers
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[3-allowed1] - ValueError: expected_exit_codes must contain integers
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[2-<genexpr>] - ValueError: expected_exit_codes must contain integers
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[5-None] - ValueError: expected_exit_codes must contain integers
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py::test_reject - ValueError: expected_exit_codes must contain integers
+5 failed, 3 passed in 0.12s

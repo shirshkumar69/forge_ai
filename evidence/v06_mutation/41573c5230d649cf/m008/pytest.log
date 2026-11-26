@@ -1,0 +1,51 @@
+FFFF.F....                                                               [100%]
+=================================== FAILURES ===================================
+___________________________ test_custom[ SI \n-True] ___________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:13: in test_custom
+    assert result.exit_code==0 and result.output.rstrip().endswith(str(expected))
+E   AssertionError: assert (1 == 0)
+E    +  where 1 = <Result ValueError('Confirmation tokens must be nonempty strings')>.exit_code
+__________________________ test_custom[nein\n-False] ___________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:13: in test_custom
+    assert result.exit_code==0 and result.output.rstrip().endswith(str(expected))
+E   AssertionError: assert (1 == 0)
+E    +  where 1 = <Result ValueError('Confirmation tokens must be nonempty strings')>.exit_code
+_________________________ test_custom[yes\nsi\n-True] __________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:13: in test_custom
+    assert result.exit_code==0 and result.output.rstrip().endswith(str(expected))
+E   AssertionError: assert (1 == 0)
+E    +  where 1 = <Result ValueError('Confirmation tokens must be nonempty strings')>.exit_code
+____________________________ test_default_and_abort ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:18: in test_default_and_abort
+    assert run("\n",default=True,yes_tokens=["ok"]).output.rstrip().endswith("True")
+E   AssertionError: assert False
+E    +  where False = <built-in method endswith of str object at 0xa42e08>('True')
+E    +    where <built-in method endswith of str object at 0xa42e08> = ''.endswith
+E    +      where '' = <built-in method rstrip of str object at 0xa42e08>()
+E    +        where <built-in method rstrip of str object at 0xa42e08> = ''.rstrip
+E    +          where '' = <Result ValueError('Confirmation tokens must be nonempty strings')>.output
+E    +            where <Result ValueError('Confirmation tokens must be nonempty strings')> = run('\n', default=True, yes_tokens=['ok'])
+___________________________ test_invalid[yes1-None] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:338: in confirm
+    yes_hint = yes[0].upper() if default is True else yes[0]
+                                                      ^^^^^^
+E   IndexError: tuple index out of range
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_custom[ SI \n-True] - AssertionError: assert (1 == 0)
+ +  where 1 = <Result ValueError('Confirmation tokens must be nonempty strings')>.exit_code
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_custom[nein\n-False] - AssertionError: assert (1 == 0)
+ +  where 1 = <Result ValueError('Confirmation tokens must be nonempty strings')>.exit_code
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_custom[yes\nsi\n-True] - AssertionError: assert (1 == 0)
+ +  where 1 = <Result ValueError('Confirmation tokens must be nonempty strings')>.exit_code
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_default_and_abort - AssertionError: assert False
+ +  where False = <built-in method endswith of str object at 0xa42e08>('True')
+ +    where <built-in method endswith of str object at 0xa42e08> = ''.endswith
+ +      where '' = <built-in method rstrip of str object at 0xa42e08>()
+ +        where <built-in method rstrip of str object at 0xa42e08> = ''.rstrip
+ +          where '' = <Result ValueError('Confirmation tokens must be nonempty strings')>.output
+ +            where <Result ValueError('Confirmation tokens must be nonempty strings')> = run('\n', default=True, yes_tokens=['ok'])
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_invalid[yes1-None] - IndexError: tuple index out of range
+5 failed, 5 passed in 0.10s

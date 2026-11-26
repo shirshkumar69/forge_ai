@@ -1,0 +1,32 @@
+FFF.......F                                                              [100%]
+=================================== FAILURES ===================================
+___________________________ test_custom[ SI \n-True] ___________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/41573c5230d649cf/tests/test_feature.py:14: in test_custom
+    assert "si/NEIN" in result.output
+E   AssertionError: assert 'si/NEIN' in 'Proceed [SI/NEIN]:  SI \nTrue\n'
+E    +  where 'Proceed [SI/NEIN]:  SI \nTrue\n' = <Result okay>.output
+__________________________ test_custom[nein\n-False] ___________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/41573c5230d649cf/tests/test_feature.py:14: in test_custom
+    assert "si/NEIN" in result.output
+E   AssertionError: assert 'si/NEIN' in 'Proceed [SI/NEIN]: nein\nFalse\n'
+E    +  where 'Proceed [SI/NEIN]: nein\nFalse\n' = <Result okay>.output
+_________________________ test_custom[yes\nsi\n-True] __________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/41573c5230d649cf/tests/test_feature.py:14: in test_custom
+    assert "si/NEIN" in result.output
+E   AssertionError: assert 'si/NEIN' in 'Proceed [SI/NEIN]: yes\nError: invalid input\nProceed [SI/NEIN]: si\nTrue\n'
+E    +  where 'Proceed [SI/NEIN]: yes\nError: invalid input\nProceed [SI/NEIN]: si\nTrue\n' = <Result okay>.output
+_________________________ test_repair_affirmative_hint _________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/41573c5230d649cf/tests/test_feature.py:29: in test_repair_affirmative_hint
+    assert "OKAY/nope" in result.output
+E   AssertionError: assert 'OKAY/nope' in 'Proceed [okay/nope]: \nTrue\n'
+E    +  where 'Proceed [okay/nope]: \nTrue\n' = <Result okay>.output
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/41573c5230d649cf/tests/test_feature.py::test_custom[ SI \n-True] - AssertionError: assert 'si/NEIN' in 'Proceed [SI/NEIN]:  SI \nTrue\n'
+ +  where 'Proceed [SI/NEIN]:  SI \nTrue\n' = <Result okay>.output
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/41573c5230d649cf/tests/test_feature.py::test_custom[nein\n-False] - AssertionError: assert 'si/NEIN' in 'Proceed [SI/NEIN]: nein\nFalse\n'
+ +  where 'Proceed [SI/NEIN]: nein\nFalse\n' = <Result okay>.output
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/41573c5230d649cf/tests/test_feature.py::test_custom[yes\nsi\n-True] - AssertionError: assert 'si/NEIN' in 'Proceed [SI/NEIN]: yes\nError: invalid input\nProceed [SI/NEIN]: si\nTrue\n'
+ +  where 'Proceed [SI/NEIN]: yes\nError: invalid input\nProceed [SI/NEIN]: si\nTrue\n' = <Result okay>.output
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/41573c5230d649cf/tests/test_feature.py::test_repair_affirmative_hint - AssertionError: assert 'OKAY/nope' in 'Proceed [okay/nope]: \nTrue\n'
+ +  where 'Proceed [okay/nope]: \nTrue\n' = <Result okay>.output
+4 failed, 7 passed in 0.07s

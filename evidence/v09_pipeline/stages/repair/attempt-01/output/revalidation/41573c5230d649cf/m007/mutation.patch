@@ -1,0 +1,11 @@
+--- a/src/click/termui.py
++++ b/src/click/termui.py
+@@ -335,7 +335,7 @@
+     no = normalize(no_tokens, ("n", "no"))
+     if set(yes) & set(no):
+         raise ValueError("Confirmation vocabularies overlap")
+-    yes_hint = yes[0].upper() if default is True else yes[0]
++    yes_hint = yes[0].upper() if default is True else yes[1]
+     no_hint = no[0].upper() if default is False else no[0]
+     prompt = _build_prompt(
+         text,

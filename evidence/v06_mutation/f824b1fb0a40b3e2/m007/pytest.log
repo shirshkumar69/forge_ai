@@ -1,0 +1,30 @@
+FF.....                                                                  [100%]
+=================================== FAILURES ===================================
+________________________________ test_dispatch _________________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:17: in test_dispatch
+    assert result.exit_code==0 and result.output=="deploy:site\n"
+E   AssertionError: assert (0 == 0 and 'd:site\n' == 'deploy:site\n'
+E    +  where 0 = <Result okay>.exit_code
+E     
+E     - deploy:site
+E     + d:site)
+_______________________________ test_normalized ________________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:23: in test_normalized
+    assert result.exit_code==0 and result.output=="deploy:site\n"
+E   AssertionError: assert (0 == 0 and 'd:site\n' == 'deploy:site\n'
+E    +  where 0 = <Result okay>.exit_code
+E     
+E     - deploy:site
+E     + d:site)
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_dispatch - AssertionError: assert (0 == 0 and 'd:site\n' == 'deploy:site\n'
+ +  where 0 = <Result okay>.exit_code
+  
+  - deploy:site
+  + d:site)
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_normalized - AssertionError: assert (0 == 0 and 'd:site\n' == 'deploy:site\n'
+ +  where 0 = <Result okay>.exit_code
+  
+  - deploy:site
+  + d:site)
+2 failed, 5 passed in 0.11s

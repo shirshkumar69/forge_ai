@@ -1,0 +1,31 @@
+{
+  "audit": [
+    {
+      "model": "TEST_DOUBLE_NOT_LIVE",
+      "role": "architect"
+    },
+    {
+      "model": "TEST_DOUBLE_NOT_LIVE",
+      "role": "test_engineer"
+    },
+    {
+      "model": "TEST_DOUBLE_NOT_LIVE",
+      "role": "developer"
+    },
+    {
+      "model": "TEST_DOUBLE_NOT_LIVE",
+      "role": "reviewer"
+    }
+  ],
+  "harbor_validated": false,
+  "outputs": {
+    "findings": [
+      "Synthetic fixture, no live model or execution."
+    ],
+    "instruction": "Synthetic fixture: add keyword-only fallback_color to resolve_color_default; preserve existing behavior by default. Explicit colors and active context override fallback.",
+    "patch": "diff --git a/src/click/globals.py b/src/click/globals.py\n--- a/src/click/globals.py\n+++ b/src/click/globals.py\n@@ -51,7 +51,7 @@\n     _local.stack.pop()\n \n \n-def resolve_color_default(color: bool | None = None) -> bool | None:\n+def resolve_color_default(color: bool | None = None, *, fallback_color: bool | None = None) -> bool | None:\n     \"\"\"Internal helper to get the default value of the color flag.  If a\n     value is passed it's returned unchanged, otherwise it's looked up from\n     the current context.\n@@ -64,4 +64,4 @@\n     if ctx is not None:\n         return ctx.color\n \n-    return None\n+    return fallback_color\n",
+    "tests": "from click.globals import resolve_color_default\n\ndef test_fallback():\n    assert resolve_color_default(fallback_color=True) is True\n\ndef test_override():\n    assert resolve_color_default(False, fallback_color=True) is False\n\ndef test_default():\n    assert resolve_color_default(fallback_color=None) is None\n"
+  },
+  "status": "QUARANTINED_UNEXECUTED_MODEL_DRAFT",
+  "upstream_novelty_verified": false
+}

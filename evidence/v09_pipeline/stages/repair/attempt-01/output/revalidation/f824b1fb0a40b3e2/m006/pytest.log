@@ -1,0 +1,28 @@
+..FFFF..                                                                 [100%]
+=================================== FAILURES ===================================
+____________________________ test_invalid[aliases0] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[aliases1] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[aliases2] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[aliases3] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases0] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases1] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases2] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases3] - Failed: DID NOT RAISE <class 'ValueError'>
+4 failed, 4 passed in 0.15s

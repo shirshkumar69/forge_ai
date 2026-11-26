@@ -1,0 +1,11 @@
+[
+  "test_feature.py::test_complete",
+  "test_feature.py::test_invalid[-1]",
+  "test_feature.py::test_invalid[1.5]",
+  "test_feature.py::test_invalid[2]",
+  "test_feature.py::test_invalid[True]",
+  "test_feature.py::test_limits[0-values1]",
+  "test_feature.py::test_limits[1-values2]",
+  "test_feature.py::test_limits[8-values3]",
+  "test_feature.py::test_limits[None-values0]"
+]

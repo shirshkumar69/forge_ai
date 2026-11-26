@@ -1,0 +1,259 @@
+{
+  "control": "survived",
+  "control_error": null,
+  "control_seconds": 1.124,
+  "generated": 12,
+  "invalid": 0,
+  "killed": 12,
+  "mutants": [
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_accept[0-allowed0]",
+        "test_feature.py::test_accept[2-<genexpr>]",
+        "test_feature.py::test_accept[3-allowed1]",
+        "test_feature.py::test_accept[5-None]",
+        "test_feature.py::test_reject"
+      ],
+      "id": "m001",
+      "line": 690,
+      "log_sha256": "32b58370e54981ef91445093e4a14ed99918e33801957709dc73c61d50d74422",
+      "operator": "boolean_connector",
+      "original": "allowed is not None and (not allowed or any(type(code) is not int for code in allowed))",
+      "patch_sha256": "6415868b6dc8bad693b95222b041443f5e7f52e5f828d2db03b4d1a43bf3a656",
+      "path": "src/click/testing.py",
+      "replacement": "((allowed is not None) or (not allowed or any(type(code) is not int for code in allowed)))",
+      "result_sha256": "fe3bc1c191d769e383b63552c0790ba9d1e0535a776934bfc75399855cd39c96",
+      "seconds": 3.758,
+      "status": "killed"
+    },
+    {
+      "column": 26,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_accept[5-None]",
+        "test_feature.py::test_invalid[allowed0]",
+        "test_feature.py::test_invalid[allowed1]",
+        "test_feature.py::test_invalid[allowed2]",
+        "test_feature.py::test_reject"
+      ],
+      "id": "m002",
+      "line": 689,
+      "log_sha256": "4db67f00eba09df8ba203039bf477db5a28dbf2b3fb24d24b3fececd13b79c4c",
+      "operator": "comparison",
+      "original": "expected_exit_codes is None",
+      "patch_sha256": "75273450d5f37824997fb943732a42609d01e0b57e48f61b7f5808e6f9ee64da",
+      "path": "src/click/testing.py",
+      "replacement": "(expected_exit_codes is not None)",
+      "result_sha256": "2c626bc21d1eb79c28b4b99fa985ebb4a2e74cbc3c5399b66a3885e4e803b1ca",
+      "seconds": 2.315,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_accept[0-allowed0]",
+        "test_feature.py::test_accept[2-<genexpr>]",
+        "test_feature.py::test_accept[3-allowed1]",
+        "test_feature.py::test_reject"
+      ],
+      "id": "m003",
+      "line": 690,
+      "log_sha256": "f8e765a1efc5e054f8a9ea93140a030add2402da5dd23dbfbcf7fd09d4a2abfc",
+      "operator": "drop_boolean_operand",
+      "original": "allowed is not None and (not allowed or any(type(code) is not int for code in allowed))",
+      "patch_sha256": "c569af9a683b226cc7eae6f8ed32320d5be56c52056105887476f9cee4f92662",
+      "path": "src/click/testing.py",
+      "replacement": "(allowed is not None)",
+      "result_sha256": "c320d4f866f5cdaa7ef9fd85156e466af1dab03a82d41f2ea3ac8c2cbfd1a2bb",
+      "seconds": 3.424,
+      "status": "killed"
+    },
+    {
+      "column": 18,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_invalid[allowed0]",
+        "test_feature.py::test_invalid[allowed1]",
+        "test_feature.py::test_invalid[allowed2]",
+        "test_feature.py::test_reject"
+      ],
+      "id": "m004",
+      "line": 689,
+      "log_sha256": "6db19ef704c84944b2d6d64ac117807864ba79e69de4f53fc9ce19b84bce5c50",
+      "operator": "force_branch",
+      "original": "None if expected_exit_codes is None else tuple(expected_exit_codes)",
+      "patch_sha256": "a3d9ad13e0844f360cd3166c03037dc1717e905acfaf12d7230b05c50639f5c4",
+      "path": "src/click/testing.py",
+      "replacement": "(None)",
+      "result_sha256": "6e20b8f11289e22933e8b198dd17ba537122d01ff2b9c2db3e15ccd4758cde99",
+      "seconds": 2.352,
+      "status": "killed"
+    },
+    {
+      "column": 36,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_accept[0-allowed0]",
+        "test_feature.py::test_accept[2-<genexpr>]",
+        "test_feature.py::test_accept[3-allowed1]",
+        "test_feature.py::test_invalid[allowed0]",
+        "test_feature.py::test_reject"
+      ],
+      "id": "m005",
+      "line": 690,
+      "log_sha256": "5985d78530cb968e400f6900cf261fb55a4f697d4e240e9519ab746e33c9c990",
+      "operator": "remove_not",
+      "original": "not allowed",
+      "patch_sha256": "77ef5330b32ef505115c91143d2ba14e6fd5d31fb3af1a88da4a9e856d262a85",
+      "path": "src/click/testing.py",
+      "replacement": "(allowed)",
+      "result_sha256": "3ef59c38d2a0ed14f0b52320cf25c24c0184b361e5b88d4d782703603d702585",
+      "seconds": 2.255,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_accept[0-allowed0]",
+        "test_feature.py::test_accept[2-<genexpr>]",
+        "test_feature.py::test_accept[3-allowed1]",
+        "test_feature.py::test_accept[5-None]"
+      ],
+      "id": "m006",
+      "line": 778,
+      "log_sha256": "f45b0b38c131934ca61fe8659795ff64bdd1101446dba7312b4e9304423257ee",
+      "operator": "boolean_connector",
+      "original": "allowed is not None and exit_code not in allowed",
+      "patch_sha256": "f3af02cfb816c14d0171ac55eb2955d10a3d3642efff9a8b3889d611e08c6dc9",
+      "path": "src/click/testing.py",
+      "replacement": "((allowed is not None) or (exit_code not in allowed))",
+      "result_sha256": "0a80b2e5925ccc0e3759058ac809c565c6a79c1941fa78e6d4958c130472553a",
+      "seconds": 2.356,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_accept[5-None]",
+        "test_feature.py::test_invalid[allowed0]",
+        "test_feature.py::test_invalid[allowed1]",
+        "test_feature.py::test_invalid[allowed2]"
+      ],
+      "id": "m007",
+      "line": 690,
+      "log_sha256": "4034d9c93740344fab6ddd6ee37a09dc35e5f081f47c992e366bc69564e9716f",
+      "operator": "comparison",
+      "original": "allowed is not None",
+      "patch_sha256": "376cd2bcce922ee9e83b488face0dd27aaa3734dc01b00baa4bca1dee45dc60b",
+      "path": "src/click/testing.py",
+      "replacement": "(allowed is None)",
+      "result_sha256": "fbd717c121d0f8056c8ed2b4c54e25f9c212e1d45a1016567d67a765967e2a13",
+      "seconds": 2.287,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_accept[5-None]"
+      ],
+      "id": "m008",
+      "line": 690,
+      "log_sha256": "92a1e552b65842f22cccd313f941b7cd6600a7f46e5926ab92eaee36b1a73ff8",
+      "operator": "drop_boolean_operand",
+      "original": "allowed is not None and (not allowed or any(type(code) is not int for code in allowed))",
+      "patch_sha256": "0a53262bbfe28c14bf8466e33bd60a5c9d58c5a7e21f44bd93826a28fa8ad2e4",
+      "path": "src/click/testing.py",
+      "replacement": "(not allowed or any(type(code) is not int for code in allowed))",
+      "result_sha256": "f3593f7f879d119511ea14e6e856d0912e1cbcc429d1796aa9719a52fdfe4285",
+      "seconds": 2.162,
+      "status": "killed"
+    },
+    {
+      "column": 18,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_accept[5-None]"
+      ],
+      "id": "m009",
+      "line": 689,
+      "log_sha256": "3ed80d47dc56725782de2dcc421c601039281da4a0b608d756e517393989dafc",
+      "operator": "force_branch",
+      "original": "None if expected_exit_codes is None else tuple(expected_exit_codes)",
+      "patch_sha256": "0ae8bfb7487908a5bfa39ec6a3adcaa42bb75ba5e31640cd573215db16b14d04",
+      "path": "src/click/testing.py",
+      "replacement": "(tuple(expected_exit_codes))",
+      "result_sha256": "f3593f7f879d119511ea14e6e856d0912e1cbcc429d1796aa9719a52fdfe4285",
+      "seconds": 2.097,
+      "status": "killed"
+    },
+    {
+      "column": 36,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_invalid[allowed0]",
+        "test_feature.py::test_invalid[allowed1]",
+        "test_feature.py::test_invalid[allowed2]"
+      ],
+      "id": "m010",
+      "line": 690,
+      "log_sha256": "4f43d89d1432efb66cb7b7f947abea3289853c1b5827f6a3bfa9bee267f79460",
+      "operator": "boolean_connector",
+      "original": "not allowed or any(type(code) is not int for code in allowed)",
+      "patch_sha256": "f7269fd8a97b3909c8732e60d1b2aa12996d382a19adc7d1586d0bb92056fe73",
+      "path": "src/click/testing.py",
+      "replacement": "((not allowed) and (any(type(code) is not int for code in allowed)))",
+      "result_sha256": "3f22ecfb54f15110c4f4aab8dc4783dc8a38461e73d6e5223cbb744e4245e9f3",
+      "seconds": 2.332,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_accept[5-None]",
+        "test_feature.py::test_reject"
+      ],
+      "id": "m011",
+      "line": 778,
+      "log_sha256": "f5394367d1e7837fc20664ee321bf54390b493972e51220808086508a51e962e",
+      "operator": "comparison",
+      "original": "allowed is not None",
+      "patch_sha256": "0422c57bdc047f06b8e32c845dc128ed4a0a0ea144db43ff3a0eb9dc9e925d55",
+      "path": "src/click/testing.py",
+      "replacement": "(allowed is None)",
+      "result_sha256": "4e7351718ea4c448c3351976bac529aa22ab4a2beaa19eebcec714b49932a742",
+      "seconds": 1.874,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_accept[0-allowed0]",
+        "test_feature.py::test_accept[2-<genexpr>]",
+        "test_feature.py::test_accept[3-allowed1]"
+      ],
+      "id": "m012",
+      "line": 778,
+      "log_sha256": "545a2d18103ce2fbb20408298e678fae8ea273ba7c2021d859b2e7a1b1dad96b",
+      "operator": "drop_boolean_operand",
+      "original": "allowed is not None and exit_code not in allowed",
+      "patch_sha256": "8831c2421aeb2b40d8f9c226d86587c667f6546329d44c8bab781b4a1f65c702",
+      "path": "src/click/testing.py",
+      "replacement": "(allowed is not None)",
+      "result_sha256": "c1bed583438f42f4eb0d48f83fca2fbe5dd41c191e17eec40948f71f98e40400",
+      "seconds": 1.609,
+      "status": "killed"
+    }
+  ],
+  "mutation_score": 1.0,
+  "survived": 0,
+  "task": "6f1638abecd117e9",
+  "title": "Assert acceptable exit codes in CLI tests"
+}

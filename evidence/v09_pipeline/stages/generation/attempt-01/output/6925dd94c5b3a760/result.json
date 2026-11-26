@@ -1,0 +1,74 @@
+{
+  "changed_paths": [
+    "src/click/shell_completion.py"
+  ],
+  "id": "6925dd94c5b3a760",
+  "identifier": "completion_limit",
+  "local_feature_gate": true,
+  "local_nop": {
+    "errors": 0,
+    "exit_code": 1,
+    "failed": 9,
+    "failure_cases": [
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+        "name": "test_limits[None-values0]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+        "name": "test_limits[0-values1]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+        "name": "test_limits[1-values2]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+        "name": "test_limits[8-values3]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+        "name": "test_invalid[-1]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+        "name": "test_invalid[True]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+        "name": "test_invalid[1.5]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+        "name": "test_invalid[2]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+        "name": "test_complete"
+      }
+    ],
+    "passed": 0,
+    "skipped_or_xfailed": 0,
+    "total": 9
+  },
+  "local_oracle": {
+    "errors": 0,
+    "exit_code": 0,
+    "failed": 0,
+    "failure_cases": [],
+    "passed": 9,
+    "skipped_or_xfailed": 0,
+    "total": 9
+  },
+  "status": "DRAFT_ONLY",
+  "structural_pass": true
+}

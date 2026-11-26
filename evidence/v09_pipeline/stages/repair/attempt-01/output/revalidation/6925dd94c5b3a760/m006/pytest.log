@@ -1,0 +1,67 @@
+.FF.....F                                                                [100%]
+=================================== FAILURES ===================================
+____________________________ test_limits[0-values1] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:14: in test_limits
+    assert [x.value for x in items]==values
+E   AssertionError: assert ['a'] == []
+E     
+E     Left contains one more item: 'a'
+E     
+E     Full diff:
+E     - []
+E     + [
+E     +     'a',
+E     + ]
+____________________________ test_limits[1-values2] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:14: in test_limits
+    assert [x.value for x in items]==values
+E   AssertionError: assert ['a', 'b'] == ['a']
+E     
+E     Left contains one more item: 'b'
+E     
+E     Full diff:
+E       [
+E           'a',
+E     +     'b',
+E       ]
+________________________________ test_complete _________________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:24: in test_complete
+    assert comp.complete().splitlines()==["plain,a"]
+E   AssertionError: assert ['plain,a', 'plain,b'] == ['plain,a']
+E     
+E     Left contains one more item: 'plain,b'
+E     
+E     Full diff:
+E       [
+E           'plain,a',
+E     +     'plain,b',
+E       ]
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_limits[0-values1] - AssertionError: assert ['a'] == []
+  
+  Left contains one more item: 'a'
+  
+  Full diff:
+  - []
+  + [
+  +     'a',
+  + ]
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_limits[1-values2] - AssertionError: assert ['a', 'b'] == ['a']
+  
+  Left contains one more item: 'b'
+  
+  Full diff:
+    [
+        'a',
+  +     'b',
+    ]
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_complete - AssertionError: assert ['plain,a', 'plain,b'] == ['plain,a']
+  
+  Left contains one more item: 'plain,b'
+  
+  Full diff:
+    [
+        'plain,a',
+  +     'plain,b',
+    ]
+3 failed, 6 passed in 0.10s

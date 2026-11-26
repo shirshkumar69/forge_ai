@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="9" skipped="0" tests="9" time="0.080" timestamp="2026-11-25T11:34:29.431479+00:00" hostname="6d5359651968"><testcase classname="test_forge_feature" name="test_limits[None-values0]" time="0.000"><failure message="TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'">test_forge_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'</failure></testcase><testcase classname="test_forge_feature" name="test_limits[0-values1]" time="0.000"><failure message="TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'">test_forge_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'</failure></testcase><testcase classname="test_forge_feature" name="test_limits[1-values2]" time="0.000"><failure message="TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'">test_forge_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'</failure></testcase><testcase classname="test_forge_feature" name="test_limits[8-values3]" time="0.000"><failure message="TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'">test_forge_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[-1]" time="0.000"><failure message="TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'">test_forge_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+                                    ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[True]" time="0.000"><failure message="TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'">test_forge_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+                                    ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[1.5]" time="0.000"><failure message="TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'">test_forge_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+                                    ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[2]" time="0.000"><failure message="TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'">test_forge_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+                                    ^^^^^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'</failure></testcase><testcase classname="test_forge_feature" name="test_complete" time="0.000"><failure message="TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'">test_forge_feature.py:22: in test_complete
+    comp=make(1)
+         ^^^^^^^
+test_forge_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'</failure></testcase></testsuite></testsuites>

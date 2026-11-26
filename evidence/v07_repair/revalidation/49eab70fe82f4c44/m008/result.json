@@ -1,0 +1,59 @@
+{
+  "collection_errors": [],
+  "exit_code": 1,
+  "nodes": [
+    "test_feature.py::test_utc[2025-03-01]",
+    "test_feature.py::test_utc[value1]",
+    "test_feature.py::test_aware[preserve]",
+    "test_feature.py::test_aware[utc]",
+    "test_feature.py::test_aware[reject_naive]",
+    "test_feature.py::test_reject_and_preserve",
+    "test_feature.py::test_invalid"
+  ],
+  "outcomes": {
+    "test_feature.py::test_aware[preserve]": "passed",
+    "test_feature.py::test_aware[reject_naive]": "failed",
+    "test_feature.py::test_aware[utc]": "failed",
+    "test_feature.py::test_invalid": "passed",
+    "test_feature.py::test_reject_and_preserve": "failed",
+    "test_feature.py::test_utc[2025-03-01]": "failed",
+    "test_feature.py::test_utc[value1]": "failed"
+  },
+  "phases": {
+    "test_feature.py::test_aware[preserve]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_aware[reject_naive]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_aware[utc]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_reject_and_preserve": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_utc[2025-03-01]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_utc[value1]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    }
+  }
+}

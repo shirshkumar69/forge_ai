@@ -1,0 +1,53 @@
+--- a/src/click/termui.py
++++ b/src/click/termui.py
+@@ -293,6 +293,9 @@
+     prompt_suffix: str = ": ",
+     show_default: bool = True,
+     err: bool = False,
++    *,
++    yes_tokens: cabc.Iterable[str] | None = None,
++    no_tokens: cabc.Iterable[str] | None = None,
+ ) -> bool:
+     """Prompts for confirmation (yes/no question).
+ 
+@@ -318,11 +321,27 @@
+     .. versionadded:: 4.0
+         Added the ``err`` parameter.
+     """
++    def normalize(tokens, fallback):
++        if tokens is None:
++            return fallback
++        if isinstance(tokens, str):
++            raise ValueError("Confirmation vocabulary must be an iterable of tokens")
++        tokens = tuple(tokens)
++        if not tokens or any(not isinstance(v, str) or not v.strip() for v in tokens):
++            raise ValueError("Confirmation tokens must be nonempty strings")
++        return tuple(v.strip().lower() for v in tokens)
++
++    yes = normalize(yes_tokens, ("y", "yes"))
++    no = normalize(no_tokens, ("n", "no"))
++    if set(yes) & set(no):
++        raise ValueError("Confirmation vocabularies overlap")
++    yes_hint = yes[0].upper() if default is True else yes[0]
++    no_hint = no[0].upper() if default is False else no[0]
+     prompt = _build_prompt(
+         text,
+         prompt_suffix,
+         show_default,
+-        "y/n" if default is None else ("Y/n" if default else "y/N"),
++        f"{yes_hint}/{no_hint}",
+     )
+ 
+     while True:
+@@ -330,9 +349,9 @@
+             value = _readline_prompt(visible_prompt_func, prompt, err).lower().strip()
+         except (KeyboardInterrupt, EOFError):
+             raise Abort() from None
+-        if value in ("y", "yes"):
++        if value in yes:
+             rv = True
+-        elif value in ("n", "no"):
++        elif value in no:
+             rv = False
+         elif default is not None and value == "":
+             rv = default

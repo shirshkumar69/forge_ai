@@ -1,0 +1,9 @@
+.venv*/
+.env*
+runs/
+workstation/
+__pycache__/
+.pytest_cache/
+*.pyc
+.idea/
+

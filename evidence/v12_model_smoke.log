@@ -1,0 +1,34 @@
+{
+  "catalog_modules": 15,
+  "catalog_anchors": 190,
+  "report": {
+    "mode": "MOCK_PROVIDER_NO_EXECUTION",
+    "status": "REVIEWED_DRAFTS",
+    "base_commit_candidate": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "source_manifest_sha256": "1fa54fd9db69107bf903ea6899fc04a43b1ea263c607cbe22dfeefd8bdbe5856",
+    "tasks": [
+      {
+        "id": "f48624c984506b2a",
+        "title": "Explicit fallback color policy",
+        "family": "configuration",
+        "module": "src/click/globals.py",
+        "status": "REVIEWED_UNEXECUTED",
+        "patch_paths": [
+          "src/click/globals.py"
+        ]
+      }
+    ],
+    "submission_count": 0,
+    "harbor_validated": false,
+    "model_calls": 6,
+    "candidate_count": 1,
+    "selected": [
+      "f48624c984506b2a"
+    ],
+    "selected_count": 1,
+    "target_met": true,
+    "source_unchanged": true,
+    "upstream_novelty_verified": false,
+    "comparison_snapshot_sha256": null
+  }
+}

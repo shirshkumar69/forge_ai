@@ -1,0 +1,369 @@
+{
+  "base_commit_candidate": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "baseline_gate_passed": false,
+  "blockers": [
+    "No official Git baseline or upstream novelty verification established in bundled evidence.",
+    "No full regression run per oracle, Docker isolation or Harbor rewards in this milestone.",
+    "Offline operators are authored templates, not independent LLM agents."
+  ],
+  "generated": 5,
+  "harbor_validated": false,
+  "local_feature_gates_passed": 5,
+  "mode": "deterministic_offline_templates",
+  "source_and_existing_tests_unchanged": true,
+  "source_manifest_sha256": "1fa54fd9db69107bf903ea6899fc04a43b1ea263c607cbe22dfeefd8bdbe5856",
+  "status": "DRAFTS_NOT_HARBOR_VALIDATED",
+  "tasks": [
+    {
+      "changed_paths": [
+        "src/click/shell_completion.py"
+      ],
+      "id": "6925dd94c5b3a760",
+      "identifier": "completion_limit",
+      "local_feature_gate": true,
+      "local_nop": {
+        "errors": 0,
+        "exit_code": 1,
+        "failed": 9,
+        "failure_cases": [
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+            "name": "test_limits[None-values0]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+            "name": "test_limits[0-values1]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+            "name": "test_limits[1-values2]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+            "name": "test_limits[8-values3]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+            "name": "test_invalid[-1]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+            "name": "test_invalid[True]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+            "name": "test_invalid[1.5]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+            "name": "test_invalid[2]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: ShellComplete.__init__() got an unexpected keyword argument 'completion_limit'",
+            "name": "test_complete"
+          }
+        ],
+        "passed": 0,
+        "skipped_or_xfailed": 0,
+        "total": 9
+      },
+      "local_oracle": {
+        "errors": 0,
+        "exit_code": 0,
+        "failed": 0,
+        "failure_cases": [],
+        "passed": 9,
+        "skipped_or_xfailed": 0,
+        "total": 9
+      },
+      "status": "DRAFT_ONLY",
+      "structural_pass": true
+    },
+    {
+      "changed_paths": [
+        "src/click/testing.py"
+      ],
+      "id": "6f1638abecd117e9",
+      "identifier": "expected_exit_codes",
+      "local_feature_gate": true,
+      "local_nop": {
+        "errors": 0,
+        "exit_code": 1,
+        "failed": 8,
+        "failure_cases": [
+          {
+            "class": "test_forge_feature",
+            "message": "assert (1 == 0)\n +  where 1 = <Result TypeError(\"Context.__init__() got an unexpected keyword argument 'expected_exit_codes'\")>.exit_code",
+            "name": "test_accept[0-allowed0]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "assert (1 == 3)\n +  where 1 = <Result TypeError(\"Context.__init__() got an unexpected keyword argument 'expected_exit_codes'\")>.exit_code",
+            "name": "test_accept[3-allowed1]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "assert (1 == 2)\n +  where 1 = <Result TypeError(\"Context.__init__() got an unexpected keyword argument 'expected_exit_codes'\")>.exit_code",
+            "name": "test_accept[2-<genexpr>]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "assert (1 == 5)\n +  where 1 = <Result TypeError(\"Context.__init__() got an unexpected keyword argument 'expected_exit_codes'\")>.exit_code",
+            "name": "test_accept[5-None]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "Failed: DID NOT RAISE <class 'AssertionError'>",
+            "name": "test_reject"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "Failed: DID NOT RAISE <class 'ValueError'>",
+            "name": "test_invalid[allowed0]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "Failed: DID NOT RAISE <class 'ValueError'>",
+            "name": "test_invalid[allowed1]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "Failed: DID NOT RAISE <class 'ValueError'>",
+            "name": "test_invalid[allowed2]"
+          }
+        ],
+        "passed": 0,
+        "skipped_or_xfailed": 0,
+        "total": 8
+      },
+      "local_oracle": {
+        "errors": 0,
+        "exit_code": 0,
+        "failed": 0,
+        "failure_cases": [],
+        "passed": 8,
+        "skipped_or_xfailed": 0,
+        "total": 8
+      },
+      "status": "DRAFT_ONLY",
+      "structural_pass": true
+    },
+    {
+      "changed_paths": [
+        "src/click/termui.py"
+      ],
+      "id": "41573c5230d649cf",
+      "identifier": "yes_tokens",
+      "local_feature_gate": true,
+      "local_nop": {
+        "errors": 0,
+        "exit_code": 1,
+        "failed": 10,
+        "failure_cases": [
+          {
+            "class": "test_forge_feature",
+            "message": "assert (1 == 0)\n +  where 1 = <Result TypeError(\"confirm() got an unexpected keyword argument 'yes_tokens'\")>.exit_code",
+            "name": "test_custom[ SI \\n-True]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "assert (1 == 0)\n +  where 1 = <Result TypeError(\"confirm() got an unexpected keyword argument 'yes_tokens'\")>.exit_code",
+            "name": "test_custom[nein\\n-False]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "assert (1 == 0)\n +  where 1 = <Result TypeError(\"confirm() got an unexpected keyword argument 'yes_tokens'\")>.exit_code",
+            "name": "test_custom[yes\\nsi\\n-True]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "assert False\n +  where False = <built-in method endswith of str object at 0xa42e08>('True')\n +    where <built-in method endswith of str object at 0xa42e08> = ''.endswith\n +      where '' = <built-in method rstrip of str object at 0xa42e08>()\n +        where <built-in method rstrip of str object at 0xa42e08> = ''.rstrip\n +          where '' = <Result TypeError(\"confirm() got an unexpected keyword argument 'yes_tokens'\")>.output\n +            where <Result TypeError(\"confirm() got an unexpected keyword argument 'yes_tokens'\")> = run('\\n', default=True, yes_tokens=['ok'])",
+            "name": "test_default_and_abort"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+            "name": "test_invalid[yes0-None]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+            "name": "test_invalid[yes1-None]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+            "name": "test_invalid[yes2-None]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+            "name": "test_invalid[yes3-None]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+            "name": "test_invalid[ok-None]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+            "name": "test_invalid[yes5-no5]"
+          }
+        ],
+        "passed": 0,
+        "skipped_or_xfailed": 0,
+        "total": 10
+      },
+      "local_oracle": {
+        "errors": 0,
+        "exit_code": 0,
+        "failed": 0,
+        "failure_cases": [],
+        "passed": 10,
+        "skipped_or_xfailed": 0,
+        "total": 10
+      },
+      "status": "DRAFT_ONLY",
+      "structural_pass": true
+    },
+    {
+      "changed_paths": [
+        "src/click/types.py"
+      ],
+      "id": "49eab70fe82f4c44",
+      "identifier": "timezone_policy",
+      "local_feature_gate": true,
+      "local_nop": {
+        "errors": 0,
+        "exit_code": 1,
+        "failed": 7,
+        "failure_cases": [
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+            "name": "test_utc[2025-03-01]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+            "name": "test_utc[value1]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+            "name": "test_aware[preserve]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+            "name": "test_aware[utc]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+            "name": "test_aware[reject_naive]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+            "name": "test_reject_and_preserve"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+            "name": "test_invalid"
+          }
+        ],
+        "passed": 0,
+        "skipped_or_xfailed": 0,
+        "total": 7
+      },
+      "local_oracle": {
+        "errors": 0,
+        "exit_code": 0,
+        "failed": 0,
+        "failure_cases": [],
+        "passed": 7,
+        "skipped_or_xfailed": 0,
+        "total": 7
+      },
+      "status": "DRAFT_ONLY",
+      "structural_pass": true
+    },
+    {
+      "changed_paths": [
+        "src/click/core.py"
+      ],
+      "id": "f824b1fb0a40b3e2",
+      "identifier": "command_aliases",
+      "local_feature_gate": true,
+      "local_nop": {
+        "errors": 0,
+        "exit_code": 1,
+        "failed": 7,
+        "failure_cases": [
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+            "name": "test_dispatch"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+            "name": "test_normalized"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+            "name": "test_invalid[aliases0]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+            "name": "test_invalid[aliases1]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+            "name": "test_invalid[aliases2]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+            "name": "test_invalid[aliases3]"
+          },
+          {
+            "class": "test_forge_feature",
+            "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+            "name": "test_registration_and_copy"
+          }
+        ],
+        "passed": 0,
+        "skipped_or_xfailed": 0,
+        "total": 7
+      },
+      "local_oracle": {
+        "errors": 0,
+        "exit_code": 0,
+        "failed": 0,
+        "failure_cases": [],
+        "passed": 7,
+        "skipped_or_xfailed": 0,
+        "total": 7
+      },
+      "status": "DRAFT_ONLY",
+      "structural_pass": true
+    }
+  ],
+  "upstream_novelty_verified": false
+}

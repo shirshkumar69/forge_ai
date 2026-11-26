@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="8" skipped="0" tests="8" time="0.099" timestamp="2026-11-25T11:34:31.940915+00:00" hostname="6d5359651968"><testcase classname="test_forge_feature" name="test_accept[0-allowed0]" time="0.001"><failure message="assert (1 == 0)&#10; +  where 1 = &lt;Result TypeError(&quot;Context.__init__() got an unexpected keyword argument 'expected_exit_codes'&quot;)&gt;.exit_code">test_forge_feature.py:14: in test_accept
+    assert result.exit_code==code and result.output=="output\n"
+E   assert (1 == 0)
+E    +  where 1 = &lt;Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")&gt;.exit_code</failure></testcase><testcase classname="test_forge_feature" name="test_accept[3-allowed1]" time="0.001"><failure message="assert (1 == 3)&#10; +  where 1 = &lt;Result TypeError(&quot;Context.__init__() got an unexpected keyword argument 'expected_exit_codes'&quot;)&gt;.exit_code">test_forge_feature.py:14: in test_accept
+    assert result.exit_code==code and result.output=="output\n"
+E   assert (1 == 3)
+E    +  where 1 = &lt;Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")&gt;.exit_code</failure></testcase><testcase classname="test_forge_feature" name="test_accept[2-&lt;genexpr&gt;]" time="0.001"><failure message="assert (1 == 2)&#10; +  where 1 = &lt;Result TypeError(&quot;Context.__init__() got an unexpected keyword argument 'expected_exit_codes'&quot;)&gt;.exit_code">test_forge_feature.py:14: in test_accept
+    assert result.exit_code==code and result.output=="output\n"
+E   assert (1 == 2)
+E    +  where 1 = &lt;Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")&gt;.exit_code</failure></testcase><testcase classname="test_forge_feature" name="test_accept[5-None]" time="0.001"><failure message="assert (1 == 5)&#10; +  where 1 = &lt;Result TypeError(&quot;Context.__init__() got an unexpected keyword argument 'expected_exit_codes'&quot;)&gt;.exit_code">test_forge_feature.py:14: in test_accept
+    assert result.exit_code==code and result.output=="output\n"
+E   assert (1 == 5)
+E    +  where 1 = &lt;Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")&gt;.exit_code</failure></testcase><testcase classname="test_forge_feature" name="test_reject" time="0.000"><failure message="Failed: DID NOT RAISE &lt;class 'AssertionError'&gt;">test_forge_feature.py:19: in test_reject
+    with pytest.raises(AssertionError) as exc:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE &lt;class 'AssertionError'&gt;</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[allowed0]" time="0.000"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">test_forge_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[allowed1]" time="0.000"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">test_forge_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[allowed2]" time="0.000"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">test_forge_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase></testsuite></testsuites>

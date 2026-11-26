@@ -1,0 +1,64 @@
+{
+  "changed_paths": [
+    "src/click/core.py"
+  ],
+  "id": "f824b1fb0a40b3e2",
+  "identifier": "command_aliases",
+  "local_feature_gate": true,
+  "local_nop": {
+    "errors": 0,
+    "exit_code": 1,
+    "failed": 7,
+    "failure_cases": [
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+        "name": "test_dispatch"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+        "name": "test_normalized"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+        "name": "test_invalid[aliases0]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+        "name": "test_invalid[aliases1]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+        "name": "test_invalid[aliases2]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+        "name": "test_invalid[aliases3]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'",
+        "name": "test_registration_and_copy"
+      }
+    ],
+    "passed": 0,
+    "skipped_or_xfailed": 0,
+    "total": 7
+  },
+  "local_oracle": {
+    "errors": 0,
+    "exit_code": 0,
+    "failed": 0,
+    "failure_cases": [],
+    "passed": 7,
+    "skipped_or_xfailed": 0,
+    "total": 7
+  },
+  "status": "DRAFT_ONLY",
+  "structural_pass": true
+}

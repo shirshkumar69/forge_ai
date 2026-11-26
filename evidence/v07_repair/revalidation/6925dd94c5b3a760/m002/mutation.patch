@@ -1,0 +1,11 @@
+--- a/src/click/shell_completion.py
++++ b/src/click/shell_completion.py
+@@ -312,7 +312,7 @@
+         *,
+         completion_limit: int | None = None,
+     ) -> None:
+-        if completion_limit is not None and (
++        if (completion_limit is None) and (
+             type(completion_limit) is not int or completion_limit < 0
+         ):
+             raise ValueError("completion_limit must be a non-negative integer or None")

@@ -1,0 +1,46 @@
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -9,6 +9,7 @@
+ import typing as t
+ import uuid
+ from datetime import datetime
++from datetime import timezone
+ from gettext import gettext as _
+ from gettext import ngettext
+ 
+@@ -526,7 +527,10 @@
+ 
+     formats: cabc.Sequence[str]
+ 
+-    def __init__(self, formats: cabc.Sequence[str] | None = None):
++    def __init__(self, formats: cabc.Sequence[str] | None = None, *, timezone_policy: str = "preserve"):
++        if timezone_policy not in ("preserve", "utc", "reject_naive"):
++            raise ValueError("Unknown timezone_policy")
++        self.timezone_policy = timezone_policy
+         self.formats = formats or [
+             "%Y-%m-%d",
+             "%Y-%m-%dT%H:%M:%S",
+@@ -548,14 +552,21 @@
+     def convert(
+         self, value: t.Any, param: Parameter | None, ctx: Context | None
+     ) -> datetime:
++        def apply_policy(parsed: datetime) -> datetime:
++            if self.timezone_policy == "preserve" or parsed.utcoffset() is not None:
++                return parsed
++            if self.timezone_policy == "utc":
++                return parsed.replace(tzinfo=timezone.utc)
++            self.fail("Timezone information is required.", param, ctx)
++
+         if isinstance(value, datetime):
+-            return value
++            return apply_policy(value)
+ 
+         for format in self.formats:
+             converted = self._try_to_convert_date(value, format)
+ 
+             if converted is not None:
+-                return converted
++                return apply_policy(converted)
+ 
+         formats_str = ", ".join(map(repr, self.formats))
+         self.fail(

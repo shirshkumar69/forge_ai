@@ -1,0 +1,11 @@
+--- a/src/click/termui.py
++++ b/src/click/termui.py
+@@ -322,7 +322,7 @@
+         Added the ``err`` parameter.
+     """
+     def normalize(tokens, fallback):
+-        if tokens is None:
++        if (tokens is not None):
+             return fallback
+         if isinstance(tokens, str):
+             raise ValueError("Confirmation vocabulary must be an iterable of tokens")

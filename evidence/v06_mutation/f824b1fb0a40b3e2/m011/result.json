@@ -1,0 +1,59 @@
+{
+  "collection_errors": [],
+  "exit_code": 1,
+  "nodes": [
+    "test_feature.py::test_dispatch",
+    "test_feature.py::test_normalized",
+    "test_feature.py::test_invalid[aliases0]",
+    "test_feature.py::test_invalid[aliases1]",
+    "test_feature.py::test_invalid[aliases2]",
+    "test_feature.py::test_invalid[aliases3]",
+    "test_feature.py::test_registration_and_copy"
+  ],
+  "outcomes": {
+    "test_feature.py::test_dispatch": "failed",
+    "test_feature.py::test_invalid[aliases0]": "failed",
+    "test_feature.py::test_invalid[aliases1]": "passed",
+    "test_feature.py::test_invalid[aliases2]": "passed",
+    "test_feature.py::test_invalid[aliases3]": "passed",
+    "test_feature.py::test_normalized": "failed",
+    "test_feature.py::test_registration_and_copy": "failed"
+  },
+  "phases": {
+    "test_feature.py::test_dispatch": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[aliases0]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[aliases1]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[aliases2]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[aliases3]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_normalized": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_registration_and_copy": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+--- a/src/click/termui.py
++++ b/src/click/termui.py
+@@ -327,7 +327,7 @@
+         if isinstance(tokens, str):
+             raise ValueError("Confirmation vocabulary must be an iterable of tokens")
+         tokens = tuple(tokens)
+-        if not tokens or any(not isinstance(v, str) or not v.strip() for v in tokens):
++        if (not tokens):
+             raise ValueError("Confirmation tokens must be nonempty strings")
+         return tuple(v.strip().lower() for v in tokens)
+ 

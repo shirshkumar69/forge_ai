@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="7" skipped="0" tests="7" time="0.087" timestamp="2026-11-25T11:12:25.848565+00:00" hostname="6d5359651968"><testcase classname="test_forge_feature" name="test_utc[2025-03-01]" time="0.001"><failure message="TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'">test_forge_feature.py:7: in test_utc
+    assert click.DateTime(timezone_policy="utc").convert(value,None,None)==datetime(2025,3,1,tzinfo=timezone.utc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'</failure></testcase><testcase classname="test_forge_feature" name="test_utc[value1]" time="0.000"><failure message="TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'">test_forge_feature.py:7: in test_utc
+    assert click.DateTime(timezone_policy="utc").convert(value,None,None)==datetime(2025,3,1,tzinfo=timezone.utc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'</failure></testcase><testcase classname="test_forge_feature" name="test_aware[preserve]" time="0.000"><failure message="TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'">test_forge_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'</failure></testcase><testcase classname="test_forge_feature" name="test_aware[utc]" time="0.000"><failure message="TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'">test_forge_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'</failure></testcase><testcase classname="test_forge_feature" name="test_aware[reject_naive]" time="0.000"><failure message="TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'">test_forge_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'</failure></testcase><testcase classname="test_forge_feature" name="test_reject_and_preserve" time="0.000"><failure message="TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'">test_forge_feature.py:17: in test_reject_and_preserve
+    assert click.DateTime(timezone_policy="preserve").convert("2025-03-01",None,None).tzinfo is None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid" time="0.000"><failure message="TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'">test_forge_feature.py:22: in test_invalid
+    with pytest.raises(ValueError): click.DateTime(timezone_policy="local")
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'</failure></testcase></testsuite></testsuites>

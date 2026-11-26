@@ -1,0 +1,8 @@
+FROM python:3.13-slim
+RUN apt-get update && apt-get install -y --no-install-recommends git less ca-certificates && rm -rf /var/lib/apt/lists/*
+RUN python -m pip install --no-cache-dir pytest==9.0.2
+WORKDIR /forge
+COPY backend/forge /forge/forge
+ARG BASE_COMMIT=08b803cf32ceb2ae6a772c62d5da42757a897d44
+RUN git clone https://github.com/pallets/click.git /opt/click && git -C /opt/click checkout --detach "$BASE_COMMIT" && python -m pip install --no-cache-dir -e /opt/click
+ENTRYPOINT ["python", "-m", "forge.intake", "--repo", "/opt/click", "--out", "/evidence/run"]

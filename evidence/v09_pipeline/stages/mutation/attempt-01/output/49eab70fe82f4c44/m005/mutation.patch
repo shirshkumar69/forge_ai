@@ -1,0 +1,11 @@
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -555,7 +555,7 @@
+         def apply_policy(parsed: datetime) -> datetime:
+             if self.timezone_policy == "preserve" or parsed.utcoffset() is not None:
+                 return parsed
+-            if self.timezone_policy == "utc":
++            if (self.timezone_policy != "utc"):
+                 return parsed.replace(tzinfo=timezone.utc)
+             self.fail("Timezone information is required.", param, ctx)
+ 

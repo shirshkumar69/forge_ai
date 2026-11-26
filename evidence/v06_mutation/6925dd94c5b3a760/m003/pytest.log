@@ -1,0 +1,48 @@
+.FFF....F                                                                [100%]
+=================================== FAILURES ===================================
+____________________________ test_limits[0-values1] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:316: in __init__
+    raise ValueError("completion_limit must be a non-negative integer or None")
+E   ValueError: completion_limit must be a non-negative integer or None
+____________________________ test_limits[1-values2] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:316: in __init__
+    raise ValueError("completion_limit must be a non-negative integer or None")
+E   ValueError: completion_limit must be a non-negative integer or None
+____________________________ test_limits[8-values3] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py:13: in test_limits
+    items=make(limit).get_completions([], "")
+          ^^^^^^^^^^^
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:316: in __init__
+    raise ValueError("completion_limit must be a non-negative integer or None")
+E   ValueError: completion_limit must be a non-negative integer or None
+________________________________ test_complete _________________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py:22: in test_complete
+    comp=make(1)
+         ^^^^^^^
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:316: in __init__
+    raise ValueError("completion_limit must be a non-negative integer or None")
+E   ValueError: completion_limit must be a non-negative integer or None
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py::test_limits[0-values1] - ValueError: completion_limit must be a non-negative integer or None
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py::test_limits[1-values2] - ValueError: completion_limit must be a non-negative integer or None
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py::test_limits[8-values3] - ValueError: completion_limit must be a non-negative integer or None
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6925dd94c5b3a760/tests/test_feature.py::test_complete - ValueError: completion_limit must be a non-negative integer or None
+4 failed, 5 passed in 0.09s

@@ -1,0 +1,37 @@
+...FFFFF                                                                 [100%]
+=================================== FAILURES ===================================
+_____________________________ test_accept[5-None] ______________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:13: in test_accept
+    result=CliRunner().invoke(cli,[str(code)],expected_exit_codes=allowed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:689: in invoke
+    allowed = None if (expected_exit_codes is not None) else tuple(expected_exit_codes)
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not iterable
+_________________________________ test_reject __________________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:19: in test_reject
+    with pytest.raises(AssertionError) as exc:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'AssertionError'>
+____________________________ test_invalid[allowed0] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[allowed1] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[allowed2] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[5-None] - TypeError: 'NoneType' object is not iterable
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_reject - Failed: DID NOT RAISE <class 'AssertionError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed0] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed1] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed2] - Failed: DID NOT RAISE <class 'ValueError'>
+5 failed, 3 passed in 0.13s

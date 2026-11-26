@@ -1,0 +1,258 @@
+{
+  "control": "survived",
+  "control_error": null,
+  "control_seconds": 1.325,
+  "generated": 12,
+  "invalid": 0,
+  "killed": 11,
+  "mutants": [
+    {
+      "column": 36,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_dispatch",
+        "test_feature.py::test_invalid[aliases0]",
+        "test_feature.py::test_invalid[aliases1]",
+        "test_feature.py::test_invalid[aliases2]",
+        "test_feature.py::test_invalid[aliases3]",
+        "test_feature.py::test_normalized",
+        "test_feature.py::test_registration_and_copy"
+      ],
+      "id": "m001",
+      "line": 1777,
+      "log_sha256": "d04e1ea1aa2acc352785c6405edb5664d2909fcbb53cd6011de512ec32c302b3",
+      "operator": "boolean_connector",
+      "original": "command_aliases or {}",
+      "patch_sha256": "02e9de2b9070a18ccee10aba9b327d0b796804fe798bd4561dc3fece664b49f4",
+      "path": "src/click/core.py",
+      "replacement": "((command_aliases) and ({}))",
+      "result_sha256": "83cf9fa8bf59c65ba5b4ecfd255e88a1575002ceaeffd109b3fbaef466eda356",
+      "seconds": 1.776,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_registration_and_copy"
+      ],
+      "id": "m002",
+      "line": 1840,
+      "log_sha256": "5eadc0ed449590aed4acc1b0f8c6d16946726c1165cdae84b5c0786d550970b5",
+      "operator": "comparison",
+      "original": "name in self.command_aliases",
+      "patch_sha256": "fae0303ef9848eca68088c483adf933831842e7a83cfe696b73ea3081a322e55",
+      "path": "src/click/core.py",
+      "replacement": "(name not in self.command_aliases)",
+      "result_sha256": "15be90fb65129ea77c1c84e40e4c06b6217e79cd032366943365000de7a150f7",
+      "seconds": 1.791,
+      "status": "killed"
+    },
+    {
+      "column": 33,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_dispatch",
+        "test_feature.py::test_normalized",
+        "test_feature.py::test_registration_and_copy"
+      ],
+      "id": "m003",
+      "line": 1995,
+      "log_sha256": "b51e86552fd73651dbc12073429f66ad493231c19dba59ef9f3db14cf2377ad0",
+      "operator": "discard_lookup",
+      "original": "self.command_aliases.get(cmd_name, cmd_name)",
+      "patch_sha256": "030b4535f567b640eb661a620f67bf3b24cef614cd98f3bc5d863f68396b574f",
+      "path": "src/click/core.py",
+      "replacement": "(cmd_name)",
+      "result_sha256": "22123f46b2ae4d566ca081637a91e4f60ed88fa6cb5c3d7d7241adbe7836819a",
+      "seconds": 1.804,
+      "status": "killed"
+    },
+    {
+      "column": 36,
+      "error": null,
+      "failed_tests": [],
+      "id": "m004",
+      "line": 1777,
+      "log_sha256": "33ceaa0d737d4006ec8ba3fe8bdb5c94696ba33d8c2c6ca14092b20570b1c688",
+      "operator": "drop_boolean_operand",
+      "original": "command_aliases or {}",
+      "patch_sha256": "0534988de89d4dffb638c94badf16799f2686461d95cd3a710b7fc29e95c0fcd",
+      "path": "src/click/core.py",
+      "replacement": "(command_aliases)",
+      "result_sha256": "943ff8b0a6400aaa09f3c1751e582c207112ba97302f557705a9c7a9d44ceb1a",
+      "seconds": 1.799,
+      "status": "survived"
+    },
+    {
+      "column": 16,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_dispatch",
+        "test_feature.py::test_normalized",
+        "test_feature.py::test_registration_and_copy"
+      ],
+      "id": "m005",
+      "line": 1779,
+      "log_sha256": "25d12ca9ea7ea2d17b7b3f015408afcd123ab97f5073d9dad96279d20e34e452",
+      "operator": "remove_not",
+      "original": "not isinstance(alias, str)",
+      "patch_sha256": "e01c3ac267b88a76ad0aa387810b552a765cf02e2a692ce593a931733f382b22",
+      "path": "src/click/core.py",
+      "replacement": "(isinstance(alias, str))",
+      "result_sha256": "22123f46b2ae4d566ca081637a91e4f60ed88fa6cb5c3d7d7241adbe7836819a",
+      "seconds": 1.745,
+      "status": "killed"
+    },
+    {
+      "column": 16,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_invalid[aliases0]",
+        "test_feature.py::test_invalid[aliases1]",
+        "test_feature.py::test_invalid[aliases2]",
+        "test_feature.py::test_invalid[aliases3]"
+      ],
+      "id": "m006",
+      "line": 1779,
+      "log_sha256": "dc47f19e8952a4dfa47530388b87ce8e0dca400fc206997966210a1ccba0b988",
+      "operator": "boolean_connector",
+      "original": "not isinstance(alias, str) or not alias or alias in commands\n                or not isinstance(target, str) or target not in commands",
+      "patch_sha256": "f9c2ddc7e62b22a261ff43ce5b2fa6010d7937cb10e7380bc1af5638f1091711",
+      "path": "src/click/core.py",
+      "replacement": "((not isinstance(alias, str)) and (not alias) and (alias in commands) and (not isinstance(target, str)) and (target not in commands))",
+      "result_sha256": "a40a3054696abbd207787e583eef3386bc41a7142da2afd66d2da9e42294ee5b",
+      "seconds": 1.643,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_dispatch",
+        "test_feature.py::test_normalized"
+      ],
+      "id": "m007",
+      "line": 2144,
+      "log_sha256": "9882356c1a36aba7d93b3f62a41606c87e8225d5b92c6b516476b77ca1bff4a9",
+      "operator": "comparison",
+      "original": "cmd is not None",
+      "patch_sha256": "4fa239670586e3111e73031e6093f6f184a9e977c741c46488d90b271aba82f4",
+      "path": "src/click/core.py",
+      "replacement": "(cmd is None)",
+      "result_sha256": "4ef2b7dbb302d64fe09484c1e10a6f5ef71c83cf410614107bbd5f3d273f7369",
+      "seconds": 1.649,
+      "status": "killed"
+    },
+    {
+      "column": 23,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_dispatch",
+        "test_feature.py::test_normalized"
+      ],
+      "id": "m008",
+      "line": 2145,
+      "log_sha256": "0648007c852c8c7436ff730c1875d8a1221fcbe10f44e0635f1330fa38b522a8",
+      "operator": "discard_lookup",
+      "original": "self.command_aliases.get(cmd_name, cmd_name)",
+      "patch_sha256": "99186c68a9883cf61b24c59351edcd5470bb0595dc2d1be5a0c4cd38c3d5a154",
+      "path": "src/click/core.py",
+      "replacement": "(cmd_name)",
+      "result_sha256": "4ef2b7dbb302d64fe09484c1e10a6f5ef71c83cf410614107bbd5f3d273f7369",
+      "seconds": 1.594,
+      "status": "killed"
+    },
+    {
+      "column": 36,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_dispatch",
+        "test_feature.py::test_invalid[aliases0]",
+        "test_feature.py::test_invalid[aliases1]",
+        "test_feature.py::test_invalid[aliases2]",
+        "test_feature.py::test_invalid[aliases3]",
+        "test_feature.py::test_normalized",
+        "test_feature.py::test_registration_and_copy"
+      ],
+      "id": "m009",
+      "line": 1777,
+      "log_sha256": "500d0808979fc61a2a5736202853ef838e5aa32c87a5e263f902e0df82e5b69c",
+      "operator": "drop_boolean_operand",
+      "original": "command_aliases or {}",
+      "patch_sha256": "4da92ef2e965df7158bd07f188c516aa71e89cd2bd9ceabfd4f6eda8d26b2c00",
+      "path": "src/click/core.py",
+      "replacement": "({})",
+      "result_sha256": "83cf9fa8bf59c65ba5b4ecfd255e88a1575002ceaeffd109b3fbaef466eda356",
+      "seconds": 1.605,
+      "status": "killed"
+    },
+    {
+      "column": 46,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_dispatch",
+        "test_feature.py::test_invalid[aliases3]",
+        "test_feature.py::test_normalized",
+        "test_feature.py::test_registration_and_copy"
+      ],
+      "id": "m010",
+      "line": 1779,
+      "log_sha256": "d5923736e583eabf2b4b21d7c103c49fd7cae7caffc8a3e3d541d9da26e96565",
+      "operator": "remove_not",
+      "original": "not alias",
+      "patch_sha256": "608ce52f397ed2ded4384ff9889faa1866b3755bd52a4beb9f106aa718e2252b",
+      "path": "src/click/core.py",
+      "replacement": "(alias)",
+      "result_sha256": "a9b0ebd10266dba054a0e350f0d86ad6662352298bd507ad61523342d1ef6c07",
+      "seconds": 1.601,
+      "status": "killed"
+    },
+    {
+      "column": 59,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_dispatch",
+        "test_feature.py::test_invalid[aliases0]",
+        "test_feature.py::test_normalized",
+        "test_feature.py::test_registration_and_copy"
+      ],
+      "id": "m011",
+      "line": 1779,
+      "log_sha256": "a4e4fd6e60002d66f0ac70717de938ece7cfa8b9d9d7514fbe09355f04992160",
+      "operator": "comparison",
+      "original": "alias in commands",
+      "patch_sha256": "2863bd1d6aad538c72a4a9272199a48531ddb891305965cd5444d152400c1490",
+      "path": "src/click/core.py",
+      "replacement": "(alias not in commands)",
+      "result_sha256": "50aef47e4705bef9c21353c98170a8d88f65a55c0db0b92c1d3a4b997a8eee1d",
+      "seconds": 1.662,
+      "status": "killed"
+    },
+    {
+      "column": 16,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_invalid[aliases0]",
+        "test_feature.py::test_invalid[aliases1]",
+        "test_feature.py::test_invalid[aliases2]",
+        "test_feature.py::test_invalid[aliases3]"
+      ],
+      "id": "m012",
+      "line": 1779,
+      "log_sha256": "e59858993d36483d9eacead9b887c197d5e23e8a2c06c24a68d08792a199b518",
+      "operator": "drop_boolean_operand",
+      "original": "not isinstance(alias, str) or not alias or alias in commands\n                or not isinstance(target, str) or target not in commands",
+      "patch_sha256": "7bbe3866705e8ef02fa45f38e69931654704a964d975a428efb3563afc1a9a0d",
+      "path": "src/click/core.py",
+      "replacement": "(not isinstance(alias, str))",
+      "result_sha256": "a40a3054696abbd207787e583eef3386bc41a7142da2afd66d2da9e42294ee5b",
+      "seconds": 1.599,
+      "status": "killed"
+    }
+  ],
+  "mutation_score": 0.9166666666666666,
+  "survived": 1,
+  "task": "f824b1fb0a40b3e2",
+  "title": "Support explicit command aliases"
+}

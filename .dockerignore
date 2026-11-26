@@ -1,0 +1,7 @@
+**
+!Dockerfile.model-sandbox
+!backend/
+!backend/forge/
+!backend/forge/model_sandbox_worker.py
+!backend/forge/harbor_verifier.py
+!backend/forge/intake.py

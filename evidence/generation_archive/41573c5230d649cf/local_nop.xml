@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="10" skipped="0" tests="10" time="0.105" timestamp="2026-11-25T11:12:23.535934+00:00" hostname="6d5359651968"><testcase classname="test_forge_feature" name="test_custom[ SI \n-True]" time="0.001"><failure message="assert (1 == 0)&#10; +  where 1 = &lt;Result TypeError(&quot;confirm() got an unexpected keyword argument 'yes_tokens'&quot;)&gt;.exit_code">test_forge_feature.py:13: in test_custom
+    assert result.exit_code==0 and result.output.rstrip().endswith(str(expected))
+E   assert (1 == 0)
+E    +  where 1 = &lt;Result TypeError("confirm() got an unexpected keyword argument 'yes_tokens'")&gt;.exit_code</failure></testcase><testcase classname="test_forge_feature" name="test_custom[nein\n-False]" time="0.001"><failure message="assert (1 == 0)&#10; +  where 1 = &lt;Result TypeError(&quot;confirm() got an unexpected keyword argument 'yes_tokens'&quot;)&gt;.exit_code">test_forge_feature.py:13: in test_custom
+    assert result.exit_code==0 and result.output.rstrip().endswith(str(expected))
+E   assert (1 == 0)
+E    +  where 1 = &lt;Result TypeError("confirm() got an unexpected keyword argument 'yes_tokens'")&gt;.exit_code</failure></testcase><testcase classname="test_forge_feature" name="test_custom[yes\nsi\n-True]" time="0.000"><failure message="assert (1 == 0)&#10; +  where 1 = &lt;Result TypeError(&quot;confirm() got an unexpected keyword argument 'yes_tokens'&quot;)&gt;.exit_code">test_forge_feature.py:13: in test_custom
+    assert result.exit_code==0 and result.output.rstrip().endswith(str(expected))
+E   assert (1 == 0)
+E    +  where 1 = &lt;Result TypeError("confirm() got an unexpected keyword argument 'yes_tokens'")&gt;.exit_code</failure></testcase><testcase classname="test_forge_feature" name="test_default_and_abort" time="0.000"><failure message="assert False&#10; +  where False = &lt;built-in method endswith of str object at 0xa42e08&gt;('True')&#10; +    where &lt;built-in method endswith of str object at 0xa42e08&gt; = ''.endswith&#10; +      where '' = &lt;built-in method rstrip of str object at 0xa42e08&gt;()&#10; +        where &lt;built-in method rstrip of str object at 0xa42e08&gt; = ''.rstrip&#10; +          where '' = &lt;Result TypeError(&quot;confirm() got an unexpected keyword argument 'yes_tokens'&quot;)&gt;.output&#10; +            where &lt;Result TypeError(&quot;confirm() got an unexpected keyword argument 'yes_tokens'&quot;)&gt; = run('\n', default=True, yes_tokens=['ok'])">test_forge_feature.py:18: in test_default_and_abort
+    assert run("\n",default=True,yes_tokens=["ok"]).output.rstrip().endswith("True")
+E   assert False
+E    +  where False = &lt;built-in method endswith of str object at 0xa42e08&gt;('True')
+E    +    where &lt;built-in method endswith of str object at 0xa42e08&gt; = ''.endswith
+E    +      where '' = &lt;built-in method rstrip of str object at 0xa42e08&gt;()
+E    +        where &lt;built-in method rstrip of str object at 0xa42e08&gt; = ''.rstrip
+E    +          where '' = &lt;Result TypeError("confirm() got an unexpected keyword argument 'yes_tokens'")&gt;.output
+E    +            where &lt;Result TypeError("confirm() got an unexpected keyword argument 'yes_tokens'")&gt; = run('\n', default=True, yes_tokens=['ok'])</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[yes0-None]" time="0.000"><failure message="TypeError: confirm() got an unexpected keyword argument 'yes_tokens'">test_forge_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: confirm() got an unexpected keyword argument 'yes_tokens'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[yes1-None]" time="0.000"><failure message="TypeError: confirm() got an unexpected keyword argument 'yes_tokens'">test_forge_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: confirm() got an unexpected keyword argument 'yes_tokens'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[yes2-None]" time="0.000"><failure message="TypeError: confirm() got an unexpected keyword argument 'yes_tokens'">test_forge_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: confirm() got an unexpected keyword argument 'yes_tokens'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[yes3-None]" time="0.000"><failure message="TypeError: confirm() got an unexpected keyword argument 'yes_tokens'">test_forge_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: confirm() got an unexpected keyword argument 'yes_tokens'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[ok-None]" time="0.000"><failure message="TypeError: confirm() got an unexpected keyword argument 'yes_tokens'">test_forge_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: confirm() got an unexpected keyword argument 'yes_tokens'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[yes5-no5]" time="0.000"><failure message="TypeError: confirm() got an unexpected keyword argument 'yes_tokens'">test_forge_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: confirm() got an unexpected keyword argument 'yes_tokens'</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,34 @@
+....FFFF.                                                                [100%]
+=================================== FAILURES ===================================
+_______________________________ test_invalid[-1] _______________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+______________________________ test_invalid[True] ______________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+______________________________ test_invalid[1.5] _______________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_______________________________ test_invalid[2] ________________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+                                    ^^^^^^^^^^^
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:9: in make
+    def make(limit): return BashComplete(cli, {}, "cli", "_CLI_COMPLETE", completion_limit=limit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:316: in __init__
+    ((type(completion_limit) is not int) and (completion_limit < 0))
+                                              ^^^^^^^^^^^^^^^^^^^^
+E   TypeError: '<' not supported between instances of 'str' and 'int'
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_invalid[-1] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_invalid[True] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_invalid[1.5] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_invalid[2] - TypeError: '<' not supported between instances of 'str' and 'int'
+4 failed, 5 passed in 0.25s

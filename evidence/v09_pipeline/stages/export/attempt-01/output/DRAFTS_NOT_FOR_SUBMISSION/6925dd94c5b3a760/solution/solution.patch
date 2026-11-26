@@ -1,0 +1,27 @@
+--- a/src/click/shell_completion.py
++++ b/src/click/shell_completion.py
+@@ -309,7 +309,14 @@
+         ctx_args: cabc.MutableMapping[str, t.Any],
+         prog_name: str,
+         complete_var: str,
++        *,
++        completion_limit: int | None = None,
+     ) -> None:
++        if completion_limit is not None and (
++            type(completion_limit) is not int or completion_limit < 0
++        ):
++            raise ValueError("completion_limit must be a non-negative integer or None")
++        self.completion_limit = completion_limit
+         self.cli = cli
+         self.ctx_args = ctx_args
+         self.prog_name = prog_name
+@@ -362,7 +369,8 @@
+         """
+         ctx = _resolve_context(self.cli, self.ctx_args, self.prog_name, args)
+         obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+-        return obj.shell_complete(ctx, incomplete)
++        items = obj.shell_complete(ctx, incomplete)
++        return items if self.completion_limit is None else items[:self.completion_limit]
+ 
+     def format_completion(self, item: CompletionItem[str]) -> str:
+         """Format a completion item into the form recognized by the

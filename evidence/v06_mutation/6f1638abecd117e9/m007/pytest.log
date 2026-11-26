@@ -1,0 +1,36 @@
+...F.FFF                                                                 [100%]
+=================================== FAILURES ===================================
+_____________________________ test_accept[5-None] ______________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py:13: in test_accept
+    result=CliRunner().invoke(cli,[str(code)],expected_exit_codes=allowed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:691: in invoke
+    raise ValueError("expected_exit_codes must contain integers")
+E   ValueError: expected_exit_codes must contain integers
+____________________________ test_invalid[allowed0] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:779: in invoke
+    raise AssertionError(f"Exit code {exit_code} not in {sorted(set(allowed))}")
+E   AssertionError: Exit code 0 not in []
+____________________________ test_invalid[allowed1] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:779: in invoke
+    raise AssertionError(f"Exit code {exit_code} not in {sorted(set(allowed))}")
+E   AssertionError: Exit code 0 not in [True]
+____________________________ test_invalid[allowed2] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:779: in invoke
+    raise AssertionError(f"Exit code {exit_code} not in {sorted(set(allowed))}")
+E   AssertionError: Exit code 0 not in ['0']
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[5-None] - ValueError: expected_exit_codes must contain integers
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed0] - AssertionError: Exit code 0 not in []
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed1] - AssertionError: Exit code 0 not in [True]
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed2] - AssertionError: Exit code 0 not in ['0']
+4 failed, 4 passed in 0.20s

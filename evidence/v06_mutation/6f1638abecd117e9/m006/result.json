@@ -1,0 +1,66 @@
+{
+  "collection_errors": [],
+  "exit_code": 1,
+  "nodes": [
+    "test_feature.py::test_accept[0-allowed0]",
+    "test_feature.py::test_accept[3-allowed1]",
+    "test_feature.py::test_accept[2-<genexpr>]",
+    "test_feature.py::test_accept[5-None]",
+    "test_feature.py::test_reject",
+    "test_feature.py::test_invalid[allowed0]",
+    "test_feature.py::test_invalid[allowed1]",
+    "test_feature.py::test_invalid[allowed2]"
+  ],
+  "outcomes": {
+    "test_feature.py::test_accept[0-allowed0]": "failed",
+    "test_feature.py::test_accept[2-<genexpr>]": "failed",
+    "test_feature.py::test_accept[3-allowed1]": "failed",
+    "test_feature.py::test_accept[5-None]": "failed",
+    "test_feature.py::test_invalid[allowed0]": "passed",
+    "test_feature.py::test_invalid[allowed1]": "passed",
+    "test_feature.py::test_invalid[allowed2]": "passed",
+    "test_feature.py::test_reject": "passed"
+  },
+  "phases": {
+    "test_feature.py::test_accept[0-allowed0]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_accept[2-<genexpr>]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_accept[3-allowed1]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_accept[5-None]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[allowed0]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[allowed1]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[allowed2]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_reject": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    }
+  }
+}

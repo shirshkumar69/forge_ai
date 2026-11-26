@@ -1,0 +1,51 @@
+FF...F.                                                                  [100%]
+=================================== FAILURES ===================================
+_____________________________ test_utc[2025-03-01] _____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:7: in test_utc
+    assert click.DateTime(timezone_policy="utc").convert(value,None,None)==datetime(2025,3,1,tzinfo=timezone.utc)
+E   AssertionError: assert datetime.datetime(2025, 3, 1, 0, 0) == datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc)
+E    +  where datetime.datetime(2025, 3, 1, 0, 0) = convert('2025-03-01', None, None)
+E    +    where convert = DateTime.convert
+E    +      where DateTime = <class 'click.types.DateTime'>(timezone_policy='utc')
+E    +        where <class 'click.types.DateTime'> = click.DateTime
+E    +  and   datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc) = datetime(2025, 3, 1, tzinfo=datetime.timezone.utc)
+E    +    where datetime.timezone.utc = timezone.utc
+_______________________________ test_utc[value1] _______________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:7: in test_utc
+    assert click.DateTime(timezone_policy="utc").convert(value,None,None)==datetime(2025,3,1,tzinfo=timezone.utc)
+E   AssertionError: assert datetime.datetime(2025, 3, 1, 0, 0) == datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc)
+E    +  where datetime.datetime(2025, 3, 1, 0, 0) = convert(datetime.datetime(2025, 3, 1, 0, 0), None, None)
+E    +    where convert = DateTime.convert
+E    +      where DateTime = <class 'click.types.DateTime'>(timezone_policy='utc')
+E    +        where <class 'click.types.DateTime'> = click.DateTime
+E    +  and   datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc) = datetime(2025, 3, 1, tzinfo=datetime.timezone.utc)
+E    +    where datetime.timezone.utc = timezone.utc
+___________________________ test_reject_and_preserve ___________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:17: in test_reject_and_preserve
+    assert click.DateTime(timezone_policy="preserve").convert("2025-03-01",None,None).tzinfo is None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:569: in convert
+    return apply_policy(converted)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:560: in apply_policy
+    self.fail("Timezone information is required.", param, ctx)
+src/click/types.py:223: in fail
+    raise BadParameter(message, ctx=ctx, param=param)
+E   click.exceptions.BadParameter: Timezone information is required.
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_utc[2025-03-01] - AssertionError: assert datetime.datetime(2025, 3, 1, 0, 0) == datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc)
+ +  where datetime.datetime(2025, 3, 1, 0, 0) = convert('2025-03-01', None, None)
+ +    where convert = DateTime.convert
+ +      where DateTime = <class 'click.types.DateTime'>(timezone_policy='utc')
+ +        where <class 'click.types.DateTime'> = click.DateTime
+ +  and   datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc) = datetime(2025, 3, 1, tzinfo=datetime.timezone.utc)
+ +    where datetime.timezone.utc = timezone.utc
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_utc[value1] - AssertionError: assert datetime.datetime(2025, 3, 1, 0, 0) == datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc)
+ +  where datetime.datetime(2025, 3, 1, 0, 0) = convert(datetime.datetime(2025, 3, 1, 0, 0), None, None)
+ +    where convert = DateTime.convert
+ +      where DateTime = <class 'click.types.DateTime'>(timezone_policy='utc')
+ +        where <class 'click.types.DateTime'> = click.DateTime
+ +  and   datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc) = datetime(2025, 3, 1, tzinfo=datetime.timezone.utc)
+ +    where datetime.timezone.utc = timezone.utc
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_reject_and_preserve - click.exceptions.BadParameter: Timezone information is required.
+3 failed, 4 passed in 0.09s

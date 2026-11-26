@@ -1,0 +1,73 @@
+{
+  "collection_errors": [],
+  "exit_code": 1,
+  "nodes": [
+    "test_feature.py::test_limits[None-values0]",
+    "test_feature.py::test_limits[0-values1]",
+    "test_feature.py::test_limits[1-values2]",
+    "test_feature.py::test_limits[8-values3]",
+    "test_feature.py::test_invalid[-1]",
+    "test_feature.py::test_invalid[True]",
+    "test_feature.py::test_invalid[1.5]",
+    "test_feature.py::test_invalid[2]",
+    "test_feature.py::test_complete"
+  ],
+  "outcomes": {
+    "test_feature.py::test_complete": "passed",
+    "test_feature.py::test_invalid[-1]": "failed",
+    "test_feature.py::test_invalid[1.5]": "failed",
+    "test_feature.py::test_invalid[2]": "failed",
+    "test_feature.py::test_invalid[True]": "failed",
+    "test_feature.py::test_limits[0-values1]": "passed",
+    "test_feature.py::test_limits[1-values2]": "passed",
+    "test_feature.py::test_limits[8-values3]": "passed",
+    "test_feature.py::test_limits[None-values0]": "passed"
+  },
+  "phases": {
+    "test_feature.py::test_complete": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[-1]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[1.5]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[2]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[True]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_limits[0-values1]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_limits[1-values2]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_limits[8-values3]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_limits[None-values0]": {
+      "call": "passed",
+      "setup": "passed",
+      "teardown": "passed"
+    }
+  }
+}

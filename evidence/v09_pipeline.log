@@ -1,0 +1,19 @@
+intake RUNNING
+intake DIAGNOSTIC
+discovery RUNNING
+discovery PASS
+generation RUNNING
+generation PASS
+packaging RUNNING
+packaging PASS
+mutation RUNNING
+mutation PASS
+repair RUNNING
+repair PASS
+validation RUNNING
+validation DIAGNOSTIC
+quality RUNNING
+quality PASS
+export RUNNING
+export PASS
+COMPLETE_DIAGNOSTIC

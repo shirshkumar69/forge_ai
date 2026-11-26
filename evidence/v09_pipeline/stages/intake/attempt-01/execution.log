@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "gate": "BLOCKED",
+  "declared_archive_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "local_git_commit": null,
+  "git_origin": null,
+  "git_clean_at_start": null,
+  "archive_sha256": "0961c0a5684ac146b009ef621aad71e609f6e03cae8193447499f8dd343800be",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "less_available": false,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--junitxml",
+    "/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/intake/attempt-01/output/baseline.xml"
+  ],
+  "duration_seconds": 9.76,
+  "exit_code": 1,
+  "default_suite_only": true,
+  "source_and_tests_unchanged": true,
+  "blockers": [
+    "Archive commit is declared only; verify using official Git checkout.",
+    "Required terminal pager less is missing.",
+    "Existing default pytest suite is not green."
+  ],
+  "harbor_validated": false
+}
+{'total': 2653, 'passed': 2604, 'failed': 24, 'errors': 0, 'skipped_or_xfailed': 25}

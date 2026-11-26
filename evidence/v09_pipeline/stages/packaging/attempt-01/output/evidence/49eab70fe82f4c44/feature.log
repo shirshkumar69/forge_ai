@@ -1,0 +1,46 @@
+FFFFFFF                                                                  [100%]
+=================================== FAILURES ===================================
+_____________________________ test_utc[2025-03-01] _____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:7: in test_utc
+    assert click.DateTime(timezone_policy="utc").convert(value,None,None)==datetime(2025,3,1,tzinfo=timezone.utc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+_______________________________ test_utc[value1] _______________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:7: in test_utc
+    assert click.DateTime(timezone_policy="utc").convert(value,None,None)==datetime(2025,3,1,tzinfo=timezone.utc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+_____________________________ test_aware[preserve] _____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+_______________________________ test_aware[utc] ________________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+___________________________ test_aware[reject_naive] ___________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+___________________________ test_reject_and_preserve ___________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:17: in test_reject_and_preserve
+    assert click.DateTime(timezone_policy="preserve").convert("2025-03-01",None,None).tzinfo is None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+_________________________________ test_invalid _________________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:22: in test_invalid
+    with pytest.raises(ValueError): click.DateTime(timezone_policy="local")
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_utc[2025-03-01] - TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_utc[value1] - TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_aware[preserve] - TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_aware[utc] - TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_aware[reject_naive] - TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_reject_and_preserve - TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_invalid - TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'
+7 failed in 0.07s

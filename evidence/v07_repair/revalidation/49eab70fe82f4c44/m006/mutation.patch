@@ -1,0 +1,11 @@
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -553,7 +553,7 @@
+         self, value: t.Any, param: Parameter | None, ctx: Context | None
+     ) -> datetime:
+         def apply_policy(parsed: datetime) -> datetime:
+-            if self.timezone_policy == "preserve" or parsed.utcoffset() is not None:
++            if (parsed.utcoffset() is not None):
+                 return parsed
+             if self.timezone_policy == "utc":
+                 return parsed.replace(tzinfo=timezone.utc)

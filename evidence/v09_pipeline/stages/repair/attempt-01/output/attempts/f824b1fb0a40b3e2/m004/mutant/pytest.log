@@ -1,0 +1,16 @@
+.......F                                                                 [100%]
+=================================== FAILURES ===================================
+____________________________ test_repair_no_aliases ____________________________
+../test_feature.py:38: in test_repair_no_aliases
+    group = make(None)
+            ^^^^^^^^^^
+../test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1777: in __init__
+    self.command_aliases = dict((command_aliases))
+                           ^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not iterable
+=========================== short test summary info ============================
+FAILED ../test_feature.py::test_repair_no_aliases - TypeError: 'NoneType' object is not iterable
+1 failed, 7 passed in 0.09s

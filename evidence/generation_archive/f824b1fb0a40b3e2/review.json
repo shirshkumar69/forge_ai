@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "feature_identifier_in_source": true,
+    "feature_identifier_in_tests": true,
+    "new_test_functions": true,
+    "no_skip_or_xfail_markers": true,
+    "no_solution_import_in_tests": true,
+    "patch_nonempty": true,
+    "single_allowed_source_path": true
+  },
+  "limitations": [
+    "Role separation is structural, not independent human or model review.",
+    "Semantic novelty and official validation remain pending."
+  ],
+  "structural_pass": true,
+  "test_functions": [
+    "test_dispatch",
+    "test_normalized",
+    "test_invalid",
+    "test_registration_and_copy"
+  ],
+  "tests_sha256": "1503d959a6d8d3ad0534e2be3e82ff2ba6d1a6938c6b58f2ba61e4970a37bccc"
+}

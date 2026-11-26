@@ -1,0 +1,11 @@
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1774,7 +1774,7 @@
+ 
+         #: The registered subcommands by their exported names.
+         self.commands = commands
+-        self.command_aliases = dict(command_aliases or {})
++        self.command_aliases = dict((command_aliases))
+         for alias, target in self.command_aliases.items():
+             if (not isinstance(alias, str) or not alias or alias in commands
+                 or not isinstance(target, str) or target not in commands):

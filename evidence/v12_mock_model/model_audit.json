@@ -1,0 +1,56 @@
+[
+  {
+    "input_digest": "70da48cfe7a563a74c35b24bfb575dc832c35a610bf7056c72356457abd0b0ed",
+    "output_digest": "645b1e3d4935d5b960a6462422b90852f9f921c45c8d1055a6e1cd593e00b095",
+    "provider_record": {
+      "model": "TEST_DOUBLE_NOT_LIVE",
+      "role": "feature_discovery"
+    },
+    "role": "feature_discovery"
+  },
+  {
+    "input_digest": "20cbeca1db1f1f1b72f9df54688b9af038a15d43553755963168b4748d514e24",
+    "output_digest": "2cba9bd153ca08fc665d7316fcc44b1c8c8063a00aa3a6bbc7c6ece1cdd719cd",
+    "provider_record": {
+      "model": "TEST_DOUBLE_NOT_LIVE",
+      "role": "architect"
+    },
+    "role": "architect"
+  },
+  {
+    "input_digest": "0d4aaa26963c7936f3f87535c66a270dd735eac92aeb00e6b50f6718c0de2ac3",
+    "output_digest": "79a51c0449a9176df51e5accccf049bc8c3532dda0b1322d10fbe850e62c4f8b",
+    "provider_record": {
+      "model": "TEST_DOUBLE_NOT_LIVE",
+      "role": "test_engineer"
+    },
+    "role": "test_engineer"
+  },
+  {
+    "input_digest": "0d4aaa26963c7936f3f87535c66a270dd735eac92aeb00e6b50f6718c0de2ac3",
+    "output_digest": "f211ff25447f71715c8195f0b2a2717eade90eea3bf69f46d3bd8df155005735",
+    "provider_record": {
+      "model": "TEST_DOUBLE_NOT_LIVE",
+      "role": "developer"
+    },
+    "role": "developer"
+  },
+  {
+    "input_digest": "4928e4efc52734e1b404445aa113e6915acd2c14c4be28af3eed52b0d1e002d7",
+    "output_digest": "c18e22b29ca54f58b53f2e59bcd1964f7c1098b8e6e4700b2623e26f5dc11eff",
+    "provider_record": {
+      "model": "TEST_DOUBLE_NOT_LIVE",
+      "role": "reviewer"
+    },
+    "role": "reviewer"
+  },
+  {
+    "input_digest": "de2a3a2ff605578887db2fd15400c35a434bfceb0eeee719da056e66c7707c15",
+    "output_digest": "c9a19aed0eec3e69dfa6c03f02888afadaedbf93fe0fead7f377a59f9e76521e",
+    "provider_record": {
+      "model": "TEST_DOUBLE_NOT_LIVE",
+      "role": "independent_acceptance_review"
+    },
+    "role": "independent_acceptance_review"
+  }
+]

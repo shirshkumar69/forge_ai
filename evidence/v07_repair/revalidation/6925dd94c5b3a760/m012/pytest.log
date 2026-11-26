@@ -1,0 +1,10 @@
+....F....                                                                [100%]
+=================================== FAILURES ===================================
+_______________________________ test_invalid[-1] _______________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:19: in test_invalid
+    with pytest.raises(ValueError): make(limit)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_invalid[-1] - Failed: DID NOT RAISE <class 'ValueError'>
+1 failed, 8 passed in 0.08s

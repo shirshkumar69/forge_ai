@@ -1,0 +1,28 @@
+....FFFF                                                                 [100%]
+=================================== FAILURES ===================================
+_________________________________ test_reject __________________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py:19: in test_reject
+    with pytest.raises(AssertionError) as exc:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'AssertionError'>
+____________________________ test_invalid[allowed0] ____________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[allowed1] ____________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[allowed2] ____________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py::test_reject - Failed: DID NOT RAISE <class 'AssertionError'>
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed0] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed1] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed2] - Failed: DID NOT RAISE <class 'ValueError'>
+4 failed, 4 passed in 0.13s

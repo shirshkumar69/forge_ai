@@ -1,0 +1,56 @@
+FFFFFFFF                                                                 [100%]
+=================================== FAILURES ===================================
+___________________________ test_accept[0-allowed0] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:14: in test_accept
+    assert result.exit_code==code and result.output=="output\n"
+E   assert (1 == 0)
+E    +  where 1 = <Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")>.exit_code
+___________________________ test_accept[3-allowed1] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:14: in test_accept
+    assert result.exit_code==code and result.output=="output\n"
+E   assert (1 == 3)
+E    +  where 1 = <Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")>.exit_code
+___________________________ test_accept[2-<genexpr>] ___________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:14: in test_accept
+    assert result.exit_code==code and result.output=="output\n"
+E   assert (1 == 2)
+E    +  where 1 = <Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")>.exit_code
+_____________________________ test_accept[5-None] ______________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:14: in test_accept
+    assert result.exit_code==code and result.output=="output\n"
+E   assert (1 == 5)
+E    +  where 1 = <Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")>.exit_code
+_________________________________ test_reject __________________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:19: in test_reject
+    with pytest.raises(AssertionError) as exc:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'AssertionError'>
+____________________________ test_invalid[allowed0] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[allowed1] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[allowed2] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:26: in test_invalid
+    with pytest.raises(ValueError): CliRunner().invoke(cli,["0"],expected_exit_codes=allowed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[0-allowed0] - assert (1 == 0)
+ +  where 1 = <Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")>.exit_code
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[3-allowed1] - assert (1 == 3)
+ +  where 1 = <Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")>.exit_code
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[2-<genexpr>] - assert (1 == 2)
+ +  where 1 = <Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")>.exit_code
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[5-None] - assert (1 == 5)
+ +  where 1 = <Result TypeError("Context.__init__() got an unexpected keyword argument 'expected_exit_codes'")>.exit_code
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_reject - Failed: DID NOT RAISE <class 'AssertionError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed0] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed1] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_invalid[allowed2] - Failed: DID NOT RAISE <class 'ValueError'>
+8 failed in 0.09s

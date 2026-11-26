@@ -1,0 +1,11 @@
+--- a/src/click/testing.py
++++ b/src/click/testing.py
+@@ -775,7 +775,7 @@
+                 stderr = outstreams[1].getvalue()
+                 output = outstreams[2].getvalue()
+ 
+-        if allowed is not None and exit_code not in allowed:
++        if (allowed is not None):
+             raise AssertionError(f"Exit code {exit_code} not in {sorted(set(allowed))}")
+ 
+         return Result(

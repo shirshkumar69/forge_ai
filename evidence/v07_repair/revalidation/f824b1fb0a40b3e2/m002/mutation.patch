@@ -1,0 +1,11 @@
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1837,7 +1837,7 @@
+         name = name or cmd.name
+         if name is None:
+             raise TypeError("Command has no name.")
+-        if name in self.command_aliases:
++        if (name not in self.command_aliases):
+             raise ValueError(f"Command name conflicts with alias: {name!r}")
+         _check_nested_chain(self, name, cmd, register=True)
+         self.commands[name] = cmd

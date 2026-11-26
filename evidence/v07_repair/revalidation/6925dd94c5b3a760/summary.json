@@ -1,0 +1,254 @@
+{
+  "control": "survived",
+  "control_error": null,
+  "control_seconds": 1.274,
+  "generated": 12,
+  "invalid": 0,
+  "killed": 11,
+  "mutants": [
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_complete",
+        "test_feature.py::test_limits[0-values1]",
+        "test_feature.py::test_limits[1-values2]",
+        "test_feature.py::test_limits[8-values3]",
+        "test_feature.py::test_limits[None-values0]"
+      ],
+      "id": "m001",
+      "line": 315,
+      "log_sha256": "78d5426901ba67c0936f5e2837e869e015462292b29538ad9fd722198261685b",
+      "operator": "boolean_connector",
+      "original": "completion_limit is not None and (\n            type(completion_limit) is not int or completion_limit < 0\n        )",
+      "patch_sha256": "73581516c303dbaeac11eb05711a38bc272fa6ae4c21e4137cd43ab7ab94507a",
+      "path": "src/click/shell_completion.py",
+      "replacement": "((completion_limit is not None) or (type(completion_limit) is not int or completion_limit < 0))",
+      "result_sha256": "0f2d9110e66fc408ecb3e7d963ed602b57316da5a65b4409539aecb95443b5d2",
+      "seconds": 2.1,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_invalid[-1]",
+        "test_feature.py::test_invalid[1.5]",
+        "test_feature.py::test_invalid[2]",
+        "test_feature.py::test_invalid[True]",
+        "test_feature.py::test_limits[None-values0]"
+      ],
+      "id": "m002",
+      "line": 315,
+      "log_sha256": "19d260164d03537ded9c54f698a823707304a32d233fb9584119be377e72364d",
+      "operator": "comparison",
+      "original": "completion_limit is not None",
+      "patch_sha256": "e96e555676367d8bc2a28322b88c1f636d98f79ec57051db0a15489742f9c96b",
+      "path": "src/click/shell_completion.py",
+      "replacement": "(completion_limit is None)",
+      "result_sha256": "61dc3c68b8de917d7fb682acd732dcd7f9bc758fedb7da28f3f63ba87abd6898",
+      "seconds": 2.156,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_complete",
+        "test_feature.py::test_limits[0-values1]",
+        "test_feature.py::test_limits[1-values2]",
+        "test_feature.py::test_limits[8-values3]"
+      ],
+      "id": "m003",
+      "line": 315,
+      "log_sha256": "1b4f6e70e6eba3e180d6a878132d6fc7b3c47d29b1c229663f68f5f8e101a471",
+      "operator": "drop_boolean_operand",
+      "original": "completion_limit is not None and (\n            type(completion_limit) is not int or completion_limit < 0\n        )",
+      "patch_sha256": "c71ba7a3e431a1ea93e51f30672d3e68eb2897119df94669139e39e25dd76487",
+      "path": "src/click/shell_completion.py",
+      "replacement": "(completion_limit is not None)",
+      "result_sha256": "37a5ee1a5048176d3c2ac354ec1c4f25ed3296815457254f247b1ba13e305101",
+      "seconds": 2.149,
+      "status": "killed"
+    },
+    {
+      "column": 15,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_complete",
+        "test_feature.py::test_limits[0-values1]",
+        "test_feature.py::test_limits[1-values2]"
+      ],
+      "id": "m004",
+      "line": 373,
+      "log_sha256": "2e1d7b7f66a8fa2456e0765f8d725ce81417fced9157588d37e5096ee2d2232a",
+      "operator": "force_branch",
+      "original": "items if self.completion_limit is None else items[:self.completion_limit]",
+      "patch_sha256": "3f7e46fae47761bf7fce5e1e2341aba8a50ccce9aa6e477eba65a466efc2ff1d",
+      "path": "src/click/shell_completion.py",
+      "replacement": "(items)",
+      "result_sha256": "285c08222320e47f94b24a500246adce6fdc1a624fdaf024b0861ff19a1bdc72",
+      "seconds": 2.085,
+      "status": "killed"
+    },
+    {
+      "column": 68,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_limits[0-values1]"
+      ],
+      "id": "m005",
+      "line": 316,
+      "log_sha256": "c969eda0fffb1d3ee2ba8cfa233a94bfff24a5fcf4229bf4029de06442d5c340",
+      "operator": "integer_boundary",
+      "original": "0",
+      "patch_sha256": "e9432354ddfd7878834206e50048944f5cbdebd70f4cc6cf955e8aa391ba8191",
+      "path": "src/click/shell_completion.py",
+      "replacement": "1",
+      "result_sha256": "4f65c7c9c304e033ff24e64a240afa7a7e595f1b4d0a6133b5a10ded2fc3157c",
+      "seconds": 3.401,
+      "status": "killed"
+    },
+    {
+      "column": 66,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_complete",
+        "test_feature.py::test_limits[0-values1]",
+        "test_feature.py::test_limits[1-values2]"
+      ],
+      "id": "m006",
+      "line": 373,
+      "log_sha256": "ef19b0677deac16b183ddbac979ae1e72a84e4162ab1c08b9c934a531831752f",
+      "operator": "slice_boundary",
+      "original": "self.completion_limit",
+      "patch_sha256": "86e97f57bb36900c8436decc777ccef19cf9f72cfc59951ee38525e2f98c7638",
+      "path": "src/click/shell_completion.py",
+      "replacement": "(self.completion_limit + 1)",
+      "result_sha256": "285c08222320e47f94b24a500246adce6fdc1a624fdaf024b0861ff19a1bdc72",
+      "seconds": 3.194,
+      "status": "killed"
+    },
+    {
+      "column": 12,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_invalid[-1]",
+        "test_feature.py::test_invalid[1.5]",
+        "test_feature.py::test_invalid[2]",
+        "test_feature.py::test_invalid[True]"
+      ],
+      "id": "m007",
+      "line": 316,
+      "log_sha256": "56ab304b83c6958b2acc6e444dcd5f4120894d9478c37dc6723592c1f21eda8d",
+      "operator": "boolean_connector",
+      "original": "type(completion_limit) is not int or completion_limit < 0",
+      "patch_sha256": "0d15816b057fcd6a20acd7eec07a93864b780d6c5ea48caccde5b3f5519d19b2",
+      "path": "src/click/shell_completion.py",
+      "replacement": "((type(completion_limit) is not int) and (completion_limit < 0))",
+      "result_sha256": "3c41b6ba267338f59eeb9a5f6fbf97d0af7ca767bc52a04f2e7bb12676232dc5",
+      "seconds": 3.037,
+      "status": "killed"
+    },
+    {
+      "column": 24,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_complete",
+        "test_feature.py::test_limits[0-values1]",
+        "test_feature.py::test_limits[1-values2]"
+      ],
+      "id": "m008",
+      "line": 373,
+      "log_sha256": "84c2b219b3eb2e045b053f7231c43dc73fc7aaf0e58204b07b1cd69e33563048",
+      "operator": "comparison",
+      "original": "self.completion_limit is None",
+      "patch_sha256": "9fbd1b209d62782e81b0c6b0d40849f50c3fed04cef32c853948e2917818381b",
+      "path": "src/click/shell_completion.py",
+      "replacement": "(self.completion_limit is not None)",
+      "result_sha256": "285c08222320e47f94b24a500246adce6fdc1a624fdaf024b0861ff19a1bdc72",
+      "seconds": 2.079,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_limits[None-values0]"
+      ],
+      "id": "m009",
+      "line": 315,
+      "log_sha256": "5c65af2a1272982cfd2f92236531007bd2f6c69145ff4fb8d561d4d0e07074f4",
+      "operator": "drop_boolean_operand",
+      "original": "completion_limit is not None and (\n            type(completion_limit) is not int or completion_limit < 0\n        )",
+      "patch_sha256": "8412a36a8efa66ec3b8e731a3b0aa3d3ee40ffe3b526824093473608f175c1d6",
+      "path": "src/click/shell_completion.py",
+      "replacement": "(type(completion_limit) is not int or completion_limit < 0)",
+      "result_sha256": "4141824a400cd05cb25a96bdb7f1f868e2925b0a20d237d29b587fa5518dc89a",
+      "seconds": 2.568,
+      "status": "killed"
+    },
+    {
+      "column": 15,
+      "error": null,
+      "failed_tests": [],
+      "id": "m010",
+      "line": 373,
+      "log_sha256": "05f719ef099e58af8fafe59d888eb1b75c86aaeb988db05d45df4dbd1af3b1cb",
+      "operator": "force_branch",
+      "original": "items if self.completion_limit is None else items[:self.completion_limit]",
+      "patch_sha256": "2f93d2c02953309c285294f8d2313020e0469602c2903e150656e1ce2b0e4e35",
+      "path": "src/click/shell_completion.py",
+      "replacement": "(items[:self.completion_limit])",
+      "result_sha256": "db41eadc1ca3497690e99a4596747aaf3825023943ef94c2e351e50848ff55a1",
+      "seconds": 2.503,
+      "status": "survived"
+    },
+    {
+      "column": 12,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_complete",
+        "test_feature.py::test_invalid[1.5]",
+        "test_feature.py::test_invalid[2]",
+        "test_feature.py::test_invalid[True]",
+        "test_feature.py::test_limits[0-values1]",
+        "test_feature.py::test_limits[1-values2]",
+        "test_feature.py::test_limits[8-values3]"
+      ],
+      "id": "m011",
+      "line": 316,
+      "log_sha256": "eea44d9519083b713572e431ef5774e8cf08dba76c4ac3657bce27c9938a212f",
+      "operator": "comparison",
+      "original": "type(completion_limit) is not int",
+      "patch_sha256": "bdb33d5edc80910e16f59e86830bdc69c3e7344533ab0d93a038f9fbf6046ae0",
+      "path": "src/click/shell_completion.py",
+      "replacement": "(type(completion_limit) is int)",
+      "result_sha256": "d5e9a8dee76170984fe42079365037abaa2a9d8345f7ccdd4fd59a7365268dd9",
+      "seconds": 2.056,
+      "status": "killed"
+    },
+    {
+      "column": 12,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_invalid[-1]"
+      ],
+      "id": "m012",
+      "line": 316,
+      "log_sha256": "cd6685cfbb6c09ba7e72dd38358141f7d5ecf19705f212f0587887964daed08c",
+      "operator": "drop_boolean_operand",
+      "original": "type(completion_limit) is not int or completion_limit < 0",
+      "patch_sha256": "70141735cfeaa78cb5046f044d580b97c9d4d3fb1eb46a5cfbc64dda806be07b",
+      "path": "src/click/shell_completion.py",
+      "replacement": "(type(completion_limit) is not int)",
+      "result_sha256": "14fa700926669cb486171cf870c8f9a1d49300a67de91e2ff8d8319cf8360e4c",
+      "seconds": 2.108,
+      "status": "killed"
+    }
+  ],
+  "mutation_score": 0.9166666666666666,
+  "survived": 1,
+  "task": "6925dd94c5b3a760",
+  "title": "Bound completion suggestions"
+}

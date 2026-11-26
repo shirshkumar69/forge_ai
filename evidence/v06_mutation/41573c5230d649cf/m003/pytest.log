@@ -1,0 +1,118 @@
+FFFFFFFFFF                                                               [100%]
+=================================== FAILURES ===================================
+___________________________ test_custom[ SI \n-True] ___________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:13: in test_custom
+    assert result.exit_code==0 and result.output.rstrip().endswith(str(expected))
+E   assert (1 == 0)
+E    +  where 1 = <Result SystemExit(1)>.exit_code
+__________________________ test_custom[nein\n-False] ___________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:13: in test_custom
+    assert result.exit_code==0 and result.output.rstrip().endswith(str(expected))
+E   assert (1 == 0)
+E    +  where 1 = <Result SystemExit(1)>.exit_code
+_________________________ test_custom[yes\nsi\n-True] __________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:14: in test_custom
+    assert "si/NEIN" in result.output
+E   AssertionError: assert 'si/NEIN' in 'Proceed [y/N]: yes\nTrue\n'
+E    +  where 'Proceed [y/N]: yes\nTrue\n' = <Result okay>.output
+____________________________ test_default_and_abort ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:18: in test_default_and_abort
+    assert run("\n",default=True,yes_tokens=["ok"]).output.rstrip().endswith("True")
+E   assert False
+E    +  where False = <built-in method endswith of str object at 0xa42e08>('True')
+E    +    where <built-in method endswith of str object at 0xa42e08> = ''.endswith
+E    +      where '' = <built-in method rstrip of str object at 0xa42e08>()
+E    +        where <built-in method rstrip of str object at 0xa42e08> = ''.rstrip
+E    +          where '' = <Result TypeError("'NoneType' object is not iterable")>.output
+E    +            where <Result TypeError("'NoneType' object is not iterable")> = run('\n', default=True, yes_tokens=['ok'])
+___________________________ test_invalid[yes0-None] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:335: in confirm
+    no = normalize(no_tokens, ("n", "no"))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:329: in normalize
+    tokens = tuple(tokens)
+             ^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not iterable
+___________________________ test_invalid[yes1-None] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:335: in confirm
+    no = normalize(no_tokens, ("n", "no"))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:329: in normalize
+    tokens = tuple(tokens)
+             ^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not iterable
+___________________________ test_invalid[yes2-None] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:335: in confirm
+    no = normalize(no_tokens, ("n", "no"))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:329: in normalize
+    tokens = tuple(tokens)
+             ^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not iterable
+___________________________ test_invalid[yes3-None] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:335: in confirm
+    no = normalize(no_tokens, ("n", "no"))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:329: in normalize
+    tokens = tuple(tokens)
+             ^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not iterable
+____________________________ test_invalid[ok-None] _____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:335: in confirm
+    no = normalize(no_tokens, ("n", "no"))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:329: in normalize
+    tokens = tuple(tokens)
+             ^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not iterable
+____________________________ test_invalid[yes5-no5] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:349: in confirm
+    value = _readline_prompt(visible_prompt_func, prompt, err).lower().strip()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:105: in _readline_prompt
+    return func(text)
+           ^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/_pytest/capture.py:229: in read
+    raise OSError(
+E   OSError: pytest: reading from stdin while output is captured!  Consider using `-s`.
+----------------------------- Captured stdout call -----------------------------
+Proceed [y/N]: 
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_custom[ SI \n-True] - assert (1 == 0)
+ +  where 1 = <Result SystemExit(1)>.exit_code
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_custom[nein\n-False] - assert (1 == 0)
+ +  where 1 = <Result SystemExit(1)>.exit_code
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_custom[yes\nsi\n-True] - AssertionError: assert 'si/NEIN' in 'Proceed [y/N]: yes\nTrue\n'
+ +  where 'Proceed [y/N]: yes\nTrue\n' = <Result okay>.output
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_default_and_abort - assert False
+ +  where False = <built-in method endswith of str object at 0xa42e08>('True')
+ +    where <built-in method endswith of str object at 0xa42e08> = ''.endswith
+ +      where '' = <built-in method rstrip of str object at 0xa42e08>()
+ +        where <built-in method rstrip of str object at 0xa42e08> = ''.rstrip
+ +          where '' = <Result TypeError("'NoneType' object is not iterable")>.output
+ +            where <Result TypeError("'NoneType' object is not iterable")> = run('\n', default=True, yes_tokens=['ok'])
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_invalid[yes0-None] - TypeError: 'NoneType' object is not iterable
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_invalid[yes1-None] - TypeError: 'NoneType' object is not iterable
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_invalid[yes2-None] - TypeError: 'NoneType' object is not iterable
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_invalid[yes3-None] - TypeError: 'NoneType' object is not iterable
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_invalid[ok-None] - TypeError: 'NoneType' object is not iterable
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_invalid[yes5-no5] - OSError: pytest: reading from stdin while output is captured!  Consider using `-s`.
+10 failed in 0.15s

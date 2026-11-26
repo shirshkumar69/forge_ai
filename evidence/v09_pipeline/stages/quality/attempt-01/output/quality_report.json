@@ -1,0 +1,417 @@
+{
+  "base_commit_candidate": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "candidate_count": 5,
+  "limitations": [
+    "Weights and proxies are internal heuristics, not official judging criteria or measured code coverage.",
+    "Only packaged candidates ranked; no comparison against ungenerated candidates.",
+    "Mutation evidence is local and bounded; archived hashes are consistency checks, not signed attestations.",
+    "Independent provenance, semantic novelty and generalized generation verification are intentionally fail-closed until implemented."
+  ],
+  "local_shortlist": [
+    {
+      "components": {
+        "clarity_proxy": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0,
+        "mutation_resistance": 1.0,
+        "novelty_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.8583333333333334
+      },
+      "id": "41573c5230d649cf",
+      "rank": 1,
+      "score": 97.88,
+      "title": "Configurable confirmation response vocabulary"
+    },
+    {
+      "components": {
+        "clarity_proxy": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0,
+        "mutation_resistance": 1.0,
+        "novelty_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.8333333333333333
+      },
+      "id": "f824b1fb0a40b3e2",
+      "rank": 2,
+      "score": 97.5,
+      "title": "Support explicit command aliases"
+    },
+    {
+      "components": {
+        "clarity_proxy": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0,
+        "mutation_resistance": 1.0,
+        "novelty_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.6916666666666667
+      },
+      "id": "49eab70fe82f4c44",
+      "rank": 3,
+      "score": 95.38,
+      "title": "Opt-in timezone handling for parsed dates"
+    },
+    {
+      "components": {
+        "clarity_proxy": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0,
+        "mutation_resistance": 0.9166666666666666,
+        "novelty_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.675
+      },
+      "id": "6925dd94c5b3a760",
+      "rank": 4,
+      "score": 93.04,
+      "title": "Bound completion suggestions"
+    },
+    {
+      "components": {
+        "clarity_proxy": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0,
+        "mutation_resistance": 1.0,
+        "novelty_proxy": 1.0,
+        "scope_proxy": 0.5,
+        "test_breadth_proxy": 0.6333333333333333
+      },
+      "id": "6f1638abecd117e9",
+      "rank": 5,
+      "score": 89.5,
+      "title": "Assert acceptable exit codes in CLI tests"
+    }
+  ],
+  "source_manifest_sha256": "1fa54fd9db69107bf903ea6899fc04a43b1ea263c607cbe22dfeefd8bdbe5856",
+  "status": "LOCAL_RANKING_ONLY",
+  "submission_ready": false,
+  "submission_selection": [],
+  "tasks": [
+    {
+      "blocked_by": [
+        "green_git_baseline",
+        "official_harbor_matrix",
+        "independent_upstream_provenance",
+        "semantic_upstream_novelty",
+        "generalized_generation_verified"
+      ],
+      "changed_lines": 25,
+      "components": {
+        "clarity_proxy": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0,
+        "mutation_resistance": 1.0,
+        "novelty_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.8583333333333334
+      },
+      "family": "interaction",
+      "feature_tests": 11,
+      "fresh_feature_baseline_all_fail": true,
+      "fresh_feature_oracle_all_pass": true,
+      "id": "41573c5230d649cf",
+      "local_execution_sha256": {
+        "execution/41573c5230d649cf/baseline/pytest.log": "1848f3b4524d9a1fce9d54748acf1248cd91faf3a13887484b95a71b9575c830",
+        "execution/41573c5230d649cf/baseline/result.json": "87ba84634d005f2033958f56ce7424d49b25fea95a481a7dff2fc5d02f750ee2",
+        "execution/41573c5230d649cf/oracle/pytest.log": "80cc2ecf12ffc8469e01131917b32ec0682eac22f6e92080be3e6d3a005b8aa8",
+        "execution/41573c5230d649cf/oracle/result.json": "ee3fe37696b643cd8f3f4fd66d1e4aeae0c72bf78a33796ed50e186c25217799"
+      },
+      "local_gate": true,
+      "mandatory_gates": {
+        "generalized_generation_verified": false,
+        "green_git_baseline": false,
+        "independent_upstream_provenance": false,
+        "local_feature_and_integrity": true,
+        "official_harbor_matrix": false,
+        "semantic_upstream_novelty": false
+      },
+      "mutation": {
+        "generated": 12,
+        "invalid": 0,
+        "killed": 12,
+        "mutation_score": 1.0,
+        "survived": 0
+      },
+      "package_sha256": {
+        "environment/Dockerfile": "01fedbadccc9fddd22bc4abd77e88cafc742dd2f33f94134815b10993f68f730",
+        "instruction.md": "f39f3f3caa5ada2fff344a3a306533ceba7c697186914e1a9203b552eb25ebe2",
+        "solution/solution.patch": "198150aaf5386a1ddb5c8bd4bda7ef5efd3ee96983787ecd8e8888fc6ceb976d",
+        "solution/solve.sh": "3795e6d792c1ef5b632ec869e6b76ec9d75f785c9f3b9426afd8748f3d9c1a30",
+        "task.toml": "b6452bdd3f84933a965f0b4db285cef10e9ef1f72054608ebaf5568a7ccf1c2a",
+        "tests/fail_to_pass.json": "afbc96bbdc034a5d9feadb9da0a5b21ee0cdbecbc1cee7342c2b637b36c5ce57",
+        "tests/pass_to_pass.json": "468ddb79e4bf45724f75d2d337800208d4b4bf036ca42692e22040a7fcb74180",
+        "tests/protected_files.json": "1700dbbb5696f49f4de4b3b6cbe8b04a2a5be7afb3e36bd713b8f8e05fedf5be",
+        "tests/regression_nodes.json": "03a5aec8e8154b774c78bd0d0893f4ddf3a622c6b9b69d7fd59e36f3fe89df98",
+        "tests/test.sh": "88f5c2da78e72ecb84f30b86ad8436adb6ad571a1b952c2267f8e1f17960ab03",
+        "tests/test_feature.py": "a52475e64a48e0983cdb30832acc42d6b3690e203f24e167dad4e806bb91f9bd",
+        "tests/verifier.py": "e03da21deac53421c92d03dd77dd81bd0601187b7506fba2a6fcc68fc14a586f"
+      },
+      "path": "src/click/termui.py",
+      "test_functions": 4,
+      "title": "Configurable confirmation response vocabulary"
+    },
+    {
+      "blocked_by": [
+        "green_git_baseline",
+        "official_harbor_matrix",
+        "independent_upstream_provenance",
+        "semantic_upstream_novelty",
+        "generalized_generation_verified"
+      ],
+      "changed_lines": 17,
+      "components": {
+        "clarity_proxy": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0,
+        "mutation_resistance": 1.0,
+        "novelty_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.6916666666666667
+      },
+      "family": "conversion",
+      "feature_tests": 7,
+      "fresh_feature_baseline_all_fail": true,
+      "fresh_feature_oracle_all_pass": true,
+      "id": "49eab70fe82f4c44",
+      "local_execution_sha256": {
+        "execution/49eab70fe82f4c44/baseline/pytest.log": "981f857868f0ba60d580db5dc649533d1783309e177d35bc0e0bab56e0ffeff4",
+        "execution/49eab70fe82f4c44/baseline/result.json": "069859f9809fcce39be00e9cf3dd52dc284c5b6885220047803b5ca7ac2150c9",
+        "execution/49eab70fe82f4c44/oracle/pytest.log": "229e4533d1597c28d56b8b7c42e076151a9d019effe66ced40bfb2ba3347ae36",
+        "execution/49eab70fe82f4c44/oracle/result.json": "400fc335f3017343113e0d64ef575e46e6111cb057507aa92bf689ae6d9a623f"
+      },
+      "local_gate": true,
+      "mandatory_gates": {
+        "generalized_generation_verified": false,
+        "green_git_baseline": false,
+        "independent_upstream_provenance": false,
+        "local_feature_and_integrity": true,
+        "official_harbor_matrix": false,
+        "semantic_upstream_novelty": false
+      },
+      "mutation": {
+        "generated": 8,
+        "invalid": 0,
+        "killed": 8,
+        "mutation_score": 1.0,
+        "survived": 0
+      },
+      "package_sha256": {
+        "environment/Dockerfile": "01fedbadccc9fddd22bc4abd77e88cafc742dd2f33f94134815b10993f68f730",
+        "instruction.md": "783787544924cb3ed990b80551a5935eed12a2aa4977015b096c8de26b0d295b",
+        "solution/solution.patch": "8b352f0670033b00805364b9b00b86c3963bb4ef4c41002ea86819dad9083c45",
+        "solution/solve.sh": "3795e6d792c1ef5b632ec869e6b76ec9d75f785c9f3b9426afd8748f3d9c1a30",
+        "task.toml": "b6452bdd3f84933a965f0b4db285cef10e9ef1f72054608ebaf5568a7ccf1c2a",
+        "tests/fail_to_pass.json": "d9c66e447a523286084ff77c3b1db66d03b3e1358aa5bf2a2227eddeadbaa8f2",
+        "tests/pass_to_pass.json": "468ddb79e4bf45724f75d2d337800208d4b4bf036ca42692e22040a7fcb74180",
+        "tests/protected_files.json": "1700dbbb5696f49f4de4b3b6cbe8b04a2a5be7afb3e36bd713b8f8e05fedf5be",
+        "tests/regression_nodes.json": "03a5aec8e8154b774c78bd0d0893f4ddf3a622c6b9b69d7fd59e36f3fe89df98",
+        "tests/test.sh": "88f5c2da78e72ecb84f30b86ad8436adb6ad571a1b952c2267f8e1f17960ab03",
+        "tests/test_feature.py": "0e03f3bb9b2c82944d9594260e7a77583eea936c56602af9e71abac7ec51cc13",
+        "tests/verifier.py": "e03da21deac53421c92d03dd77dd81bd0601187b7506fba2a6fcc68fc14a586f"
+      },
+      "path": "src/click/types.py",
+      "test_functions": 4,
+      "title": "Opt-in timezone handling for parsed dates"
+    },
+    {
+      "blocked_by": [
+        "green_git_baseline",
+        "official_harbor_matrix",
+        "independent_upstream_provenance",
+        "semantic_upstream_novelty",
+        "generalized_generation_verified"
+      ],
+      "changed_lines": 10,
+      "components": {
+        "clarity_proxy": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0,
+        "mutation_resistance": 0.9166666666666666,
+        "novelty_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.675
+      },
+      "family": "completion",
+      "feature_tests": 9,
+      "fresh_feature_baseline_all_fail": true,
+      "fresh_feature_oracle_all_pass": true,
+      "id": "6925dd94c5b3a760",
+      "local_execution_sha256": {
+        "execution/6925dd94c5b3a760/baseline/pytest.log": "7b5e21c68067b993d2f4004e6d5693f9a984921ed7d330064a76f96b7526ee99",
+        "execution/6925dd94c5b3a760/baseline/result.json": "6d833e5853e27d893433161e60309411706bb16d1399c1fac8958483fd90dda5",
+        "execution/6925dd94c5b3a760/oracle/pytest.log": "8b8ddcd2e7b63fe945152ea4c56d7e74f75ec09c6df6f5afe0311439df55ede7",
+        "execution/6925dd94c5b3a760/oracle/result.json": "db41eadc1ca3497690e99a4596747aaf3825023943ef94c2e351e50848ff55a1"
+      },
+      "local_gate": true,
+      "mandatory_gates": {
+        "generalized_generation_verified": false,
+        "green_git_baseline": false,
+        "independent_upstream_provenance": false,
+        "local_feature_and_integrity": true,
+        "official_harbor_matrix": false,
+        "semantic_upstream_novelty": false
+      },
+      "mutation": {
+        "generated": 12,
+        "invalid": 0,
+        "killed": 11,
+        "mutation_score": 0.9166666666666666,
+        "survived": 1
+      },
+      "package_sha256": {
+        "environment/Dockerfile": "01fedbadccc9fddd22bc4abd77e88cafc742dd2f33f94134815b10993f68f730",
+        "instruction.md": "b7cfe28c70f80b73e339cbfb1a6c099b44451567f9188cd120c773dcc98f4bb5",
+        "solution/solution.patch": "17c8f42409be4dfc28a67656446647e4ab4f6472a0f04fbf754d575a1562a1da",
+        "solution/solve.sh": "3795e6d792c1ef5b632ec869e6b76ec9d75f785c9f3b9426afd8748f3d9c1a30",
+        "task.toml": "b6452bdd3f84933a965f0b4db285cef10e9ef1f72054608ebaf5568a7ccf1c2a",
+        "tests/fail_to_pass.json": "64bcd6d174fbf7521528f342c7f33ab22de53ac5df1ce548a962a601b2bed1e3",
+        "tests/pass_to_pass.json": "468ddb79e4bf45724f75d2d337800208d4b4bf036ca42692e22040a7fcb74180",
+        "tests/protected_files.json": "1700dbbb5696f49f4de4b3b6cbe8b04a2a5be7afb3e36bd713b8f8e05fedf5be",
+        "tests/regression_nodes.json": "03a5aec8e8154b774c78bd0d0893f4ddf3a622c6b9b69d7fd59e36f3fe89df98",
+        "tests/test.sh": "88f5c2da78e72ecb84f30b86ad8436adb6ad571a1b952c2267f8e1f17960ab03",
+        "tests/test_feature.py": "017deabd4dc955b60cfc4b982e3c39abb0370dc162851be880980118d0b6093d",
+        "tests/verifier.py": "e03da21deac53421c92d03dd77dd81bd0601187b7506fba2a6fcc68fc14a586f"
+      },
+      "path": "src/click/shell_completion.py",
+      "test_functions": 3,
+      "title": "Bound completion suggestions"
+    },
+    {
+      "blocked_by": [
+        "green_git_baseline",
+        "official_harbor_matrix",
+        "independent_upstream_provenance",
+        "semantic_upstream_novelty",
+        "generalized_generation_verified"
+      ],
+      "changed_lines": 8,
+      "components": {
+        "clarity_proxy": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0,
+        "mutation_resistance": 1.0,
+        "novelty_proxy": 1.0,
+        "scope_proxy": 0.5,
+        "test_breadth_proxy": 0.6333333333333333
+      },
+      "family": "testing",
+      "feature_tests": 8,
+      "fresh_feature_baseline_all_fail": true,
+      "fresh_feature_oracle_all_pass": true,
+      "id": "6f1638abecd117e9",
+      "local_execution_sha256": {
+        "execution/6f1638abecd117e9/baseline/pytest.log": "210d5b49addabbad3dfe5c6d2f07e5912d6d1c889642e95fc9edc2fe59efcb28",
+        "execution/6f1638abecd117e9/baseline/result.json": "02e3c99371c9bd382e8c1ecf70f881593fb787c1416bb03b1415c92144fffcd8",
+        "execution/6f1638abecd117e9/oracle/pytest.log": "e8826ddf071536d75e282d791d15a7e1d8c8d6b92c8b22ddeaf8b6d4ea1e8182",
+        "execution/6f1638abecd117e9/oracle/result.json": "4822bd8fb9652d13f5a442c39d461bb423cb7f5396f376d94148278e71a216a5"
+      },
+      "local_gate": true,
+      "mandatory_gates": {
+        "generalized_generation_verified": false,
+        "green_git_baseline": false,
+        "independent_upstream_provenance": false,
+        "local_feature_and_integrity": true,
+        "official_harbor_matrix": false,
+        "semantic_upstream_novelty": false
+      },
+      "mutation": {
+        "generated": 12,
+        "invalid": 0,
+        "killed": 12,
+        "mutation_score": 1.0,
+        "survived": 0
+      },
+      "package_sha256": {
+        "environment/Dockerfile": "01fedbadccc9fddd22bc4abd77e88cafc742dd2f33f94134815b10993f68f730",
+        "instruction.md": "dbe3e5b2b857e7d758df3e2ebff1ae624fa0e2a414e343fe16e1a1ed31bb7442",
+        "solution/solution.patch": "885ee5d654a7114f8a30647ef1cb7682922e3688da2e8ba3d08217dde0287015",
+        "solution/solve.sh": "3795e6d792c1ef5b632ec869e6b76ec9d75f785c9f3b9426afd8748f3d9c1a30",
+        "task.toml": "b6452bdd3f84933a965f0b4db285cef10e9ef1f72054608ebaf5568a7ccf1c2a",
+        "tests/fail_to_pass.json": "e6c1e9ef42e882edabd1f8664f2d468777869254240a623636dbca17c852a35b",
+        "tests/pass_to_pass.json": "468ddb79e4bf45724f75d2d337800208d4b4bf036ca42692e22040a7fcb74180",
+        "tests/protected_files.json": "1700dbbb5696f49f4de4b3b6cbe8b04a2a5be7afb3e36bd713b8f8e05fedf5be",
+        "tests/regression_nodes.json": "03a5aec8e8154b774c78bd0d0893f4ddf3a622c6b9b69d7fd59e36f3fe89df98",
+        "tests/test.sh": "88f5c2da78e72ecb84f30b86ad8436adb6ad571a1b952c2267f8e1f17960ab03",
+        "tests/test_feature.py": "bc5b014380528042955710945669932f3f7cae0a53ad15407eba9baa15a3d9b5",
+        "tests/verifier.py": "e03da21deac53421c92d03dd77dd81bd0601187b7506fba2a6fcc68fc14a586f"
+      },
+      "path": "src/click/testing.py",
+      "test_functions": 3,
+      "title": "Assert acceptable exit codes in CLI tests"
+    },
+    {
+      "blocked_by": [
+        "green_git_baseline",
+        "official_harbor_matrix",
+        "independent_upstream_provenance",
+        "semantic_upstream_novelty",
+        "generalized_generation_verified"
+      ],
+      "changed_lines": 13,
+      "components": {
+        "clarity_proxy": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0,
+        "mutation_resistance": 1.0,
+        "novelty_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.8333333333333333
+      },
+      "family": "dispatch",
+      "feature_tests": 8,
+      "fresh_feature_baseline_all_fail": true,
+      "fresh_feature_oracle_all_pass": true,
+      "id": "f824b1fb0a40b3e2",
+      "local_execution_sha256": {
+        "execution/f824b1fb0a40b3e2/baseline/pytest.log": "042e875ca0b9fe656f50eb6fbf13274d49044125a614910a6c0160d649501248",
+        "execution/f824b1fb0a40b3e2/baseline/result.json": "138c7898b530a152906b506d85c5dbf317bab4c2a70ef9f959d997614708c8e0",
+        "execution/f824b1fb0a40b3e2/oracle/pytest.log": "e8826ddf071536d75e282d791d15a7e1d8c8d6b92c8b22ddeaf8b6d4ea1e8182",
+        "execution/f824b1fb0a40b3e2/oracle/result.json": "1aeeec63c3046209b2c682a23bc1461af54323e64732fcb35ca6985887a2e72c"
+      },
+      "local_gate": true,
+      "mandatory_gates": {
+        "generalized_generation_verified": false,
+        "green_git_baseline": false,
+        "independent_upstream_provenance": false,
+        "local_feature_and_integrity": true,
+        "official_harbor_matrix": false,
+        "semantic_upstream_novelty": false
+      },
+      "mutation": {
+        "generated": 12,
+        "invalid": 0,
+        "killed": 12,
+        "mutation_score": 1.0,
+        "survived": 0
+      },
+      "package_sha256": {
+        "environment/Dockerfile": "01fedbadccc9fddd22bc4abd77e88cafc742dd2f33f94134815b10993f68f730",
+        "instruction.md": "617ea0330b131f18a3bd0fd7c663628aa58c0a1598b1a37acc396589c7b95e9c",
+        "solution/solution.patch": "20d02fc5e43da8ba9ba7f1c17b0de6da2af965b826492506ebde5044c86db409",
+        "solution/solve.sh": "3795e6d792c1ef5b632ec869e6b76ec9d75f785c9f3b9426afd8748f3d9c1a30",
+        "task.toml": "b6452bdd3f84933a965f0b4db285cef10e9ef1f72054608ebaf5568a7ccf1c2a",
+        "tests/fail_to_pass.json": "2292d6d0160a1ea424a66a95664f1e1d67d52a474aa2129ac30288752ed3e386",
+        "tests/pass_to_pass.json": "468ddb79e4bf45724f75d2d337800208d4b4bf036ca42692e22040a7fcb74180",
+        "tests/protected_files.json": "1700dbbb5696f49f4de4b3b6cbe8b04a2a5be7afb3e36bd713b8f8e05fedf5be",
+        "tests/regression_nodes.json": "03a5aec8e8154b774c78bd0d0893f4ddf3a622c6b9b69d7fd59e36f3fe89df98",
+        "tests/test.sh": "88f5c2da78e72ecb84f30b86ad8436adb6ad571a1b952c2267f8e1f17960ab03",
+        "tests/test_feature.py": "c4c524ba2d292182cd7f424e85675bd7b114259e595e88315aad0aee3de75b9a",
+        "tests/verifier.py": "e03da21deac53421c92d03dd77dd81bd0601187b7506fba2a6fcc68fc14a586f"
+      },
+      "path": "src/click/core.py",
+      "test_functions": 5,
+      "title": "Support explicit command aliases"
+    }
+  ],
+  "weights": {
+    "clarity_proxy": 15,
+    "diversity": 10,
+    "evidence_integrity": 10,
+    "mutation_resistance": 25,
+    "novelty_proxy": 15,
+    "scope_proxy": 10,
+    "test_breadth_proxy": 15
+  }
+}

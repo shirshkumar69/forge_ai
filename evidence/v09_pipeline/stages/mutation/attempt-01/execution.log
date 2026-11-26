@@ -1,0 +1,23 @@
+Configurable confirmation response vocabulary {'killed': 11, 'survived': 1, 'invalid': 0}
+Opt-in timezone handling for parsed dates {'killed': 8, 'survived': 0, 'invalid': 0}
+Bound completion suggestions {'killed': 11, 'survived': 1, 'invalid': 0}
+Assert acceptable exit codes in CLI tests {'killed': 12, 'survived': 0, 'invalid': 0}
+Support explicit command aliases {'killed': 11, 'survived': 1, 'invalid': 0}
+{
+  "status": "LOCAL_MUTATION_EVIDENCE_ONLY",
+  "source_manifest_sha256": "1fa54fd9db69107bf903ea6899fc04a43b1ea263c607cbe22dfeefd8bdbe5856",
+  "inputs_unchanged": true,
+  "official_harbor": false,
+  "scope": "feature tests only; trusted local execution, not a sandbox",
+  "max_mutants_per_task": 12,
+  "killed": 53,
+  "survived": 3,
+  "invalid": 0,
+  "generated": 56,
+  "mutation_score": 0.9464285714285714,
+  "limitations": [
+    "Survivors may be equivalent or reveal missing coverage; not adjudicated.",
+    "Invalid mutants excluded from score, reported separately.",
+    "No regression or Harbor execution in mutation runs."
+  ]
+}

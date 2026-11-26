@@ -1,0 +1,9 @@
+[
+  "test_feature.py::test_aware[preserve]",
+  "test_feature.py::test_aware[reject_naive]",
+  "test_feature.py::test_aware[utc]",
+  "test_feature.py::test_invalid",
+  "test_feature.py::test_reject_and_preserve",
+  "test_feature.py::test_utc[2025-03-01]",
+  "test_feature.py::test_utc[value1]"
+]

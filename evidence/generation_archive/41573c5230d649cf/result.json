@@ -1,0 +1,79 @@
+{
+  "changed_paths": [
+    "src/click/termui.py"
+  ],
+  "id": "41573c5230d649cf",
+  "identifier": "yes_tokens",
+  "local_feature_gate": true,
+  "local_nop": {
+    "errors": 0,
+    "exit_code": 1,
+    "failed": 10,
+    "failure_cases": [
+      {
+        "class": "test_forge_feature",
+        "message": "assert (1 == 0)\n +  where 1 = <Result TypeError(\"confirm() got an unexpected keyword argument 'yes_tokens'\")>.exit_code",
+        "name": "test_custom[ SI \\n-True]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "assert (1 == 0)\n +  where 1 = <Result TypeError(\"confirm() got an unexpected keyword argument 'yes_tokens'\")>.exit_code",
+        "name": "test_custom[nein\\n-False]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "assert (1 == 0)\n +  where 1 = <Result TypeError(\"confirm() got an unexpected keyword argument 'yes_tokens'\")>.exit_code",
+        "name": "test_custom[yes\\nsi\\n-True]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "assert False\n +  where False = <built-in method endswith of str object at 0xa42e08>('True')\n +    where <built-in method endswith of str object at 0xa42e08> = ''.endswith\n +      where '' = <built-in method rstrip of str object at 0xa42e08>()\n +        where <built-in method rstrip of str object at 0xa42e08> = ''.rstrip\n +          where '' = <Result TypeError(\"confirm() got an unexpected keyword argument 'yes_tokens'\")>.output\n +            where <Result TypeError(\"confirm() got an unexpected keyword argument 'yes_tokens'\")> = run('\\n', default=True, yes_tokens=['ok'])",
+        "name": "test_default_and_abort"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+        "name": "test_invalid[yes0-None]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+        "name": "test_invalid[yes1-None]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+        "name": "test_invalid[yes2-None]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+        "name": "test_invalid[yes3-None]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+        "name": "test_invalid[ok-None]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: confirm() got an unexpected keyword argument 'yes_tokens'",
+        "name": "test_invalid[yes5-no5]"
+      }
+    ],
+    "passed": 0,
+    "skipped_or_xfailed": 0,
+    "total": 10
+  },
+  "local_oracle": {
+    "errors": 0,
+    "exit_code": 0,
+    "failed": 0,
+    "failure_cases": [],
+    "passed": 10,
+    "skipped_or_xfailed": 0,
+    "total": 10
+  },
+  "status": "DRAFT_ONLY",
+  "structural_pass": true
+}

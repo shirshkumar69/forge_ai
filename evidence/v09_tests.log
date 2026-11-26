@@ -1,0 +1,127 @@
+test_deterministic_rank (test_discovery.DiscoveryTests.test_deterministic_rank) ... ok
+test_diversity_penalty (test_discovery.DiscoveryTests.test_diversity_penalty) ... ok
+test_draft_gate_and_evidence (test_discovery.DiscoveryTests.test_draft_gate_and_evidence) ... ok
+test_existing_identifier_rejected (test_discovery.DiscoveryTests.test_existing_identifier_rejected) ... ok
+test_grounded_rules (test_discovery.DiscoveryTests.test_grounded_rules) ... ok
+test_invalid_and_duplicate (test_discovery.DiscoveryTests.test_invalid_and_duplicate) ... ok
+test_model_missing_credentials (test_discovery.DiscoveryTests.test_model_missing_credentials) ... ok
+test_model_response_mock (test_discovery.DiscoveryTests.test_model_response_mock) ... ok
+test_refuse_nonempty_output (test_discovery.DiscoveryTests.test_refuse_nonempty_output) ... ok
+test_refuse_source_output (test_discovery.DiscoveryTests.test_refuse_source_output) ... ok
+test_all_contracts_have_tests (test_generation.GenerationTests.test_all_contracts_have_tests) ... ok
+test_edit_rejects_ambiguous (test_generation.GenerationTests.test_edit_rejects_ambiguous) ... ok
+test_edit_rejects_missing (test_generation.GenerationTests.test_edit_rejects_missing) ... ok
+test_method_scope (test_generation.GenerationTests.test_method_scope) ... ok
+test_model_role_separation (test_generation.GenerationTests.test_model_role_separation) ... ok
+test_model_schema_failure (test_generation.GenerationTests.test_model_schema_failure) ... ok
+test_reviewer_rejects_other_path (test_generation.GenerationTests.test_reviewer_rejects_other_path) ... ok
+test_reviewer_rejects_skip (test_generation.GenerationTests.test_reviewer_rejects_skip) ... ok
+test_wrong_anchor (test_generation.GenerationTests.test_wrong_anchor) ... ok
+test_archive_commit (test_intake.IntakeTests.test_archive_commit) ... ok
+test_archive_traversal_rejected (test_intake.IntakeTests.test_archive_traversal_rejected) ... ok
+test_inventory_manifest (test_intake.IntakeTests.test_inventory_manifest) ... ok
+test_junit (test_intake.IntakeTests.test_junit) ... ok
+test_changed_line_only (test_mutation.MutationTests.test_changed_line_only) ... ok
+test_collection_error (test_mutation.MutationTests.test_collection_error) ... ok
+test_crash (test_mutation.MutationTests.test_crash) ... ok
+test_determinism_and_limit (test_mutation.MutationTests.test_determinism_and_limit) ... ok
+test_exit_inconsistent (test_mutation.MutationTests.test_exit_inconsistent) ... ok
+test_killed (test_mutation.MutationTests.test_killed) ... ok
+test_missing_test (test_mutation.MutationTests.test_missing_test) ... ok
+test_no_changes (test_mutation.MutationTests.test_no_changes) ... ok
+test_setup_failure (test_mutation.MutationTests.test_setup_failure) ... ok
+test_skip (test_mutation.MutationTests.test_skip) ... ok
+test_survived (test_mutation.MutationTests.test_survived) ... ok
+test_unicode_offsets (test_mutation.MutationTests.test_unicode_offsets) ... ok
+test_bundled_packages (test_packaging.TestVerifier.test_bundled_packages) ... ok
+test_crash (test_packaging.TestVerifier.test_crash) ... ok
+test_feature_skip (test_packaging.TestVerifier.test_feature_skip) ... ok
+test_missing_feature (test_packaging.TestVerifier.test_missing_feature) ... ok
+test_missing_regression (test_packaging.TestVerifier.test_missing_regression) ... ok
+test_nop (test_packaging.TestVerifier.test_nop) ... ok
+test_oracle (test_packaging.TestVerifier.test_oracle) ... ok
+test_partial (test_packaging.TestVerifier.test_partial) ... ok
+test_regression_failure (test_packaging.TestVerifier.test_regression_failure) ... ok
+test_regression_skip_bypass (test_packaging.TestVerifier.test_regression_skip_bypass) ... ok
+test_atomic_state (test_pipeline.PipelineTests.test_atomic_state) ... ok
+test_incomplete_generation (test_pipeline.PipelineTests.test_incomplete_generation) ... ok
+test_repair_regression (test_pipeline.PipelineTests.test_repair_regression) ... ok
+test_retry_resume_tamper (test_pipeline.PipelineTests.test_retry_resume_tamper) ... {
+  "schema_version": 1,
+  "mode": "rules",
+  "model": null,
+  "base_commit_candidate": null,
+  "archive_sha256": null,
+  "source_manifest_sha256": "b15d9dd8f10931eb95c18d5cea976042cce4110572a8d4b911f7ebe4bfadf41a",
+  "source_and_tests_unchanged": true,
+  "baseline_gate_passed": false,
+  "indexed_callable_count": 2,
+  "proposed_count": 2,
+  "accepted_count": 2,
+  "rejected_count": 0,
+  "selected_count": 2,
+  "requested_count": 5,
+  "distinct_selected_families": 2,
+  "distinct_selected_modules": 1,
+  "status": "DRAFT_CANDIDATES_ONLY",
+  "upstream_novelty_verified": false,
+  "harbor_validated": false,
+  "generation_ready": false,
+  "blockers": [
+    "Behavioral and current-upstream novelty require independent verification.",
+    "No feature tests, patches or Harbor validation yet.",
+    "Clean matching Git baseline not established."
+  ]
+}
+intake RUNNING
+intake FAILED
+intake RUNNING
+intake PASS
+intake REUSED
+ok
+test_source_change (test_pipeline.PipelineTests.test_source_change) ... ok
+test_strict_export (test_pipeline.PipelineTests.test_strict_export) ... ok
+test_strict_intake_blocks (test_pipeline.PipelineTests.test_strict_intake_blocks) ... ok
+test_validation_not_pass (test_pipeline.PipelineTests.test_validation_not_pass) ... ok
+test_deterministic (test_quality.QualityTests.test_deterministic) ... ok
+test_diversity (test_quality.QualityTests.test_diversity) ... ok
+test_duplicate_identity (test_quality.QualityTests.test_duplicate_identity) ... ok
+test_hard_gate (test_quality.QualityTests.test_hard_gate) ... ok
+test_invalid_score (test_quality.QualityTests.test_invalid_score) ... ok
+test_limit (test_quality.QualityTests.test_limit) ... ok
+test_local_rejection (test_quality.QualityTests.test_local_rejection) ... ok
+test_missing_harbor (test_quality.QualityTests.test_missing_harbor) ... ok
+test_mutation_record (test_quality.QualityTests.test_mutation_record) ... ok
+test_no_filler (test_quality.QualityTests.test_no_filler) ... ok
+test_preflight_only (test_quality.QualityTests.test_preflight_only) ... ok
+test_score_full (test_quality.QualityTests.test_score_full) ... ok
+test_unknown_dimension (test_quality.QualityTests.test_unknown_dimension) ... ok
+test_weights (test_quality.QualityTests.test_weights) ... ok
+test_aliases (test_repair.RepairTests.test_aliases) ... ok
+test_all_fail (test_repair.RepairTests.test_all_fail) ... ok
+test_confirmation (test_repair.RepairTests.test_confirmation) ... ok
+test_contract_required (test_repair.RepairTests.test_contract_required) ... ok
+test_missing_rejected (test_repair.RepairTests.test_missing_rejected) ... ok
+test_no_repair_killed (test_repair.RepairTests.test_no_repair_killed) ... ok
+test_partial_failure_rejected (test_repair.RepairTests.test_partial_failure_rejected) ... ok
+test_setup_error_rejected (test_repair.RepairTests.test_setup_error_rejected) ... ok
+test_unknown_not_forced (test_repair.RepairTests.test_unknown_not_forced) ... ok
+test_blocked_preflight (test_validation.ValidationTests.test_blocked_preflight) ... ok
+test_controller_sequence (test_validation.ValidationTests.test_controller_sequence) ... ok
+test_duplicate_trials (test_validation.ValidationTests.test_duplicate_trials) ... ok
+test_exception (test_validation.ValidationTests.test_exception) ... ok
+test_false_zero (test_validation.ValidationTests.test_false_zero) ... ok
+test_job_average_not_trial (test_validation.ValidationTests.test_job_average_not_trial) ... ok
+test_missing_feature (test_validation.ValidationTests.test_missing_feature) ... ok
+test_missing_verdict (test_validation.ValidationTests.test_missing_verdict) ... ok
+test_preflight_missing (test_validation.ValidationTests.test_preflight_missing) ... ok
+test_rewards (test_validation.ValidationTests.test_rewards) ... ok
+test_valid_nop (test_validation.ValidationTests.test_valid_nop) ... ok
+test_valid_oracle (test_validation.ValidationTests.test_valid_oracle) ... ok
+test_wrong_agent (test_validation.ValidationTests.test_wrong_agent) ... ok
+test_wrong_reward (test_validation.ValidationTests.test_wrong_reward) ... ok
+
+----------------------------------------------------------------------
+Ran 90 tests in 0.167s
+
+OK

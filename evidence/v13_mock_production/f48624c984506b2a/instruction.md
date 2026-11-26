@@ -1,0 +1,1 @@
+Synthetic fixture: add keyword-only fallback_color to resolve_color_default; preserve existing behavior by default. Explicit colors and active context override fallback.

@@ -1,0 +1,35 @@
+{
+  "base_commit_candidate": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "candidate_count": 1,
+  "draft_count": 0,
+  "mode": "MOCK_PROVIDER_NO_EXECUTION",
+  "model_calls": 6,
+  "official_harbor": "NOT_RUN",
+  "ranking_method": "sampled mutation detection only; unexecuted candidates are unranked",
+  "reviewed_count": 1,
+  "source_unchanged": true,
+  "status": "REVIEWED_DRAFTS",
+  "submission_count": 0,
+  "submission_ready": false,
+  "tasks": [
+    {
+      "family": "configuration",
+      "id": "f48624c984506b2a",
+      "mandatory_gates": {
+        "official_harbor": false,
+        "sandbox": false,
+        "semantic_novelty": false,
+        "upstream_provenance": false
+      },
+      "module": "src/click/globals.py",
+      "mutation_score": null,
+      "patch_paths": [
+        "src/click/globals.py"
+      ],
+      "rank": null,
+      "status": "REVIEWED_UNEXECUTED",
+      "submission_eligible": false,
+      "title": "Explicit fallback color policy"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "accepted_repairs": 2,
+  "actions": [
+    {
+      "contract_clause": "uppercase the default token",
+      "gates": {
+        "all_baseline_tests_fail": true,
+        "all_oracle_tests_pass": true,
+        "target_mutant_killed": true
+      },
+      "mutant": "m004",
+      "status": "ACCEPTED_LOCAL",
+      "task": "41573c5230d649cf",
+      "test": "test_repair_affirmative_hint",
+      "title": "Configurable confirmation response vocabulary"
+    },
+    {
+      "mutant": "m010",
+      "reason": "No supported contract-derived repair rule; equivalence not established.",
+      "status": "UNRESOLVED",
+      "task": "6925dd94c5b3a760",
+      "title": "Bound completion suggestions"
+    },
+    {
+      "contract_clause": "Do not change groups without aliases",
+      "gates": {
+        "all_baseline_tests_fail": true,
+        "all_oracle_tests_pass": true,
+        "target_mutant_killed": true
+      },
+      "mutant": "m004",
+      "status": "ACCEPTED_LOCAL",
+      "task": "f824b1fb0a40b3e2",
+      "test": "test_repair_no_aliases",
+      "title": "Support explicit command aliases"
+    }
+  ],
+  "after": {
+    "generated": 56,
+    "invalid": 0,
+    "killed": 55,
+    "mutation_score": 0.9821428571428571,
+    "survived": 1
+  },
+  "before": {
+    "generated": 56,
+    "invalid": 0,
+    "killed": 53,
+    "mutation_score": 0.9464285714285714,
+    "survived": 3
+  },
+  "feature_tests_after": 43,
+  "feature_tests_before": 41,
+  "inputs_unchanged": true,
+  "limitations": [
+    "Authored repair rules for two known contract gaps, not general autonomous reasoning.",
+    "Unresolved mutants are retained in the denominator.",
+    "No official Harbor or regression rerun in repair stage."
+  ],
+  "no_previous_kills_lost": true,
+  "official_harbor": false,
+  "same_mutant_set": true,
+  "status": "LOCAL_REPAIR_EVIDENCE_ONLY"
+}

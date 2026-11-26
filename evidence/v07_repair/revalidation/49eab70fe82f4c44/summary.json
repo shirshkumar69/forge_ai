@@ -1,0 +1,176 @@
+{
+  "control": "survived",
+  "control_error": null,
+  "control_seconds": 1.42,
+  "generated": 8,
+  "invalid": 0,
+  "killed": 8,
+  "mutants": [
+    {
+      "column": 15,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_aware[reject_naive]",
+        "test_feature.py::test_aware[utc]",
+        "test_feature.py::test_reject_and_preserve"
+      ],
+      "id": "m001",
+      "line": 556,
+      "log_sha256": "e9e98665258c15e55fff86e25d590beb20eefeeb3e6203a15f1e36ecf3197ac3",
+      "operator": "boolean_connector",
+      "original": "self.timezone_policy == \"preserve\" or parsed.utcoffset() is not None",
+      "patch_sha256": "536a094e112d550b93504b7f257cb30880e24828f5731b41cbaa5f422daa4de5",
+      "path": "src/click/types.py",
+      "replacement": "((self.timezone_policy == \"preserve\") and (parsed.utcoffset() is not None))",
+      "result_sha256": "aeb191a3af4dbb25ce89565e047fffdbfb356270571f5de4e87eb6a0f9fd325f",
+      "seconds": 3.523,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_aware[preserve]",
+        "test_feature.py::test_aware[reject_naive]",
+        "test_feature.py::test_aware[utc]",
+        "test_feature.py::test_invalid",
+        "test_feature.py::test_reject_and_preserve",
+        "test_feature.py::test_utc[2025-03-01]",
+        "test_feature.py::test_utc[value1]"
+      ],
+      "id": "m002",
+      "line": 531,
+      "log_sha256": "d16e64c8df288c03231d5e1470cd55e38d111dfaea3556c7f1bb2e2947e05c11",
+      "operator": "comparison",
+      "original": "timezone_policy not in (\"preserve\", \"utc\", \"reject_naive\")",
+      "patch_sha256": "fb64b71b19138bbf5222e3e08a7251fe232b65c0d237e3d26bf48f4b8be4f73b",
+      "path": "src/click/types.py",
+      "replacement": "(timezone_policy in (\"preserve\", \"utc\", \"reject_naive\"))",
+      "result_sha256": "069859f9809fcce39be00e9cf3dd52dc284c5b6885220047803b5ca7ac2150c9",
+      "seconds": 2.559,
+      "status": "killed"
+    },
+    {
+      "column": 23,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_utc[2025-03-01]",
+        "test_feature.py::test_utc[value1]"
+      ],
+      "id": "m003",
+      "line": 559,
+      "log_sha256": "43132e6da9c26fce48af3f37b5302264b9130128ffe02900051c01aa66e22213",
+      "operator": "discard_transform",
+      "original": "parsed.replace(tzinfo=timezone.utc)",
+      "patch_sha256": "7586358a2017de10297dd57a270d74fb5e1c5c870c05a03a382e062d6157d53a",
+      "path": "src/click/types.py",
+      "replacement": "(parsed)",
+      "result_sha256": "7b53c013b052c0ece63b12ce694d58bee6cae4cba1414eb6436c9aac34771db6",
+      "seconds": 3.422,
+      "status": "killed"
+    },
+    {
+      "column": 15,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_aware[reject_naive]",
+        "test_feature.py::test_aware[utc]"
+      ],
+      "id": "m004",
+      "line": 556,
+      "log_sha256": "71adbbcee20d28725f3ebb5a510d1e09bf32c7b6238f99875299ce61c07a04be",
+      "operator": "drop_boolean_operand",
+      "original": "self.timezone_policy == \"preserve\" or parsed.utcoffset() is not None",
+      "patch_sha256": "0ca4583127425b675c0c7ea7271ad56da7cd43c428f518e25a66ccccb1b54485",
+      "path": "src/click/types.py",
+      "replacement": "(self.timezone_policy == \"preserve\")",
+      "result_sha256": "b43d6f40b479e59f68af461575256c2001129aa6c7edc0157797a86f5f3347d5",
+      "seconds": 2.408,
+      "status": "killed"
+    },
+    {
+      "column": 15,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_reject_and_preserve",
+        "test_feature.py::test_utc[2025-03-01]",
+        "test_feature.py::test_utc[value1]"
+      ],
+      "id": "m005",
+      "line": 558,
+      "log_sha256": "f014c68db34f2b40d524a3eec0a601b7425f42b1a7fa92b6f6d85f3436fd6d21",
+      "operator": "comparison",
+      "original": "self.timezone_policy == \"utc\"",
+      "patch_sha256": "a350ed48b63547b1c519889c3eafe6522c013d9c8d9a4d53dc78fc38b8baae74",
+      "path": "src/click/types.py",
+      "replacement": "(self.timezone_policy != \"utc\")",
+      "result_sha256": "7469781b676c8b63b86ff8554e5f6780652efd882ca6ca59d94d97aff33da27a",
+      "seconds": 2.567,
+      "status": "killed"
+    },
+    {
+      "column": 15,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_reject_and_preserve"
+      ],
+      "id": "m006",
+      "line": 556,
+      "log_sha256": "bff70fe7f5ca15e3ce938855446e6b233f509b529a2000c000852aeffa48e7db",
+      "operator": "drop_boolean_operand",
+      "original": "self.timezone_policy == \"preserve\" or parsed.utcoffset() is not None",
+      "patch_sha256": "928892673f385b758a82ada09f55b7a366337cd6820fc66f34f7b88116b82127",
+      "path": "src/click/types.py",
+      "replacement": "(parsed.utcoffset() is not None)",
+      "result_sha256": "36b7bdac0b5b5d50d1522fbdacd57edf96e27477beb1c20c0017e00cd46463bb",
+      "seconds": 2.312,
+      "status": "killed"
+    },
+    {
+      "column": 15,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_reject_and_preserve",
+        "test_feature.py::test_utc[2025-03-01]",
+        "test_feature.py::test_utc[value1]"
+      ],
+      "id": "m007",
+      "line": 556,
+      "log_sha256": "337200396c0f271f5118a7d14865f9d606b8cb42e50af38795791eec59f810b3",
+      "operator": "comparison",
+      "original": "self.timezone_policy == \"preserve\"",
+      "patch_sha256": "f9b011effab0b530e3b7d2b3bb25ffc3bbcc2c398e4d4ddc9abb37471bce1032",
+      "path": "src/click/types.py",
+      "replacement": "(self.timezone_policy != \"preserve\")",
+      "result_sha256": "7469781b676c8b63b86ff8554e5f6780652efd882ca6ca59d94d97aff33da27a",
+      "seconds": 1.743,
+      "status": "killed"
+    },
+    {
+      "column": 53,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_aware[reject_naive]",
+        "test_feature.py::test_aware[utc]",
+        "test_feature.py::test_reject_and_preserve",
+        "test_feature.py::test_utc[2025-03-01]",
+        "test_feature.py::test_utc[value1]"
+      ],
+      "id": "m008",
+      "line": 556,
+      "log_sha256": "e955a1e0aad6f3cf86017e911b5979eb0b74aedccb3b13895e3ee65db4aca14f",
+      "operator": "comparison",
+      "original": "parsed.utcoffset() is not None",
+      "patch_sha256": "5951c4c19fe3fa99d2c2e94205b8c26e9e8f88cb5b09696f72fc5463fb5885b4",
+      "path": "src/click/types.py",
+      "replacement": "(parsed.utcoffset() is None)",
+      "result_sha256": "645509785c376fd522150bdd1c2d60289dfa7ea737304f3c881b59a27da5d093",
+      "seconds": 1.608,
+      "status": "killed"
+    }
+  ],
+  "mutation_score": 1.0,
+  "survived": 0,
+  "task": "49eab70fe82f4c44",
+  "title": "Opt-in timezone handling for parsed dates"
+}

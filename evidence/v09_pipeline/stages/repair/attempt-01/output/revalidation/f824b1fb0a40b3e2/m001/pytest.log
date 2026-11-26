@@ -1,0 +1,73 @@
+FFFFFFFF                                                                 [100%]
+=================================== FAILURES ===================================
+________________________________ test_dispatch _________________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:14: in test_dispatch
+    assert group.get_command(click.Context(group),"d") is deploy
+E   AssertionError: assert None is deploy
+E    +  where None = get_command(<click.core.Context object at 0x7f5bbb390c20>, 'd')
+E    +    where get_command = <Group None>.get_command
+E    +    and   <click.core.Context object at 0x7f5bbb390c20> = <class 'click.core.Context'>(<Group None>)
+E    +      where <class 'click.core.Context'> = click.Context
+_______________________________ test_normalized ________________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:23: in test_normalized
+    assert result.exit_code==0 and result.output=="deploy:site\n"
+E   assert (2 == 0)
+E    +  where 2 = <Result SystemExit(2)>.exit_code
+____________________________ test_invalid[aliases0] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[aliases1] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[aliases2] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+____________________________ test_invalid[aliases3] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________________________ test_registration_and_copy __________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:33: in test_registration_and_copy
+    assert group.get_command(click.Context(group),"d") is deploy
+E   AssertionError: assert None is deploy
+E    +  where None = get_command(<click.core.Context object at 0x7f5bbb553b10>, 'd')
+E    +    where get_command = <Group None>.get_command
+E    +    and   <click.core.Context object at 0x7f5bbb553b10> = <class 'click.core.Context'>(<Group None>)
+E    +      where <class 'click.core.Context'> = click.Context
+____________________________ test_repair_no_aliases ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:38: in test_repair_no_aliases
+    group = make(None)
+            ^^^^^^^^^^
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1777: in __init__
+    self.command_aliases = dict(((command_aliases) and ({})))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not iterable
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_dispatch - AssertionError: assert None is deploy
+ +  where None = get_command(<click.core.Context object at 0x7f5bbb390c20>, 'd')
+ +    where get_command = <Group None>.get_command
+ +    and   <click.core.Context object at 0x7f5bbb390c20> = <class 'click.core.Context'>(<Group None>)
+ +      where <class 'click.core.Context'> = click.Context
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_normalized - assert (2 == 0)
+ +  where 2 = <Result SystemExit(2)>.exit_code
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases0] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases1] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases2] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases3] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_registration_and_copy - AssertionError: assert None is deploy
+ +  where None = get_command(<click.core.Context object at 0x7f5bbb553b10>, 'd')
+ +    where get_command = <Group None>.get_command
+ +    and   <click.core.Context object at 0x7f5bbb553b10> = <class 'click.core.Context'>(<Group None>)
+ +      where <class 'click.core.Context'> = click.Context
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/repair/attempt-01/output/packages/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_repair_no_aliases - TypeError: 'NoneType' object is not iterable
+8 failed in 0.17s

@@ -1,0 +1,11 @@
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1776,7 +1776,7 @@
+         self.commands = commands
+         self.command_aliases = dict(command_aliases or {})
+         for alias, target in self.command_aliases.items():
+-            if (not isinstance(alias, str) or not alias or alias in commands
++            if (not isinstance(alias, str) or not alias or (alias not in commands)
+                 or not isinstance(target, str) or target not in commands):
+                 raise ValueError(f"Invalid command alias: {alias!r}")
+ 

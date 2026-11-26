@@ -1,0 +1,5 @@
+Inline browser document with fetch bridge to actual local API. Desktop evidence, task inspector, file selector: PASS
+Mobile layout no horizontal document overflow: PASS
+Real strict run started from UI and blocked at baseline: PASS
+Browser JS errors: []
+Missing-token POST rejected: PASS

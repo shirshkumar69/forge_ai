@@ -1,0 +1,112 @@
+[
+  {
+    "task": "41573c5230d649cf",
+    "mode": "nop",
+    "local_reward": 0.0,
+    "reason": "regression gate failed",
+    "feature_passed": 0,
+    "feature_failed": 10,
+    "regression_failed": 24,
+    "exit_code": 0,
+    "official_harbor": false
+  },
+  {
+    "task": "41573c5230d649cf",
+    "mode": "oracle",
+    "local_reward": 0.0,
+    "reason": "regression gate failed",
+    "feature_passed": 10,
+    "feature_failed": 0,
+    "regression_failed": 24,
+    "exit_code": 0,
+    "official_harbor": false
+  },
+  {
+    "task": "49eab70fe82f4c44",
+    "mode": "nop",
+    "local_reward": 0.0,
+    "reason": "regression gate failed",
+    "feature_passed": 0,
+    "feature_failed": 7,
+    "regression_failed": 24,
+    "exit_code": 0,
+    "official_harbor": false
+  },
+  {
+    "task": "49eab70fe82f4c44",
+    "mode": "oracle",
+    "local_reward": 0.0,
+    "reason": "regression gate failed",
+    "feature_passed": 7,
+    "feature_failed": 0,
+    "regression_failed": 24,
+    "exit_code": 0,
+    "official_harbor": false
+  },
+  {
+    "task": "6925dd94c5b3a760",
+    "mode": "nop",
+    "local_reward": 0.0,
+    "reason": "regression gate failed",
+    "feature_passed": 0,
+    "feature_failed": 9,
+    "regression_failed": 24,
+    "exit_code": 0,
+    "official_harbor": false
+  },
+  {
+    "task": "6925dd94c5b3a760",
+    "mode": "oracle",
+    "local_reward": 0.0,
+    "reason": "regression gate failed",
+    "feature_passed": 9,
+    "feature_failed": 0,
+    "regression_failed": 24,
+    "exit_code": 0,
+    "official_harbor": false
+  },
+  {
+    "task": "6f1638abecd117e9",
+    "mode": "nop",
+    "local_reward": 0.0,
+    "reason": "regression gate failed",
+    "feature_passed": 0,
+    "feature_failed": 8,
+    "regression_failed": 24,
+    "exit_code": 0,
+    "official_harbor": false
+  },
+  {
+    "task": "6f1638abecd117e9",
+    "mode": "oracle",
+    "local_reward": 0.0,
+    "reason": "regression gate failed",
+    "feature_passed": 8,
+    "feature_failed": 0,
+    "regression_failed": 24,
+    "exit_code": 0,
+    "official_harbor": false
+  },
+  {
+    "task": "f824b1fb0a40b3e2",
+    "mode": "nop",
+    "local_reward": 0.0,
+    "reason": "regression gate failed",
+    "feature_passed": 0,
+    "feature_failed": 7,
+    "regression_failed": 24,
+    "exit_code": 0,
+    "official_harbor": false
+  },
+  {
+    "task": "f824b1fb0a40b3e2",
+    "mode": "oracle",
+    "local_reward": 0.0,
+    "reason": "regression gate failed",
+    "feature_passed": 7,
+    "feature_failed": 0,
+    "regression_failed": 24,
+    "exit_code": 0,
+    "official_harbor": false
+  }
+]

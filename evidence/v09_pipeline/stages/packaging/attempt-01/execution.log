@@ -1,0 +1,12 @@
+{
+  "status": "DRAFTS_NOT_HARBOR_VALIDATED",
+  "base_commit_candidate": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "git_checkout_verified_locally": false,
+  "regression_green": false,
+  "regression_nodes": 2653,
+  "observed_passing_regression_nodes": 2604,
+  "regression_failed": 24,
+  "source_unchanged": true,
+  "harbor_validated": false,
+  "upstream_novelty_verified": false
+}

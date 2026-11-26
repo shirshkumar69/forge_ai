@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "command": [
+        "git",
+        "--version"
+      ],
+      "error": null,
+      "exit_code": 0,
+      "log": "git.log",
+      "name": "git",
+      "ok": true,
+      "seconds": 0.004
+    },
+    {
+      "name": "docker",
+      "ok": false,
+      "reason": "executable not found"
+    },
+    {
+      "name": "harbor",
+      "ok": false,
+      "reason": "executable not found"
+    },
+    {
+      "name": "cli",
+      "ok": false,
+      "reason": "executable not found"
+    }
+  ],
+  "ready": false
+}

@@ -1,0 +1,2355 @@
+{
+  "modules": [
+    {
+      "imports": [
+        "__future__",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".decorators",
+        ".decorators",
+        ".decorators",
+        ".decorators",
+        ".decorators",
+        ".decorators",
+        ".decorators",
+        ".decorators",
+        ".decorators",
+        ".decorators",
+        ".decorators",
+        ".decorators",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".formatting",
+        ".formatting",
+        ".globals",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".types",
+        ".utils",
+        ".utils",
+        ".utils",
+        ".utils"
+      ],
+      "path": "src/click/__init__.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 76,
+          "methods": [],
+          "name": "__getattr__"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "codecs",
+        "collections.abc",
+        "io",
+        "os",
+        "re",
+        "sys",
+        "typing",
+        "types",
+        "weakref"
+      ],
+      "path": "src/click/_compat.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 22,
+          "methods": [],
+          "name": "_make_text_stream"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 43,
+          "methods": [],
+          "name": "is_ascii_encoding"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 51,
+          "methods": [],
+          "name": "get_best_encoding"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 59,
+          "methods": [
+            "__init__",
+            "__del__",
+            "isatty"
+          ],
+          "name": "_NonClosingTextIOWrapper"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 85,
+          "methods": [
+            "__init__",
+            "__getattr__",
+            "read1",
+            "readable",
+            "writable",
+            "seekable"
+          ],
+          "name": "_FixupStream"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 154,
+          "methods": [],
+          "name": "_is_binary_reader"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 163,
+          "methods": [],
+          "name": "_is_binary_writer"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 176,
+          "methods": [],
+          "name": "_find_binary_reader"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 194,
+          "methods": [],
+          "name": "_find_binary_writer"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 212,
+          "methods": [],
+          "name": "_stream_is_misconfigured"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 221,
+          "methods": [],
+          "name": "_is_compat_stream_attr"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 230,
+          "methods": [],
+          "name": "_is_compatible_text_stream"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 241,
+          "methods": [],
+          "name": "_force_correct_text_stream"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 287,
+          "methods": [],
+          "name": "_force_correct_text_reader"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 303,
+          "methods": [],
+          "name": "_force_correct_text_writer"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 319,
+          "methods": [],
+          "name": "get_binary_stdin"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 326,
+          "methods": [],
+          "name": "get_binary_stdout"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 333,
+          "methods": [],
+          "name": "get_binary_stderr"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 340,
+          "methods": [],
+          "name": "get_text_stdin"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 347,
+          "methods": [],
+          "name": "get_text_stdout"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 354,
+          "methods": [],
+          "name": "get_text_stderr"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 361,
+          "methods": [],
+          "name": "_wrap_io_open"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 374,
+          "methods": [],
+          "name": "open_stream"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 455,
+          "methods": [
+            "__init__",
+            "name",
+            "close",
+            "__getattr__",
+            "__enter__",
+            "__exit__",
+            "__repr__"
+          ],
+          "name": "_AtomicFile"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 491,
+          "methods": [],
+          "name": "strip_ansi"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 495,
+          "methods": [],
+          "name": "_is_jupyter_kernel_output"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 502,
+          "methods": [],
+          "name": "should_strip_ansi"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 536,
+          "methods": [],
+          "name": "term_len"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 540,
+          "methods": [],
+          "name": "isatty"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 547,
+          "methods": [],
+          "name": "_make_cached_stream_func"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "contextlib",
+        "math",
+        "os",
+        "shlex",
+        "sys",
+        "time",
+        "typing",
+        "gettext",
+        "io",
+        "pathlib",
+        "types",
+        "._compat",
+        "._compat",
+        "._compat",
+        "._compat",
+        "._compat",
+        "._compat",
+        "._compat",
+        ".exceptions",
+        ".utils"
+      ],
+      "path": "src/click/_termui_impl.py",
+      "symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 43,
+          "methods": [
+            "__init__",
+            "__enter__",
+            "__exit__",
+            "__iter__",
+            "__next__",
+            "render_finish",
+            "pct",
+            "time_per_iteration",
+            "eta",
+            "format_eta",
+            "format_pos",
+            "format_pct",
+            "format_bar",
+            "format_progress_line",
+            "render_progress",
+            "make_step",
+            "update",
+            "finish",
+            "generator"
+          ],
+          "name": "ProgressBar"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 383,
+          "methods": [
+            "__init__",
+            "write",
+            "writelines",
+            "flush",
+            "close",
+            "__getattr__"
+          ],
+          "name": "_PagerWriter"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 423,
+          "methods": [],
+          "name": "_resolve_pager_command"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 449,
+          "methods": [],
+          "name": "_pager_contextmanager"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 495,
+          "methods": [],
+          "name": "get_pager_file"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 518,
+          "methods": [],
+          "name": "_less_uses_raw_mode"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 547,
+          "methods": [],
+          "name": "_pipepager"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 634,
+          "methods": [],
+          "name": "_tempfilepager"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 669,
+          "methods": [],
+          "name": "_nullpager"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 681,
+          "methods": [
+            "__init__",
+            "get_editor",
+            "edit_files",
+            "edit",
+            "edit",
+            "edit"
+          ],
+          "name": "Editor"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 797,
+          "methods": [],
+          "name": "open_url"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 867,
+          "methods": [],
+          "name": "_translate_ch_to_exc"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "textwrap",
+        "contextlib",
+        "._compat"
+      ],
+      "path": "src/click/_textwrap.py",
+      "symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 10,
+          "methods": [
+            "_wrap_chunks",
+            "extra_indent",
+            "indent_only"
+          ],
+          "name": "TextWrapper"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "enum",
+        "typing"
+      ],
+      "path": "src/click/_utils.py",
+      "symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 7,
+          "methods": [
+            "__repr__",
+            "__reduce_ex__"
+          ],
+          "name": "Sentinel"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "io",
+        "sys",
+        "time",
+        "typing",
+        "ctypes",
+        "ctypes",
+        "ctypes",
+        "ctypes",
+        "ctypes",
+        "ctypes",
+        "ctypes",
+        "ctypes",
+        "ctypes",
+        "ctypes",
+        "ctypes",
+        "ctypes.wintypes",
+        "ctypes.wintypes",
+        "ctypes.wintypes",
+        "ctypes.wintypes",
+        "gettext",
+        "._compat",
+        "msvcrt",
+        "ctypes",
+        "ctypes"
+      ],
+      "path": "src/click/_winconsole.py",
+      "symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "methods": [
+            "__init__",
+            "isatty"
+          ],
+          "name": "_WindowsConsoleRawIOBase"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 123,
+          "methods": [
+            "readable",
+            "readinto"
+          ],
+          "name": "_WindowsConsoleReader"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 158,
+          "methods": [
+            "writable",
+            "_get_error_message",
+            "write"
+          ],
+          "name": "_WindowsConsoleWriter"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 190,
+          "methods": [
+            "__init__",
+            "name",
+            "write",
+            "writelines",
+            "__getattr__",
+            "isatty",
+            "__repr__"
+          ],
+          "name": "ConsoleStream"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 222,
+          "methods": [],
+          "name": "_get_text_stdin"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 232,
+          "methods": [],
+          "name": "_get_text_stdout"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 242,
+          "methods": [],
+          "name": "_get_text_stderr"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 259,
+          "methods": [],
+          "name": "_is_console"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 272,
+          "methods": [],
+          "name": "_get_windows_console_stream"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "enum",
+        "errno",
+        "inspect",
+        "os",
+        "sys",
+        "typing",
+        "abc",
+        "abc",
+        "collections",
+        "collections",
+        "contextlib",
+        "contextlib",
+        "contextlib",
+        "functools",
+        "gettext",
+        "gettext",
+        "itertools",
+        "types",
+        "types",
+        ".",
+        "._utils",
+        "._utils",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".formatting",
+        ".formatting",
+        ".globals",
+        ".globals",
+        ".parser",
+        ".parser",
+        ".termui",
+        ".termui",
+        ".termui",
+        ".utils",
+        ".utils",
+        ".utils",
+        ".utils",
+        ".utils",
+        ".utils"
+      ],
+      "path": "src/click/core.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 62,
+          "methods": [],
+          "name": "_complete_visible_commands"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 81,
+          "methods": [],
+          "name": "_check_nested_chain"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 101,
+          "methods": [],
+          "name": "_echo_aborted"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 106,
+          "methods": [],
+          "name": "_outside_click_stacklevel"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 130,
+          "methods": [],
+          "name": "_format_deprecated_label"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 138,
+          "methods": [],
+          "name": "_format_deprecated_suffix"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 147,
+          "methods": [],
+          "name": "batch"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 152,
+          "methods": [],
+          "name": "augment_usage_errors"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 170,
+          "methods": [],
+          "name": "iter_params_for_processing"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 197,
+          "methods": [],
+          "name": "ParameterSource"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 236,
+          "methods": [
+            "__init__",
+            "protected_args",
+            "to_info_dict",
+            "__enter__",
+            "__exit__",
+            "scope",
+            "meta",
+            "make_formatter",
+            "with_resource",
+            "call_on_close",
+            "close",
+            "_close_with_exception_info",
+            "command_path",
+            "find_root",
+            "find_object",
+            "ensure_object",
+            "_default_map_has",
+            "lookup_default",
+            "lookup_default",
+            "lookup_default",
+            "fail",
+            "abort",
+            "exit",
+            "get_usage",
+            "get_help",
+            "_make_sub_context",
+            "invoke",
+            "invoke",
+            "invoke",
+            "forward",
+            "set_parameter_source",
+            "get_parameter_source"
+          ],
+          "name": "Context"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 983,
+          "methods": [
+            "__init__",
+            "to_info_dict",
+            "__repr__",
+            "get_usage",
+            "get_params",
+            "format_usage",
+            "collect_usage_pieces",
+            "get_help_option_names",
+            "get_help_option",
+            "make_parser",
+            "get_help",
+            "get_short_help_str",
+            "format_help",
+            "format_help_text",
+            "format_options",
+            "format_arguments",
+            "format_epilog",
+            "make_context",
+            "parse_args",
+            "invoke",
+            "shell_complete",
+            "main",
+            "main",
+            "main",
+            "_main_shell_completion",
+            "__call__"
+          ],
+          "name": "Command"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1679,
+          "methods": [
+            "__subclasscheck__",
+            "__instancecheck__"
+          ],
+          "name": "_FakeSubclassCheck"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1687,
+          "methods": [],
+          "name": "_BaseCommand"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1694,
+          "methods": [
+            "__init__",
+            "to_info_dict",
+            "add_command",
+            "command",
+            "command",
+            "command",
+            "group",
+            "group",
+            "group",
+            "result_callback",
+            "get_command",
+            "list_commands",
+            "collect_usage_pieces",
+            "format_options",
+            "format_commands",
+            "parse_args",
+            "invoke",
+            "resolve_command",
+            "shell_complete"
+          ],
+          "name": "Group"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2157,
+          "methods": [],
+          "name": "_MultiCommand"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2164,
+          "methods": [
+            "__init__",
+            "add_source",
+            "get_command",
+            "list_commands"
+          ],
+          "name": "CommandCollection"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 2222,
+          "methods": [],
+          "name": "_check_iter"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2232,
+          "methods": [
+            "__init_subclass__",
+            "__init__",
+            "_hide_unset",
+            "to_info_dict",
+            "__repr__",
+            "_parse_decls",
+            "_check_name_is_usable",
+            "spec",
+            "human_readable_name",
+            "get_help_spec",
+            "make_metavar",
+            "get_default",
+            "get_default",
+            "get_default",
+            "add_to_parser",
+            "consume_value",
+            "type_cast_value",
+            "value_is_missing",
+            "process_value",
+            "resolve_envvar_value",
+            "value_from_envvar",
+            "handle_parse_result",
+            "get_help_record",
+            "get_usage_pieces",
+            "get_error_hint",
+            "shell_complete"
+          ],
+          "name": "Parameter"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 3041,
+          "methods": [
+            "__init__",
+            "is_bool_flag",
+            "flag_activation_value",
+            "_infer_flag_kind",
+            "_pick_type",
+            "_resolve_lazy_default",
+            "_validate",
+            "to_info_dict",
+            "get_default",
+            "get_error_hint",
+            "_check_name_is_normalized",
+            "_parse_decls",
+            "add_to_parser",
+            "get_help_spec",
+            "get_help_record",
+            "get_help_extra",
+            "prompt_for_value",
+            "resolve_envvar_value",
+            "value_from_envvar",
+            "consume_value",
+            "process_value"
+          ],
+          "name": "Option"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 3874,
+          "methods": [
+            "__init__",
+            "spec",
+            "make_metavar",
+            "_parse_decls",
+            "get_usage_pieces",
+            "get_help_spec",
+            "get_help_record",
+            "get_error_hint",
+            "add_to_parser"
+          ],
+          "name": "Argument"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3997,
+          "methods": [],
+          "name": "__getattr__"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "inspect",
+        "typing",
+        "functools",
+        "gettext",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".globals",
+        ".utils"
+      ],
+      "path": "src/click/decorators.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 24,
+          "methods": [],
+          "name": "pass_context"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 35,
+          "methods": [],
+          "name": "pass_obj"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 47,
+          "methods": [],
+          "name": "make_pass_decorator"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 96,
+          "methods": [],
+          "name": "pass_meta_key"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 134,
+          "methods": [],
+          "name": "command"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 140,
+          "methods": [],
+          "name": "command"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 149,
+          "methods": [],
+          "name": "command"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 159,
+          "methods": [],
+          "name": "command"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 164,
+          "methods": [],
+          "name": "command"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 259,
+          "methods": [],
+          "name": "group"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 265,
+          "methods": [],
+          "name": "group"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 274,
+          "methods": [],
+          "name": "group"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 284,
+          "methods": [],
+          "name": "group"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 289,
+          "methods": [],
+          "name": "group"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 310,
+          "methods": [],
+          "name": "_param_memo"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 320,
+          "methods": [],
+          "name": "argument"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 348,
+          "methods": [],
+          "name": "option"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 376,
+          "methods": [],
+          "name": "confirmation_option"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 400,
+          "methods": [],
+          "name": "password_option"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 417,
+          "methods": [],
+          "name": "version_option"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 555,
+          "methods": [],
+          "name": "custom_version_option"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 597,
+          "methods": [],
+          "name": "help_option"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "typing",
+        "gettext",
+        "gettext",
+        "._compat",
+        ".globals",
+        ".utils",
+        ".utils"
+      ],
+      "path": "src/click/exceptions.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 19,
+          "methods": [],
+          "name": "_join_param_hints"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 26,
+          "methods": [],
+          "name": "_format_possibilities"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 35,
+          "methods": [
+            "__init__",
+            "format_message",
+            "__str__",
+            "show"
+          ],
+          "name": "ClickException"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 68,
+          "methods": [
+            "__init__",
+            "show"
+          ],
+          "name": "UsageError"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "methods": [
+            "__init__",
+            "format_message"
+          ],
+          "name": "BadParameter"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 159,
+          "methods": [
+            "__init__",
+            "format_message",
+            "__str__"
+          ],
+          "name": "MissingParameter"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 232,
+          "methods": [
+            "__init__",
+            "format_message"
+          ],
+          "name": "NoSuchOption"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 268,
+          "methods": [
+            "__init__",
+            "format_message"
+          ],
+          "name": "NoSuchCommand"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 304,
+          "methods": [
+            "__init__"
+          ],
+          "name": "BadOptionUsage"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 323,
+          "methods": [],
+          "name": "BadArgumentUsage"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 332,
+          "methods": [
+            "__init__",
+            "show"
+          ],
+          "name": "NoArgsIsHelpError"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "methods": [
+            "__init__",
+            "format_message"
+          ],
+          "name": "FileError"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 362,
+          "methods": [],
+          "name": "Abort"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 366,
+          "methods": [
+            "__init__"
+          ],
+          "name": "Exit"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "contextlib",
+        "gettext",
+        "._compat",
+        ".parser"
+      ],
+      "path": "src/click/formatting.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 14,
+          "methods": [],
+          "name": "measure_table"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 24,
+          "methods": [],
+          "name": "iter_rows"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 31,
+          "methods": [],
+          "name": "wrap_text"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 119,
+          "methods": [
+            "__init__",
+            "write",
+            "indent",
+            "dedent",
+            "write_usage",
+            "write_heading",
+            "write_paragraph",
+            "write_text",
+            "write_dl",
+            "section",
+            "indentation",
+            "getvalue"
+          ],
+          "name": "HelpFormatter"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 311,
+          "methods": [],
+          "name": "join_options"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "typing",
+        "threading"
+      ],
+      "path": "src/click/globals.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 13,
+          "methods": [],
+          "name": "get_current_context"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 17,
+          "methods": [],
+          "name": "get_current_context"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 20,
+          "methods": [],
+          "name": "get_current_context"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 44,
+          "methods": [],
+          "name": "push_context"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 49,
+          "methods": [],
+          "name": "pop_context"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 54,
+          "methods": [],
+          "name": "resolve_color_default"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "typing",
+        "collections",
+        "gettext",
+        "gettext",
+        "._utils",
+        "._utils",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions",
+        ".exceptions"
+      ],
+      "path": "src/click/parser.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 51,
+          "methods": [],
+          "name": "_unpack_args"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 111,
+          "methods": [],
+          "name": "_split_opt"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 120,
+          "methods": [],
+          "name": "_normalize_opt"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 127,
+          "methods": [
+            "__init__",
+            "takes_value",
+            "process"
+          ],
+          "name": "_Option"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 185,
+          "methods": [
+            "__init__",
+            "process"
+          ],
+          "name": "_Argument"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 216,
+          "methods": [
+            "__init__"
+          ],
+          "name": "_ParsingState"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 224,
+          "methods": [
+            "__init__",
+            "add_option",
+            "add_argument",
+            "parse_args",
+            "_process_args_for_args",
+            "_process_args_for_options",
+            "_match_long_opt",
+            "_match_short_opt",
+            "_get_value_from_state",
+            "_process_opts"
+          ],
+          "name": "_OptionParser"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 503,
+          "methods": [],
+          "name": "__getattr__"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "os",
+        "re",
+        "typing",
+        "gettext",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".core",
+        ".utils"
+      ],
+      "path": "src/click/shell_completion.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 19,
+          "methods": [],
+          "name": "shell_complete"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 67,
+          "methods": [
+            "__init__",
+            "__getattr__"
+          ],
+          "name": "CompletionItem"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 271,
+          "methods": [],
+          "name": "_SourceVarsDict"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 277,
+          "methods": [
+            "__init__",
+            "func_name",
+            "source_vars",
+            "source",
+            "get_completion_args",
+            "get_completions",
+            "format_completion",
+            "complete"
+          ],
+          "name": "ShellComplete"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 388,
+          "methods": [
+            "_check_version",
+            "source",
+            "get_completion_args",
+            "format_completion"
+          ],
+          "name": "BashComplete"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 447,
+          "methods": [
+            "get_completion_args",
+            "format_completion"
+          ],
+          "name": "ZshComplete"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 479,
+          "methods": [
+            "get_completion_args",
+            "format_completion"
+          ],
+          "name": "FishComplete"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 516,
+          "methods": [
+            "get_completion_args",
+            "format_completion"
+          ],
+          "name": "PowerShellComplete"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 560,
+          "methods": [],
+          "name": "add_completion_class"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 581,
+          "methods": [],
+          "name": "get_completion_class"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 583,
+          "methods": [],
+          "name": "get_completion_class"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 585,
+          "methods": [],
+          "name": "get_completion_class"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 587,
+          "methods": [],
+          "name": "get_completion_class"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 588,
+          "methods": [],
+          "name": "get_completion_class"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 598,
+          "methods": [],
+          "name": "split_arg_string"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 634,
+          "methods": [],
+          "name": "_is_incomplete_argument"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 657,
+          "methods": [],
+          "name": "_start_of_option"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 666,
+          "methods": [],
+          "name": "_is_incomplete_option"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 691,
+          "methods": [],
+          "name": "_resolve_context"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 752,
+          "methods": [],
+          "name": "_resolve_incomplete"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "inspect",
+        "io",
+        "itertools",
+        "os",
+        "re",
+        "sys",
+        "typing",
+        "contextlib",
+        "contextlib",
+        "gettext",
+        ".",
+        "._compat",
+        "._compat",
+        ".exceptions",
+        ".exceptions",
+        ".globals",
+        ".types",
+        ".types",
+        ".types",
+        ".utils",
+        ".utils"
+      ],
+      "path": "src/click/termui.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 61,
+          "methods": [],
+          "name": "_mask_hidden_input"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 79,
+          "methods": [],
+          "name": "hidden_prompt_func"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 85,
+          "methods": [],
+          "name": "_readline_prompt"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 108,
+          "methods": [],
+          "name": "_build_prompt"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 128,
+          "methods": [],
+          "name": "_format_default"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 139,
+          "methods": [],
+          "name": "prompt"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 154,
+          "methods": [],
+          "name": "prompt"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "methods": [],
+          "name": "prompt"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 289,
+          "methods": [],
+          "name": "confirm"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 348,
+          "methods": [],
+          "name": "get_pager_file"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 367,
+          "methods": [],
+          "name": "echo_via_pager"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 403,
+          "methods": [],
+          "name": "progressbar"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 423,
+          "methods": [],
+          "name": "progressbar"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 443,
+          "methods": [],
+          "name": "progressbar"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 602,
+          "methods": [],
+          "name": "clear"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 616,
+          "methods": [],
+          "name": "_interpret_color"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 641,
+          "methods": [],
+          "name": "style"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 768,
+          "methods": [],
+          "name": "unstyle"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 780,
+          "methods": [],
+          "name": "secho"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 815,
+          "methods": [],
+          "name": "edit"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 825,
+          "methods": [],
+          "name": "edit"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 835,
+          "methods": [],
+          "name": "edit"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 848,
+          "methods": [],
+          "name": "edit"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 923,
+          "methods": [],
+          "name": "launch"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 957,
+          "methods": [],
+          "name": "getchar"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 987,
+          "methods": [],
+          "name": "raw_terminal"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 993,
+          "methods": [],
+          "name": "pause"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "contextlib",
+        "io",
+        "os",
+        "pdb",
+        "shlex",
+        "sys",
+        "tempfile",
+        "typing",
+        "types",
+        ".",
+        ".",
+        ".",
+        ".",
+        "._compat"
+      ],
+      "path": "src/click/testing.py",
+      "symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 41,
+          "methods": [
+            "__init__",
+            "__getattr__",
+            "_echo",
+            "read",
+            "read1",
+            "readline",
+            "readlines",
+            "__iter__",
+            "__repr__"
+          ],
+          "name": "EchoingStdin"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 95,
+          "methods": [],
+          "name": "_pause_echo"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 104,
+          "methods": [
+            "__init__",
+            "start",
+            "stop"
+          ],
+          "name": "_FDCapture"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 141,
+          "methods": [
+            "__init__",
+            "flush",
+            "write"
+          ],
+          "name": "BytesIOCopy"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 162,
+          "methods": [
+            "__init__"
+          ],
+          "name": "StreamMixer"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 180,
+          "methods": [
+            "__init__",
+            "close",
+            "fileno",
+            "name",
+            "mode"
+          ],
+          "name": "_NamedTextIOWrapper"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 235,
+          "methods": [],
+          "name": "make_input_stream"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 255,
+          "methods": [
+            "__init__",
+            "output",
+            "stdout",
+            "stderr",
+            "__repr__"
+          ],
+          "name": "Result"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 341,
+          "methods": [
+            "__init__",
+            "get_default_prog_name",
+            "make_env",
+            "isolation",
+            "invoke",
+            "isolated_filesystem"
+          ],
+          "name": "CliRunner"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "abc",
+        "collections.abc",
+        "enum",
+        "os",
+        "stat",
+        "sys",
+        "typing",
+        "uuid",
+        "datetime",
+        "gettext",
+        "gettext",
+        "._compat",
+        "._compat",
+        ".exceptions",
+        ".utils",
+        ".utils",
+        ".utils"
+      ],
+      "path": "src/click/types.py",
+      "symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 60,
+          "methods": [],
+          "name": "ParamTypeInfoDict"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 65,
+          "methods": [
+            "to_info_dict",
+            "__call__",
+            "__call__",
+            "__call__",
+            "get_metavar",
+            "get_missing_message",
+            "convert",
+            "split_envvar_value",
+            "fail",
+            "shell_complete"
+          ],
+          "name": "ParamType"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 242,
+          "methods": [
+            "arity"
+          ],
+          "name": "CompositeParamType"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 250,
+          "methods": [],
+          "name": "FuncParamTypeInfoDict"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 254,
+          "methods": [
+            "__init__",
+            "to_info_dict",
+            "convert"
+          ],
+          "name": "FuncParamType"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 282,
+          "methods": [
+            "convert",
+            "__repr__"
+          ],
+          "name": "UnprocessedParamType"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 294,
+          "methods": [
+            "convert",
+            "__repr__"
+          ],
+          "name": "StringParamType"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 319,
+          "methods": [],
+          "name": "ChoiceInfoDict"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 324,
+          "methods": [
+            "__init__",
+            "to_info_dict",
+            "_normalized_mapping",
+            "normalize_choice",
+            "get_metavar",
+            "get_missing_message",
+            "convert",
+            "get_invalid_choice_message",
+            "__repr__",
+            "shell_complete"
+          ],
+          "name": "Choice"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 500,
+          "methods": [],
+          "name": "DateTimeInfoDict"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 504,
+          "methods": [
+            "__init__",
+            "to_info_dict",
+            "get_metavar",
+            "_try_to_convert_date",
+            "convert",
+            "__repr__"
+          ],
+          "name": "DateTime"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 575,
+          "methods": [
+            "convert"
+          ],
+          "name": "_NumberParamTypeBase"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 595,
+          "methods": [],
+          "name": "NumberRangeInfoDict"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 603,
+          "methods": [
+            "__init__",
+            "to_info_dict",
+            "convert",
+            "_clamp",
+            "_describe_range",
+            "__repr__"
+          ],
+          "name": "_NumberRangeBase"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 707,
+          "methods": [
+            "__repr__"
+          ],
+          "name": "IntParamType"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 715,
+          "methods": [
+            "_clamp"
+          ],
+          "name": "IntRange"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 739,
+          "methods": [
+            "__repr__"
+          ],
+          "name": "FloatParamType"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 747,
+          "methods": [
+            "__init__",
+            "_clamp"
+          ],
+          "name": "FloatRange"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 790,
+          "methods": [
+            "str_to_bool",
+            "convert",
+            "__repr__"
+          ],
+          "name": "BoolParamType"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 859,
+          "methods": [
+            "convert",
+            "__repr__"
+          ],
+          "name": "UUIDParameterType"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 881,
+          "methods": [],
+          "name": "FileInfoDict"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 886,
+          "methods": [
+            "__init__",
+            "to_info_dict",
+            "resolve_lazy_flag",
+            "convert",
+            "shell_complete"
+          ],
+          "name": "File"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1017,
+          "methods": [],
+          "name": "_is_file_like"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1021,
+          "methods": [],
+          "name": "PathInfoDict"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1030,
+          "methods": [
+            "__init__",
+            "to_info_dict",
+            "coerce_path_result",
+            "convert",
+            "shell_complete"
+          ],
+          "name": "Path"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1225,
+          "methods": [],
+          "name": "TupleInfoDict"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1229,
+          "methods": [
+            "__init__",
+            "to_info_dict",
+            "name",
+            "arity",
+            "convert"
+          ],
+          "name": "Tuple"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "methods": [],
+          "name": "_guess_type"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1318,
+          "methods": [],
+          "name": "convert_type"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1320,
+          "methods": [],
+          "name": "convert_type"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1324,
+          "methods": [],
+          "name": "convert_type"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1327,
+          "methods": [],
+          "name": "convert_type"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1404,
+          "methods": [],
+          "name": "OptionHelpExtra"
+        }
+      ]
+    },
+    {
+      "imports": [
+        "__future__",
+        "collections.abc",
+        "os",
+        "re",
+        "sys",
+        "typing",
+        "functools",
+        "gettext",
+        "types",
+        "types",
+        "._compat",
+        "._compat",
+        "._compat",
+        "._compat",
+        "._compat",
+        "._compat",
+        "._compat",
+        "._compat",
+        "._compat",
+        ".globals"
+      ],
+      "path": "src/click/utils.py",
+      "symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 28,
+          "methods": [],
+          "name": "_posixify"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 32,
+          "methods": [],
+          "name": "_safecall"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 48,
+          "methods": [],
+          "name": "make_str"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 58,
+          "methods": [],
+          "name": "_make_default_short_help"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 99,
+          "methods": [
+            "__init__",
+            "__getattr__",
+            "__repr__",
+            "open",
+            "close",
+            "close_intelligently",
+            "__enter__",
+            "__exit__",
+            "__iter__"
+          ],
+          "name": "_LazyFile"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 195,
+          "methods": [
+            "__init__",
+            "__getattr__",
+            "__enter__",
+            "__exit__",
+            "__repr__",
+            "__iter__"
+          ],
+          "name": "_KeepOpenFile"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 236,
+          "methods": [],
+          "name": "echo"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 333,
+          "methods": [],
+          "name": "_get_binary_stream"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 350,
+          "methods": [],
+          "name": "_get_text_stream"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 377,
+          "methods": [],
+          "name": "open_file"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 426,
+          "methods": [],
+          "name": "format_filename"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 468,
+          "methods": [],
+          "name": "get_app_dir"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 517,
+          "methods": [
+            "__init__",
+            "flush",
+            "__getattr__"
+          ],
+          "name": "_PacifyFlushWrapper"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 546,
+          "methods": [],
+          "name": "_detect_program_name"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 601,
+          "methods": [],
+          "name": "_expand_args"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 653,
+          "methods": [],
+          "name": "__getattr__"
+        }
+      ]
+    }
+  ],
+  "test_files": [
+    "tests/test_abort_interrupt.py",
+    "tests/test_arguments.py",
+    "tests/test_basic.py",
+    "tests/test_chain.py",
+    "tests/test_command_decorators.py",
+    "tests/test_commands.py",
+    "tests/test_compat.py",
+    "tests/test_context.py",
+    "tests/test_custom_classes.py",
+    "tests/test_defaults.py",
+    "tests/test_deprecations.py",
+    "tests/test_exceptions/test_FileError.py",
+    "tests/test_formatting.py",
+    "tests/test_imports.py",
+    "tests/test_info_dict.py",
+    "tests/test_normalization.py",
+    "tests/test_options.py",
+    "tests/test_parser.py",
+    "tests/test_shell_completion.py",
+    "tests/test_stream_lifecycle.py",
+    "tests/test_termui.py",
+    "tests/test_testing.py",
+    "tests/test_types/test_Choice.py",
+    "tests/test_types/test_File.py",
+    "tests/test_types/test_FloatRange.py",
+    "tests/test_types/test_FuncParamType.py",
+    "tests/test_types/test_IntRange.py",
+    "tests/test_types/test_ParamType.py",
+    "tests/test_types/test_Path.py",
+    "tests/test_types/test_convert_type.py",
+    "tests/test_utils/test_KeepOpenFile.py",
+    "tests/test_utils/test_LazyFile.py",
+    "tests/test_utils/test__detect_program_name.py",
+    "tests/test_utils/test__expand_args.py",
+    "tests/test_utils/test_confirm.py",
+    "tests/test_utils/test_echo.py",
+    "tests/test_utils/test_echo_via_pager.py",
+    "tests/test_utils/test_format_filename.py",
+    "tests/test_utils/test_make_default_short_help.py",
+    "tests/test_utils/test_open_file.py",
+    "tests/test_utils/test_prompt.py",
+    "tests/test_utils/test_sentinel.py",
+    "tests/test_utils/test_style.py"
+  ]
+}

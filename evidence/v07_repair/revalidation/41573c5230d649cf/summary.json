@@ -1,0 +1,264 @@
+{
+  "control": "survived",
+  "control_error": null,
+  "control_seconds": 1.17,
+  "generated": 12,
+  "invalid": 0,
+  "killed": 12,
+  "mutants": [
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_invalid[yes1-None]",
+        "test_feature.py::test_invalid[yes2-None]",
+        "test_feature.py::test_invalid[yes3-None]"
+      ],
+      "id": "m001",
+      "line": 330,
+      "log_sha256": "1d01891ebb33c7f84595a74335d86ee194cfcf1fc30348afdf2a33b9c8f40639",
+      "operator": "boolean_connector",
+      "original": "not tokens or any(not isinstance(v, str) or not v.strip() for v in tokens)",
+      "patch_sha256": "d1e01e06b699fe1bd11e18546166b9387d4d2007d210bcf9276704394fbb098a",
+      "path": "src/click/termui.py",
+      "replacement": "((not tokens) and (any(not isinstance(v, str) or not v.strip() for v in tokens)))",
+      "result_sha256": "fd53d1f61ac32016291ccfc9f59fcd098d42461e056e4164015bf673ccf38cae",
+      "seconds": 2.603,
+      "status": "killed"
+    },
+    {
+      "column": 44,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_custom[ SI \\n-True]",
+        "test_feature.py::test_custom[nein\\n-False]",
+        "test_feature.py::test_custom[yes\\nsi\\n-True]",
+        "test_feature.py::test_repair_affirmative_hint"
+      ],
+      "id": "m002",
+      "line": 338,
+      "log_sha256": "41d8cc57dd61621e63aa072e6769842676af652e0373a8c4d555ed6c16bd6f0b",
+      "operator": "boolean_literal",
+      "original": "True",
+      "patch_sha256": "f1a57e248487112b5e85e66774066690fda0bde7dfbffb8aa93b11e2a2455a37",
+      "path": "src/click/termui.py",
+      "replacement": "False",
+      "result_sha256": "023ce3a62e08d9d936c719675c0cbfd69cd25874bee7a36924aae6398f1063b9",
+      "seconds": 2.483,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_custom[ SI \\n-True]",
+        "test_feature.py::test_custom[nein\\n-False]",
+        "test_feature.py::test_custom[yes\\nsi\\n-True]",
+        "test_feature.py::test_default_and_abort",
+        "test_feature.py::test_invalid[ok-None]",
+        "test_feature.py::test_invalid[yes0-None]",
+        "test_feature.py::test_invalid[yes1-None]",
+        "test_feature.py::test_invalid[yes2-None]",
+        "test_feature.py::test_invalid[yes3-None]",
+        "test_feature.py::test_invalid[yes5-no5]",
+        "test_feature.py::test_repair_affirmative_hint"
+      ],
+      "id": "m003",
+      "line": 325,
+      "log_sha256": "d064f3d041bcd9ff32665ea295e35a5fd29e20ce093b78c519eeee995d053f51",
+      "operator": "comparison",
+      "original": "tokens is None",
+      "patch_sha256": "8cd6b91c2fd4182d8f188e0f33ada7857d1bf1b91197bce9408b5c8f38562ded",
+      "path": "src/click/termui.py",
+      "replacement": "(tokens is not None)",
+      "result_sha256": "87ba84634d005f2033958f56ce7424d49b25fea95a481a7dff2fc5d02f750ee2",
+      "seconds": 3.8,
+      "status": "killed"
+    },
+    {
+      "column": 15,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_repair_affirmative_hint"
+      ],
+      "id": "m004",
+      "line": 338,
+      "log_sha256": "0c050bd849a3a614f7f8d79e723ca7b736ae62834bdf2f5ca39b30053e0d03b4",
+      "operator": "discard_transform",
+      "original": "yes[0].upper()",
+      "patch_sha256": "071a32fa4c91d53f996edb8c4b1d53f1f6f865c36efe5b818c62e4e0c450241a",
+      "path": "src/click/termui.py",
+      "replacement": "(yes[0])",
+      "result_sha256": "5cb4222bbf2a3f0ce81b6622463f485d785107b1c2f086f0f192dd168e874046",
+      "seconds": 2.431,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_invalid[yes2-None]",
+        "test_feature.py::test_invalid[yes3-None]"
+      ],
+      "id": "m005",
+      "line": 330,
+      "log_sha256": "f16e51e8ee5568543c8c05f42111eaca39dbbd3bcb59e44e253cc0b414a648e2",
+      "operator": "drop_boolean_operand",
+      "original": "not tokens or any(not isinstance(v, str) or not v.strip() for v in tokens)",
+      "patch_sha256": "bb2252ebc89dbae655c7e41416aff001a8c48730f08e1d8f3c2fe3968f488015",
+      "path": "src/click/termui.py",
+      "replacement": "(not tokens)",
+      "result_sha256": "b7f93b16b39b405c4286f78fa26cc79d6b57187020f45e0c437ada29e2eb67a4",
+      "seconds": 2.463,
+      "status": "killed"
+    },
+    {
+      "column": 15,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_custom[ SI \\n-True]",
+        "test_feature.py::test_custom[nein\\n-False]",
+        "test_feature.py::test_custom[yes\\nsi\\n-True]"
+      ],
+      "id": "m006",
+      "line": 338,
+      "log_sha256": "094ec4904136f7935ccd6f13d963f0fd7aa0448145728b5bf71e0695565c3770",
+      "operator": "force_branch",
+      "original": "yes[0].upper() if default is True else yes[0]",
+      "patch_sha256": "e5e2797c36fb6b1d8bd91432d7d977f1dcb63fab5c5e6d52db560c7458849d4c",
+      "path": "src/click/termui.py",
+      "replacement": "(yes[0].upper())",
+      "result_sha256": "1e322e4b5dcc4b3d7f425d07e814bb79cae01665157fdaa55e5cb62302ad032b",
+      "seconds": 4.029,
+      "status": "killed"
+    },
+    {
+      "column": 58,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_custom[ SI \\n-True]",
+        "test_feature.py::test_custom[nein\\n-False]",
+        "test_feature.py::test_custom[yes\\nsi\\n-True]"
+      ],
+      "id": "m007",
+      "line": 338,
+      "log_sha256": "708bbd0a002f4060db453adb9f493dbdf72709cdd17d0d0337505590e2725300",
+      "operator": "integer_boundary",
+      "original": "0",
+      "patch_sha256": "7906f033ae1bdad324ba6be48a8fded9c21cfd42c51addfafca60fa427c8b1a2",
+      "path": "src/click/termui.py",
+      "replacement": "1",
+      "result_sha256": "1e322e4b5dcc4b3d7f425d07e814bb79cae01665157fdaa55e5cb62302ad032b",
+      "seconds": 2.633,
+      "status": "killed"
+    },
+    {
+      "column": 11,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_custom[ SI \\n-True]",
+        "test_feature.py::test_custom[nein\\n-False]",
+        "test_feature.py::test_custom[yes\\nsi\\n-True]",
+        "test_feature.py::test_default_and_abort",
+        "test_feature.py::test_invalid[yes1-None]",
+        "test_feature.py::test_repair_affirmative_hint"
+      ],
+      "id": "m008",
+      "line": 330,
+      "log_sha256": "724708cab95f2c8b9b388e57e778ffc2df33d04d78b480b5bc435509f3409714",
+      "operator": "remove_not",
+      "original": "not tokens",
+      "patch_sha256": "9d3509680eb54be8617c536a3d919495df58c62c70c8a0b3edc9844ae49ce9a1",
+      "path": "src/click/termui.py",
+      "replacement": "(tokens)",
+      "result_sha256": "f1ffc20cc80433c840a7cda841f05ea07e57642e3d456a53e2b781b5059369c4",
+      "seconds": 2.312,
+      "status": "killed"
+    },
+    {
+      "column": 29,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_invalid[yes2-None]",
+        "test_feature.py::test_invalid[yes3-None]"
+      ],
+      "id": "m009",
+      "line": 330,
+      "log_sha256": "b220ce029a2087a02a693e54ffebe73f88d2ab14a66ed813c4d27c71250709d8",
+      "operator": "boolean_connector",
+      "original": "not isinstance(v, str) or not v.strip()",
+      "patch_sha256": "e559aade27d7d7d606470c2af166f190d22393b9dd0943bac03ebabdfaef3172",
+      "path": "src/click/termui.py",
+      "replacement": "((not isinstance(v, str)) and (not v.strip()))",
+      "result_sha256": "b7f93b16b39b405c4286f78fa26cc79d6b57187020f45e0c437ada29e2eb67a4",
+      "seconds": 2.588,
+      "status": "killed"
+    },
+    {
+      "column": 42,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_custom[ SI \\n-True]",
+        "test_feature.py::test_custom[nein\\n-False]",
+        "test_feature.py::test_custom[yes\\nsi\\n-True]",
+        "test_feature.py::test_repair_affirmative_hint"
+      ],
+      "id": "m010",
+      "line": 339,
+      "log_sha256": "e104debe3eccbe09a7574eaa6090c2f770bc2ee48e42ce74b74102311b9cc893",
+      "operator": "boolean_literal",
+      "original": "False",
+      "patch_sha256": "fd0655e7c9039196b46038b9092a128b1e71bcd14c067763d9132dd086cd5cae",
+      "path": "src/click/termui.py",
+      "replacement": "True",
+      "result_sha256": "023ce3a62e08d9d936c719675c0cbfd69cd25874bee7a36924aae6398f1063b9",
+      "seconds": 2.585,
+      "status": "killed"
+    },
+    {
+      "column": 33,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_custom[ SI \\n-True]",
+        "test_feature.py::test_custom[nein\\n-False]",
+        "test_feature.py::test_custom[yes\\nsi\\n-True]",
+        "test_feature.py::test_repair_affirmative_hint"
+      ],
+      "id": "m011",
+      "line": 338,
+      "log_sha256": "30fc6bef74a76cf66b0e5f98f702b1d9251b574b6f5c3e7d023fc2c754dd25af",
+      "operator": "comparison",
+      "original": "default is True",
+      "patch_sha256": "fcbd580a6a8c7ca898f2197fb3069f6e81e42caa5f5c6c2efe6d3f290d6930b2",
+      "path": "src/click/termui.py",
+      "replacement": "(default is not True)",
+      "result_sha256": "023ce3a62e08d9d936c719675c0cbfd69cd25874bee7a36924aae6398f1063b9",
+      "seconds": 1.827,
+      "status": "killed"
+    },
+    {
+      "column": 14,
+      "error": null,
+      "failed_tests": [
+        "test_feature.py::test_custom[ SI \\n-True]",
+        "test_feature.py::test_custom[nein\\n-False]",
+        "test_feature.py::test_custom[yes\\nsi\\n-True]"
+      ],
+      "id": "m012",
+      "line": 339,
+      "log_sha256": "04542ed0bcb11586ca36973046ffdbaf227f7a48e94b23517b7b99cf844af1e7",
+      "operator": "discard_transform",
+      "original": "no[0].upper()",
+      "patch_sha256": "cd63c3508d31e52f40762977d41db70e3695f9a9fe3fd6526a607623986f141c",
+      "path": "src/click/termui.py",
+      "replacement": "(no[0])",
+      "result_sha256": "1e322e4b5dcc4b3d7f425d07e814bb79cae01665157fdaa55e5cb62302ad032b",
+      "seconds": 1.841,
+      "status": "killed"
+    }
+  ],
+  "mutation_score": 1.0,
+  "survived": 0,
+  "task": "41573c5230d649cf",
+  "title": "Configurable confirmation response vocabulary"
+}

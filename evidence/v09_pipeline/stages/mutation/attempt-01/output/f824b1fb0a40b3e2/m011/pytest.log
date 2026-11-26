@@ -1,0 +1,43 @@
+FFF...F                                                                  [100%]
+=================================== FAILURES ===================================
+________________________________ test_dispatch _________________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py:13: in test_dispatch
+    group=make({"d":"deploy"})
+          ^^^^^^^^^^^^^^^^^^^^
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1781: in __init__
+    raise ValueError(f"Invalid command alias: {alias!r}")
+E   ValueError: Invalid command alias: 'd'
+_______________________________ test_normalized ________________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py:21: in test_normalized
+    group=make({"d":"deploy"},context_settings={"token_normalize_func":str.lower})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1781: in __init__
+    raise ValueError(f"Invalid command alias: {alias!r}")
+E   ValueError: Invalid command alias: 'd'
+____________________________ test_invalid[aliases0] ____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________________________ test_registration_and_copy __________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py:31: in test_registration_and_copy
+    group=make(aliases)
+          ^^^^^^^^^^^^^
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1781: in __init__
+    raise ValueError(f"Invalid command alias: {alias!r}")
+E   ValueError: Invalid command alias: 'd'
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_dispatch - ValueError: Invalid command alias: 'd'
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_normalized - ValueError: Invalid command alias: 'd'
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_invalid[aliases0] - Failed: DID NOT RAISE <class 'ValueError'>
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_registration_and_copy - ValueError: Invalid command alias: 'd'
+4 failed, 3 passed in 0.19s

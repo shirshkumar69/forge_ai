@@ -1,0 +1,83 @@
+{
+  "status": "LOCAL_RANKING_ONLY",
+  "candidate_count": 5,
+  "local_shortlist": [
+    {
+      "id": "41573c5230d649cf",
+      "title": "Configurable confirmation response vocabulary",
+      "score": 97.88,
+      "components": {
+        "novelty_proxy": 1.0,
+        "clarity_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.8583333333333334,
+        "mutation_resistance": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0
+      },
+      "rank": 1
+    },
+    {
+      "id": "f824b1fb0a40b3e2",
+      "title": "Support explicit command aliases",
+      "score": 97.5,
+      "components": {
+        "novelty_proxy": 1.0,
+        "clarity_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.8333333333333333,
+        "mutation_resistance": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0
+      },
+      "rank": 2
+    },
+    {
+      "id": "49eab70fe82f4c44",
+      "title": "Opt-in timezone handling for parsed dates",
+      "score": 95.38,
+      "components": {
+        "novelty_proxy": 1.0,
+        "clarity_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.6916666666666667,
+        "mutation_resistance": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0
+      },
+      "rank": 3
+    },
+    {
+      "id": "6925dd94c5b3a760",
+      "title": "Bound completion suggestions",
+      "score": 93.04,
+      "components": {
+        "novelty_proxy": 1.0,
+        "clarity_proxy": 1.0,
+        "scope_proxy": 1.0,
+        "test_breadth_proxy": 0.675,
+        "mutation_resistance": 0.9166666666666666,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0
+      },
+      "rank": 4
+    },
+    {
+      "id": "6f1638abecd117e9",
+      "title": "Assert acceptable exit codes in CLI tests",
+      "score": 89.5,
+      "components": {
+        "novelty_proxy": 1.0,
+        "clarity_proxy": 1.0,
+        "scope_proxy": 0.5,
+        "test_breadth_proxy": 0.6333333333333333,
+        "mutation_resistance": 1.0,
+        "diversity": 1.0,
+        "evidence_integrity": 1.0
+      },
+      "rank": 5
+    }
+  ],
+  "submission_selection": [],
+  "submission_ready": false
+}

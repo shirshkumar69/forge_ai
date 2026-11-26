@@ -1,0 +1,13 @@
+[
+  "test_feature.py::test_custom[ SI \\n-True]",
+  "test_feature.py::test_custom[nein\\n-False]",
+  "test_feature.py::test_custom[yes\\nsi\\n-True]",
+  "test_feature.py::test_default_and_abort",
+  "test_feature.py::test_invalid[ok-None]",
+  "test_feature.py::test_invalid[yes0-None]",
+  "test_feature.py::test_invalid[yes1-None]",
+  "test_feature.py::test_invalid[yes2-None]",
+  "test_feature.py::test_invalid[yes3-None]",
+  "test_feature.py::test_invalid[yes5-no5]",
+  "test_feature.py::test_repair_affirmative_hint"
+]

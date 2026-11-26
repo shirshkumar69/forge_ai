@@ -1,0 +1,95 @@
+[
+  {
+    "candidate": {
+      "anchor": "src/click/types.py:Choice.convert",
+      "behavior": "Map a declared alias to its canonical choice; reject ambiguous aliases; preserve default behavior without aliases.",
+      "family": "validation",
+      "identifier": "aliases",
+      "origin": "rule_operator",
+      "title": "Accept explicit aliases for declared choices"
+    },
+    "hits": [
+      {
+        "excerpt": ">    through shell aliases that set defaults.",
+        "line": 58,
+        "path": "docs/click-concepts.md"
+      },
+      {
+        "excerpt": "| [click-aliases](https://github.com/click-contrib/click-aliases) | Add aliases to commands.                   | ![GitHub stars](https://img.shields.io/github/stars/click-contrib/c",
+        "line": 27,
+        "path": "docs/contrib.md"
+      },
+      {
+        "excerpt": "| [Cloup](https://github.com/janluke/cloup)               | Adds option groups, constraints, command aliases, help themes, suggestions and more. | ![GitHub stars](https://img.shiel",
+        "line": 41,
+        "path": "docs/contrib.md"
+      },
+      {
+        "excerpt": "(aliases)=",
+        "line": 71,
+        "path": "docs/extending-click.md"
+      },
+      {
+        "excerpt": "## Command Aliases",
+        "line": 73,
+        "path": "docs/extending-click.md"
+      },
+      {
+        "excerpt": "Many tools support aliases for commands. For example, you can configure `git` to accept `git ci` as alias for",
+        "line": 75,
+        "path": "docs/extending-click.md"
+      },
+      {
+        "excerpt": "`git commit`. Other tools also support auto-discovery for aliases by automatically shortening them.",
+        "line": 76,
+        "path": "docs/extending-click.md"
+      },
+      {
+        "excerpt": "need to override the latter as you generally don't want to enumerate the aliases on the help page in order to avoid",
+        "line": 80,
+        "path": "docs/extending-click.md"
+      },
+      {
+        "excerpt": "See the [alias example](https://github.com/pallets/click/tree/main/examples/aliases) in Click's repository for another example.",
+        "line": 132,
+        "path": "docs/extending-click.md"
+      },
+      {
+        "excerpt": "* Shell aliases can set a flag, then an invocation can add a negation of the",
+        "line": 352,
+        "path": "docs/options.md"
+      },
+      {
+        "excerpt": "- [aliases](https://github.com/pallets/click/tree/main/examples/aliases) : An advanced example that implements",
+        "line": 28,
+        "path": "docs/quickstart.md"
+      },
+      {
+        "excerpt": "{ref}`aliases`.",
+        "line": 29,
+        "path": "docs/quickstart.md"
+      },
+      {
+        "excerpt": "This sort of behavior however can be implemented on a higher level to support things such as explicit aliases. For more",
+        "line": 105,
+        "path": "docs/why.md"
+      },
+      {
+        "excerpt": "information see {ref}`aliases`.",
+        "line": 106,
+        "path": "docs/why.md"
+      },
+      {
+        "excerpt": "# Command-class aliases, re-exported from `click` and `click.core`.",
+        "line": 21,
+        "path": "tests/test_deprecations.py"
+      },
+      {
+        "excerpt": "\"\"\"Example from https://click.palletsprojects.com/en/stable/advanced/#command-aliases\"\"\"",
+        "line": 1,
+        "path": "tests/typing/typing_aliased_group.py"
+      }
+    ],
+    "reason": "existing identifier in local source/docs/tests"
+  }
+]

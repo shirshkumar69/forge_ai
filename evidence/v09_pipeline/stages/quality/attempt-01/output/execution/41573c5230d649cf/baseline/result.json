@@ -1,0 +1,87 @@
+{
+  "collection_errors": [],
+  "exit_code": 1,
+  "nodes": [
+    "test_feature.py::test_custom[ SI \\n-True]",
+    "test_feature.py::test_custom[nein\\n-False]",
+    "test_feature.py::test_custom[yes\\nsi\\n-True]",
+    "test_feature.py::test_default_and_abort",
+    "test_feature.py::test_invalid[yes0-None]",
+    "test_feature.py::test_invalid[yes1-None]",
+    "test_feature.py::test_invalid[yes2-None]",
+    "test_feature.py::test_invalid[yes3-None]",
+    "test_feature.py::test_invalid[ok-None]",
+    "test_feature.py::test_invalid[yes5-no5]",
+    "test_feature.py::test_repair_affirmative_hint"
+  ],
+  "outcomes": {
+    "test_feature.py::test_custom[ SI \\n-True]": "failed",
+    "test_feature.py::test_custom[nein\\n-False]": "failed",
+    "test_feature.py::test_custom[yes\\nsi\\n-True]": "failed",
+    "test_feature.py::test_default_and_abort": "failed",
+    "test_feature.py::test_invalid[ok-None]": "failed",
+    "test_feature.py::test_invalid[yes0-None]": "failed",
+    "test_feature.py::test_invalid[yes1-None]": "failed",
+    "test_feature.py::test_invalid[yes2-None]": "failed",
+    "test_feature.py::test_invalid[yes3-None]": "failed",
+    "test_feature.py::test_invalid[yes5-no5]": "failed",
+    "test_feature.py::test_repair_affirmative_hint": "failed"
+  },
+  "phases": {
+    "test_feature.py::test_custom[ SI \\n-True]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_custom[nein\\n-False]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_custom[yes\\nsi\\n-True]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_default_and_abort": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[ok-None]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[yes0-None]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[yes1-None]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[yes2-None]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[yes3-None]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_invalid[yes5-no5]": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    },
+    "test_feature.py::test_repair_affirmative_hint": {
+      "call": "failed",
+      "setup": "passed",
+      "teardown": "passed"
+    }
+  }
+}

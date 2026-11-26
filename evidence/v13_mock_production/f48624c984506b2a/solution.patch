@@ -1,0 +1,18 @@
+diff --git a/src/click/globals.py b/src/click/globals.py
+--- a/src/click/globals.py
++++ b/src/click/globals.py
+@@ -51,7 +51,7 @@
+     _local.stack.pop()
+ 
+ 
+-def resolve_color_default(color: bool | None = None) -> bool | None:
++def resolve_color_default(color: bool | None = None, *, fallback_color: bool | None = None) -> bool | None:
+     """Internal helper to get the default value of the color flag.  If a
+     value is passed it's returned unchanged, otherwise it's looked up from
+     the current context.
+@@ -64,4 +64,4 @@
+     if ctx is not None:
+         return ctx.color
+ 
+-    return None
++    return fallback_color

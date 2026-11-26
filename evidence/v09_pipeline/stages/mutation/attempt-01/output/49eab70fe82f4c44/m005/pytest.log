@@ -1,0 +1,36 @@
+FF...F.                                                                  [100%]
+=================================== FAILURES ===================================
+_____________________________ test_utc[2025-03-01] _____________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:7: in test_utc
+    assert click.DateTime(timezone_policy="utc").convert(value,None,None)==datetime(2025,3,1,tzinfo=timezone.utc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:569: in convert
+    return apply_policy(converted)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:560: in apply_policy
+    self.fail("Timezone information is required.", param, ctx)
+src/click/types.py:223: in fail
+    raise BadParameter(message, ctx=ctx, param=param)
+E   click.exceptions.BadParameter: Timezone information is required.
+_______________________________ test_utc[value1] _______________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:7: in test_utc
+    assert click.DateTime(timezone_policy="utc").convert(value,None,None)==datetime(2025,3,1,tzinfo=timezone.utc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:563: in convert
+    return apply_policy(value)
+           ^^^^^^^^^^^^^^^^^^^
+src/click/types.py:560: in apply_policy
+    self.fail("Timezone information is required.", param, ctx)
+src/click/types.py:223: in fail
+    raise BadParameter(message, ctx=ctx, param=param)
+E   click.exceptions.BadParameter: Timezone information is required.
+___________________________ test_reject_and_preserve ___________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py:18: in test_reject_and_preserve
+    with pytest.raises(click.BadParameter): click.DateTime(timezone_policy="reject_naive").convert("2025-03-01",None,None)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'click.exceptions.BadParameter'>
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_utc[2025-03-01] - click.exceptions.BadParameter: Timezone information is required.
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_utc[value1] - click.exceptions.BadParameter: Timezone information is required.
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/49eab70fe82f4c44/tests/test_feature.py::test_reject_and_preserve - Failed: DID NOT RAISE <class 'click.exceptions.BadParameter'>
+3 failed, 4 passed in 0.14s

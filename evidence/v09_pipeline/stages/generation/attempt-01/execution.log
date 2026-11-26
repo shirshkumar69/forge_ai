@@ -1,0 +1,17 @@
+{
+  "status": "DRAFTS_NOT_HARBOR_VALIDATED",
+  "mode": "deterministic_offline_templates",
+  "base_commit_candidate": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "source_manifest_sha256": "1fa54fd9db69107bf903ea6899fc04a43b1ea263c607cbe22dfeefd8bdbe5856",
+  "source_and_existing_tests_unchanged": true,
+  "baseline_gate_passed": false,
+  "upstream_novelty_verified": false,
+  "harbor_validated": false,
+  "generated": 5,
+  "local_feature_gates_passed": 5,
+  "blockers": [
+    "No official Git baseline or upstream novelty verification established in bundled evidence.",
+    "No full regression run per oracle, Docker isolation or Harbor rewards in this milestone.",
+    "Offline operators are authored templates, not independent LLM agents."
+  ]
+}

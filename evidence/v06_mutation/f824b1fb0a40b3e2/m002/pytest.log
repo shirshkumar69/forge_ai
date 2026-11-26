@@ -1,0 +1,10 @@
+......F                                                                  [100%]
+=================================== FAILURES ===================================
+__________________________ test_registration_and_copy __________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py:34: in test_registration_and_copy
+    with pytest.raises(ValueError): group.add_command(deploy,"d")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/f824b1fb0a40b3e2/tests/test_feature.py::test_registration_and_copy - Failed: DID NOT RAISE <class 'ValueError'>
+1 failed, 6 passed in 0.10s

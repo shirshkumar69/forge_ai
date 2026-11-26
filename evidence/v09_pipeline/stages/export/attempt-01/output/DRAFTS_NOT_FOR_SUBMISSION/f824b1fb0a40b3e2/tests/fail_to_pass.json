@@ -1,0 +1,10 @@
+[
+  "test_feature.py::test_dispatch",
+  "test_feature.py::test_invalid[aliases0]",
+  "test_feature.py::test_invalid[aliases1]",
+  "test_feature.py::test_invalid[aliases2]",
+  "test_feature.py::test_invalid[aliases3]",
+  "test_feature.py::test_normalized",
+  "test_feature.py::test_registration_and_copy",
+  "test_feature.py::test_repair_no_aliases"
+]

@@ -1,0 +1,64 @@
+{
+  "changed_paths": [
+    "src/click/types.py"
+  ],
+  "id": "49eab70fe82f4c44",
+  "identifier": "timezone_policy",
+  "local_feature_gate": true,
+  "local_nop": {
+    "errors": 0,
+    "exit_code": 1,
+    "failed": 7,
+    "failure_cases": [
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+        "name": "test_utc[2025-03-01]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+        "name": "test_utc[value1]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+        "name": "test_aware[preserve]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+        "name": "test_aware[utc]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+        "name": "test_aware[reject_naive]"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+        "name": "test_reject_and_preserve"
+      },
+      {
+        "class": "test_forge_feature",
+        "message": "TypeError: DateTime.__init__() got an unexpected keyword argument 'timezone_policy'",
+        "name": "test_invalid"
+      }
+    ],
+    "passed": 0,
+    "skipped_or_xfailed": 0,
+    "total": 7
+  },
+  "local_oracle": {
+    "errors": 0,
+    "exit_code": 0,
+    "failed": 0,
+    "failure_cases": [],
+    "passed": 7,
+    "skipped_or_xfailed": 0,
+    "total": 7
+  },
+  "status": "DRAFT_ONLY",
+  "structural_pass": true
+}

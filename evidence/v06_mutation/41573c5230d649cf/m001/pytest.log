@@ -1,0 +1,44 @@
+.....FFF..                                                               [100%]
+=================================== FAILURES ===================================
+___________________________ test_invalid[yes1-None] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:338: in confirm
+    yes_hint = yes[0].upper() if default is True else yes[0]
+                                                      ^^^^^^
+E   IndexError: tuple index out of range
+___________________________ test_invalid[yes2-None] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:349: in confirm
+    value = _readline_prompt(visible_prompt_func, prompt, err).lower().strip()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:105: in _readline_prompt
+    return func(text)
+           ^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/_pytest/capture.py:229: in read
+    raise OSError(
+E   OSError: pytest: reading from stdin while output is captured!  Consider using `-s`.
+----------------------------- Captured stdout call -----------------------------
+Proceed [/N]: 
+___________________________ test_invalid[yes3-None] ____________________________
+/mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py:23: in test_invalid
+    with pytest.raises(ValueError): click.confirm("Proceed",yes_tokens=yes,no_tokens=no)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:334: in confirm
+    yes = normalize(yes_tokens, ("y", "yes"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:332: in normalize
+    return tuple(v.strip().lower() for v in tokens)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/termui.py:332: in <genexpr>
+    return tuple(v.strip().lower() for v in tokens)
+                 ^^^^^^^
+E   AttributeError: 'int' object has no attribute 'strip'
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_invalid[yes1-None] - IndexError: tuple index out of range
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_invalid[yes2-None] - OSError: pytest: reading from stdin while output is captured!  Consider using `-s`.
+FAILED ../../../mnt/data/forge_v06/FORGE_AI_v0.6/evidence/harbor_drafts/tasks/41573c5230d649cf/tests/test_feature.py::test_invalid[yes3-None] - AttributeError: 'int' object has no attribute 'strip'
+3 failed, 7 passed in 0.13s

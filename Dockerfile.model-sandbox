@@ -1,0 +1,8 @@
+FROM python:3.13.5-slim
+RUN apt-get update && apt-get install -y --no-install-recommends git less ca-certificates && rm -rf /var/lib/apt/lists/*
+RUN python -m pip install --no-cache-dir pytest==9.0.2
+COPY backend/forge/model_sandbox_worker.py backend/forge/harbor_verifier.py backend/forge/intake.py /opt/forge/
+ENV HOME=/work TMPDIR=/work PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1
+WORKDIR /work
+USER 10001:10001
+ENTRYPOINT ["python", "/opt/forge/model_sandbox_worker.py"]

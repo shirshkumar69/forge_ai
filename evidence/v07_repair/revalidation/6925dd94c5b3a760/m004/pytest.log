@@ -1,0 +1,75 @@
+.FF.....F                                                                [100%]
+=================================== FAILURES ===================================
+____________________________ test_limits[0-values1] ____________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:14: in test_limits
+    assert [x.value for x in items]==values
+E   AssertionError: assert ['a', 'b', 'c'] == []
+E     
+E     Left contains 3 more items, first extra item: 'a'
+E     
+E     Full diff:
+E     - []
+E     + [
+E     +     'a',
+E     +     'b',
+E     +     'c',
+E     + ]
+____________________________ test_limits[1-values2] ____________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:14: in test_limits
+    assert [x.value for x in items]==values
+E   AssertionError: assert ['a', 'b', 'c'] == ['a']
+E     
+E     Left contains 2 more items, first extra item: 'b'
+E     
+E     Full diff:
+E       [
+E           'a',
+E     +     'b',
+E     +     'c',
+E       ]
+________________________________ test_complete _________________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py:24: in test_complete
+    assert comp.complete().splitlines()==["plain,a"]
+E   AssertionError: assert ['plain,a', '...b', 'plain,c'] == ['plain,a']
+E     
+E     Left contains 2 more items, first extra item: 'plain,b'
+E     
+E     Full diff:
+E       [
+E           'plain,a',
+E     +     'plain,b',
+E     +     'plain,c',
+E       ]
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_limits[0-values1] - AssertionError: assert ['a', 'b', 'c'] == []
+  
+  Left contains 3 more items, first extra item: 'a'
+  
+  Full diff:
+  - []
+  + [
+  +     'a',
+  +     'b',
+  +     'c',
+  + ]
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_limits[1-values2] - AssertionError: assert ['a', 'b', 'c'] == ['a']
+  
+  Left contains 2 more items, first extra item: 'b'
+  
+  Full diff:
+    [
+        'a',
+  +     'b',
+  +     'c',
+    ]
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6925dd94c5b3a760/tests/test_feature.py::test_complete - AssertionError: assert ['plain,a', '...b', 'plain,c'] == ['plain,a']
+  
+  Left contains 2 more items, first extra item: 'plain,b'
+  
+  Full diff:
+    [
+        'plain,a',
+  +     'plain,b',
+  +     'plain,c',
+    ]
+3 failed, 6 passed in 0.08s

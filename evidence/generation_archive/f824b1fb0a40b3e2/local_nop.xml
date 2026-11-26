@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="7" skipped="0" tests="7" time="0.228" timestamp="2026-11-25T11:12:28.078469+00:00" hostname="6d5359651968"><testcase classname="test_forge_feature" name="test_dispatch" time="0.000"><failure message="TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'">test_forge_feature.py:13: in test_dispatch
+    group=make({"d":"deploy"})
+          ^^^^^^^^^^^^^^^^^^^^
+test_forge_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'</failure></testcase><testcase classname="test_forge_feature" name="test_normalized" time="0.000"><failure message="TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'">test_forge_feature.py:21: in test_normalized
+    group=make({"d":"deploy"},context_settings={"token_normalize_func":str.lower})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_forge_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[aliases0]" time="0.000"><failure message="TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'">test_forge_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+                                    ^^^^^^^^^^^^^
+test_forge_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[aliases1]" time="0.000"><failure message="TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'">test_forge_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+                                    ^^^^^^^^^^^^^
+test_forge_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[aliases2]" time="0.000"><failure message="TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'">test_forge_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+                                    ^^^^^^^^^^^^^
+test_forge_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'</failure></testcase><testcase classname="test_forge_feature" name="test_invalid[aliases3]" time="0.000"><failure message="TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'">test_forge_feature.py:27: in test_invalid
+    with pytest.raises(ValueError): make(aliases)
+                                    ^^^^^^^^^^^^^
+test_forge_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'</failure></testcase><testcase classname="test_forge_feature" name="test_registration_and_copy" time="0.000"><failure message="TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'">test_forge_feature.py:31: in test_registration_and_copy
+    group=make(aliases)
+          ^^^^^^^^^^^^^
+test_forge_feature.py:10: in make
+    def make(aliases,**kw): return click.Group(commands={"deploy":deploy},command_aliases=aliases,**kw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1766: in __init__
+    super().__init__(name, **kwargs)
+E   TypeError: Command.__init__() got an unexpected keyword argument 'command_aliases'</failure></testcase></testsuite></testsuites>

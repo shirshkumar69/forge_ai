@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "mode": "rules",
+  "model": null,
+  "base_commit_candidate": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "archive_sha256": "0961c0a5684ac146b009ef621aad71e609f6e03cae8193447499f8dd343800be",
+  "source_manifest_sha256": "1fa54fd9db69107bf903ea6899fc04a43b1ea263c607cbe22dfeefd8bdbe5856",
+  "source_and_tests_unchanged": true,
+  "baseline_gate_passed": false,
+  "indexed_callable_count": 502,
+  "proposed_count": 8,
+  "accepted_count": 7,
+  "rejected_count": 1,
+  "selected_count": 5,
+  "requested_count": 5,
+  "distinct_selected_families": 5,
+  "distinct_selected_modules": 5,
+  "status": "DRAFT_CANDIDATES_ONLY",
+  "upstream_novelty_verified": false,
+  "harbor_validated": false,
+  "generation_ready": false,
+  "blockers": [
+    "Behavioral and current-upstream novelty require independent verification.",
+    "No feature tests, patches or Harbor validation yet.",
+    "Clean matching Git baseline not established."
+  ]
+}

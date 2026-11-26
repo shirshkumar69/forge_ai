@@ -1,0 +1,46 @@
+test_deterministic_rank (test_discovery.DiscoveryTests.test_deterministic_rank) ... ok
+test_diversity_penalty (test_discovery.DiscoveryTests.test_diversity_penalty) ... ok
+test_draft_gate_and_evidence (test_discovery.DiscoveryTests.test_draft_gate_and_evidence) ... ok
+test_existing_identifier_rejected (test_discovery.DiscoveryTests.test_existing_identifier_rejected) ... ok
+test_grounded_rules (test_discovery.DiscoveryTests.test_grounded_rules) ... ok
+test_invalid_and_duplicate (test_discovery.DiscoveryTests.test_invalid_and_duplicate) ... ok
+test_model_missing_credentials (test_discovery.DiscoveryTests.test_model_missing_credentials) ... ok
+test_model_response_mock (test_discovery.DiscoveryTests.test_model_response_mock) ... ok
+test_refuse_nonempty_output (test_discovery.DiscoveryTests.test_refuse_nonempty_output) ... ok
+test_refuse_source_output (test_discovery.DiscoveryTests.test_refuse_source_output) ... ok
+test_archive_commit (test_intake.IntakeTests.test_archive_commit) ... ok
+test_archive_traversal_rejected (test_intake.IntakeTests.test_archive_traversal_rejected) ... ok
+test_inventory_manifest (test_intake.IntakeTests.test_inventory_manifest) ... ok
+test_junit (test_intake.IntakeTests.test_junit) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.019s
+
+OK
+{
+  "schema_version": 1,
+  "mode": "rules",
+  "model": null,
+  "base_commit_candidate": null,
+  "archive_sha256": null,
+  "source_manifest_sha256": "b15d9dd8f10931eb95c18d5cea976042cce4110572a8d4b911f7ebe4bfadf41a",
+  "source_and_tests_unchanged": true,
+  "baseline_gate_passed": false,
+  "indexed_callable_count": 2,
+  "proposed_count": 2,
+  "accepted_count": 2,
+  "rejected_count": 0,
+  "selected_count": 2,
+  "requested_count": 5,
+  "distinct_selected_families": 2,
+  "distinct_selected_modules": 1,
+  "status": "DRAFT_CANDIDATES_ONLY",
+  "upstream_novelty_verified": false,
+  "harbor_validated": false,
+  "generation_ready": false,
+  "blockers": [
+    "Behavioral and current-upstream novelty require independent verification.",
+    "No feature tests, patches or Harbor validation yet.",
+    "Clean matching Git baseline not established."
+  ]
+}

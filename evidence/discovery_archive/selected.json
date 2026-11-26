@@ -1,0 +1,181 @@
+[
+  {
+    "anchor": "src/click/shell_completion.py:ShellComplete.get_completions",
+    "behavior": "Provide an optional maximum number of results; preserve order, support zero, reject negative limits and keep unlimited behavior by default.",
+    "evidence": {
+      "arguments": [
+        "self",
+        "args",
+        "incomplete"
+      ],
+      "end_line": 365,
+      "excerpt": "    def get_completions(\n        self, args: list[str], incomplete: str\n    ) -> list[CompletionItem[str]]:\n        \"\"\"Determine the context and last complete command or parameter\n        from the complete args. Call that object's ``shell_complete``\n        method to get the completions for the incomplete value.\n\n        :param args: List of complete args before the incomplete value.\n        :param incomplete: Value being completed. May be empty.\n        \"\"\"\n        ctx = _resolve_context(self.cli, self.ctx_args, self.prog_name, args)\n        obj, incomplete = _resolve_incomplete(ctx, args, incomplete)\n        return obj.shell_complete(ctx, incomplete)",
+      "file_sha256": "c5fcba42d9c50bf90367b21a7a80c32fb43f6dda55d0847c7e357b4c95f4e71a",
+      "line": 353,
+      "path": "src/click/shell_completion.py",
+      "signature": "self, args: list[str], incomplete: str",
+      "symbol": "ShellComplete.get_completions"
+    },
+    "family": "completion",
+    "id": "6925dd94c5b3a760",
+    "identifier": "completion_limit",
+    "local_identifier_hits": 0,
+    "novelty_status": "LOCAL_LEXICAL_SCREEN_ONLY",
+    "origin": "rule_operator",
+    "score": 95,
+    "score_components": {
+      "anchor_verified": 30,
+      "behavior_specificity": 10,
+      "default_behavior_mentioned": 15,
+      "identifier_absent_locally": 25,
+      "negative_case_mentioned": 15
+    },
+    "title": "Bound completion suggestions",
+    "validation_status": "UNVALIDATED"
+  },
+  {
+    "anchor": "src/click/testing.py:CliRunner.invoke",
+    "behavior": "Accept an optional set of acceptable exit codes; raise a diagnostic assertion for other results while retaining current behavior when omitted.",
+    "evidence": {
+      "arguments": [
+        "self",
+        "cli",
+        "args",
+        "input",
+        "env",
+        "catch_exceptions",
+        "color",
+        "context_settings"
+      ],
+      "end_line": 782,
+      "excerpt": "    def invoke(\n        self,\n        cli: Command,\n        args: str | cabc.Sequence[str] | None = None,\n        input: str | bytes | t.IO[t.Any] | None = None,\n        env: cabc.Mapping[str, str | None] | None = None,\n        catch_exceptions: bool | None = None,\n        color: bool = False,\n        context_settings: cabc.Mapping[str, t.Any] | None = None,\n        **extra: t.Any,\n    ) -> Result:\n        \"\"\"Invokes a command in an isolated environment.  The arguments are\n        forwarded directly to the command line script, the `extra` keyword\n        arguments are passed to the :meth:`~clickpkg.Command.main` function of\n        the command.\n\n        This returns a :class:`Result` object.\n\n        :param cli: the command to invoke\n        :param args: the arguments to invoke. It may be given as an iterable\n                     or a string. When given as string it will be interpreted\n                     as a Unix shell command. More details at\n                     :func:`shlex.split`.\n        :param input: the input data for `sys.stdin`.\n        :param env: the environment overrides.\n        :param catch_exceptions: Whether to catch any other exceptions than\n                                 ``SystemExit``. If :data:`None`, the value\n                                 from :class:`CliRunner` is used.\n        :param extra: the keyword arguments to pass to :meth:`main`.\n        :param color: whether the output should contain color codes. The\n                      application can still override this explicitly.\n        :param context_settings: settings to pass to the\n            :class:`~click.Context` of the command. They take precedence\n            over the ``context_settings`` of the command. Unlike ``extra``,\n            they can hold a setting named like a parameter of this method,",
+      "file_sha256": "e95823823bf2aa65739c2b064778c2893608eaec46080fcd7b7787adf9489b37",
+      "line": 625,
+      "path": "src/click/testing.py",
+      "signature": "self, cli: Command, args: str | cabc.Sequence[str] | None=None, input: str | bytes | t.IO[t.Any] | None=None, env: cabc.Mapping[str, str | None] | None=None, catch_exceptions: bool | None=None, color: bool=False, context_settings: cabc.Mapping[str, t.Any] | None=None, **extra: t.Any",
+      "symbol": "CliRunner.invoke"
+    },
+    "family": "testing",
+    "id": "6f1638abecd117e9",
+    "identifier": "expected_exit_codes",
+    "local_identifier_hits": 0,
+    "novelty_status": "LOCAL_LEXICAL_SCREEN_ONLY",
+    "origin": "rule_operator",
+    "score": 95,
+    "score_components": {
+      "anchor_verified": 30,
+      "behavior_specificity": 10,
+      "default_behavior_mentioned": 15,
+      "identifier_absent_locally": 25,
+      "negative_case_mentioned": 15
+    },
+    "title": "Assert acceptable exit codes in CLI tests",
+    "validation_status": "UNVALIDATED"
+  },
+  {
+    "anchor": "src/click/termui.py:confirm",
+    "behavior": "Accept explicit affirmative and negative tokens; reject overlapping sets; maintain existing defaults and retry behavior for invalid input.",
+    "evidence": {
+      "arguments": [
+        "text",
+        "default",
+        "abort",
+        "prompt_suffix",
+        "show_default",
+        "err"
+      ],
+      "end_line": 345,
+      "excerpt": "def confirm(\n    text: str,\n    default: bool | None = False,\n    abort: bool = False,\n    prompt_suffix: str = \": \",\n    show_default: bool = True,\n    err: bool = False,\n) -> bool:\n    \"\"\"Prompts for confirmation (yes/no question).\n\n    If the user aborts the input by sending a interrupt signal this\n    function will catch it and raise a :exc:`Abort` exception.\n\n    :param text: the question to ask.\n    :param default: The default value to use when no input is given. If\n        ``None``, repeat until input is given.\n    :param abort: if this is set to `True` a negative answer aborts the\n                  exception by raising :exc:`Abort`.\n    :param prompt_suffix: a suffix that should be added to the prompt.\n    :param show_default: shows or hides the default value in the prompt.\n    :param err: if set to true the file defaults to ``stderr`` instead of\n                ``stdout``, the same as with echo.\n\n    .. versionchanged:: 8.3.1\n        A space is no longer appended to the prompt.\n\n    .. versionchanged:: 8.0\n        Repeat until input is given if ``default`` is ``None``.\n\n    .. versionadded:: 4.0\n        Added the ``err`` parameter.\n    \"\"\"\n    prompt = _build_prompt(\n        text,\n        prompt_suffix,",
+      "file_sha256": "16f6546b36d647d191788fc912e32d93e8b64289517f004e6d9604f4896ad1ca",
+      "line": 289,
+      "path": "src/click/termui.py",
+      "signature": "text: str, default: bool | None=False, abort: bool=False, prompt_suffix: str=': ', show_default: bool=True, err: bool=False",
+      "symbol": "confirm"
+    },
+    "family": "interaction",
+    "id": "41573c5230d649cf",
+    "identifier": "yes_tokens",
+    "local_identifier_hits": 0,
+    "novelty_status": "LOCAL_LEXICAL_SCREEN_ONLY",
+    "origin": "rule_operator",
+    "score": 93,
+    "score_components": {
+      "anchor_verified": 30,
+      "behavior_specificity": 8,
+      "default_behavior_mentioned": 15,
+      "identifier_absent_locally": 25,
+      "negative_case_mentioned": 15
+    },
+    "title": "Configurable confirmation response vocabulary",
+    "validation_status": "UNVALIDATED"
+  },
+  {
+    "anchor": "src/click/types.py:DateTime.convert",
+    "behavior": "Apply an explicitly selected timezone policy to naive parsed values; preserve aware values; reject invalid policy values.",
+    "evidence": {
+      "arguments": [
+        "self",
+        "value",
+        "param",
+        "ctx"
+      ],
+      "end_line": 569,
+      "excerpt": "    def convert(\n        self, value: t.Any, param: Parameter | None, ctx: Context | None\n    ) -> datetime:\n        if isinstance(value, datetime):\n            return value\n\n        for format in self.formats:\n            converted = self._try_to_convert_date(value, format)\n\n            if converted is not None:\n                return converted\n\n        formats_str = \", \".join(map(repr, self.formats))\n        self.fail(\n            ngettext(\n                \"{value!r} does not match the format {format}.\",\n                \"{value!r} does not match the formats {formats}.\",\n                len(self.formats),\n            ).format(value=value, format=formats_str, formats=formats_str),\n            param,\n            ctx,\n        )",
+      "file_sha256": "896fe567765a5e978ee0930513049c8b6d008b67a87ac0e53f656f8b560ed434",
+      "line": 548,
+      "path": "src/click/types.py",
+      "signature": "self, value: t.Any, param: Parameter | None, ctx: Context | None",
+      "symbol": "DateTime.convert"
+    },
+    "family": "conversion",
+    "id": "49eab70fe82f4c44",
+    "identifier": "timezone_policy",
+    "local_identifier_hits": 0,
+    "novelty_status": "LOCAL_LEXICAL_SCREEN_ONLY",
+    "origin": "rule_operator",
+    "score": 92,
+    "score_components": {
+      "anchor_verified": 30,
+      "behavior_specificity": 7,
+      "default_behavior_mentioned": 15,
+      "identifier_absent_locally": 25,
+      "negative_case_mentioned": 15
+    },
+    "title": "Opt-in timezone handling for parsed dates",
+    "validation_status": "UNVALIDATED"
+  },
+  {
+    "anchor": "src/click/core.py:Group.resolve_command",
+    "behavior": "Resolve aliases to canonical registered commands; reject collisions and unknown targets; preserve ordinary dispatch.",
+    "evidence": {
+      "arguments": [
+        "self",
+        "ctx",
+        "args"
+      ],
+      "end_line": 2135,
+      "excerpt": "    def resolve_command(\n        self, ctx: Context, args: list[str]\n    ) -> tuple[str | None, Command | None, list[str]]:\n        cmd_name = make_str(args[0])\n\n        # Get the command\n        cmd = self.get_command(ctx, cmd_name)\n\n        # If we can't find the command but there is a normalization\n        # function available, we try with that one.\n        if cmd is None and ctx.token_normalize_func is not None:\n            cmd_name = ctx.token_normalize_func(cmd_name)\n            cmd = self.get_command(ctx, cmd_name)\n\n        # If we don't find the command we want to show an error message\n        # to the user that it was not provided.  However, there is\n        # something else we should do: if the first argument looks like\n        # an option we want to kick off parsing again for arguments to\n        # resolve things like --help which now should go to the main\n        # place.\n        if cmd is None and not ctx.resilient_parsing:\n            if _split_opt(cmd_name)[0]:\n                self.parse_args(ctx, args)\n            raise NoSuchCommand(cmd_name, possibilities=self.commands, ctx=ctx)\n        return cmd_name if cmd else None, cmd, args[1:]",
+      "file_sha256": "cce257121e530d9fea502f0f4b0a7b7e2ebbf2294fab8d97eaa253d9d5672d77",
+      "line": 2111,
+      "path": "src/click/core.py",
+      "signature": "self, ctx: Context, args: list[str]",
+      "symbol": "Group.resolve_command"
+    },
+    "family": "dispatch",
+    "id": "f824b1fb0a40b3e2",
+    "identifier": "command_aliases",
+    "local_identifier_hits": 0,
+    "novelty_status": "LOCAL_LEXICAL_SCREEN_ONLY",
+    "origin": "rule_operator",
+    "score": 92,
+    "score_components": {
+      "anchor_verified": 30,
+      "behavior_specificity": 7,
+      "default_behavior_mentioned": 15,
+      "identifier_absent_locally": 25,
+      "negative_case_mentioned": 15
+    },
+    "title": "Support explicit command aliases",
+    "validation_status": "UNVALIDATED"
+  }
+]

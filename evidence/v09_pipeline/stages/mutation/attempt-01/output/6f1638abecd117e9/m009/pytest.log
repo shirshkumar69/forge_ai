@@ -1,0 +1,13 @@
+...F....                                                                 [100%]
+=================================== FAILURES ===================================
+_____________________________ test_accept[5-None] ______________________________
+/mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py:13: in test_accept
+    result=CliRunner().invoke(cli,[str(code)],expected_exit_codes=allowed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:689: in invoke
+    allowed = (tuple(expected_exit_codes))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not iterable
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v09/FORGE_AI_v0.9/evidence/v09_pipeline/stages/packaging/attempt-01/output/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[5-None] - TypeError: 'NoneType' object is not iterable
+1 failed, 7 passed in 0.11s

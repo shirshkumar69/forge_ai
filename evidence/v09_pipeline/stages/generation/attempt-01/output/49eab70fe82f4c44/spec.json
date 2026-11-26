@@ -1,0 +1,18 @@
+{
+  "anchor": "src/click/types.py:DateTime.convert",
+  "constraints": [
+    "Keep existing source behavior by default.",
+    "Do not modify existing tests, dependencies or grader.",
+    "No network or credentials required."
+  ],
+  "family": "conversion",
+  "id": "49eab70fe82f4c44",
+  "identifier": "timezone_policy",
+  "path": "src/click/types.py",
+  "requirements": [
+    "Add keyword-only timezone_policy with values preserve (default), utc, or reject_naive; reject any other value with ValueError at construction.",
+    "Apply the policy both to parsed strings and datetime objects. Preserve keeps values as before; utc attaches UTC to naive values without changing wall time; reject_naive raises BadParameter for naive values. Values with a non-None utcoffset retain their existing timezone in every mode.",
+    "Keep the configured formats, parsing order and invalid-format errors unchanged."
+  ],
+  "title": "Opt-in timezone handling for parsed dates"
+}

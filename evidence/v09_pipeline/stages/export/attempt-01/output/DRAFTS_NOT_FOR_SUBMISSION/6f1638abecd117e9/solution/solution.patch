@@ -1,0 +1,31 @@
+--- a/src/click/testing.py
++++ b/src/click/testing.py
+@@ -631,6 +631,8 @@
+         catch_exceptions: bool | None = None,
+         color: bool = False,
+         context_settings: cabc.Mapping[str, t.Any] | None = None,
++        *,
++        expected_exit_codes: cabc.Iterable[int] | None = None,
+         **extra: t.Any,
+     ) -> Result:
+         """Invokes a command in an isolated environment.  The arguments are
+@@ -684,6 +686,9 @@
+             The result object has the ``exc_info`` attribute with the
+             traceback if available.
+         """
++        allowed = None if expected_exit_codes is None else tuple(expected_exit_codes)
++        if allowed is not None and (not allowed or any(type(code) is not int for code in allowed)):
++            raise ValueError("expected_exit_codes must contain integers")
+         exc_info = None
+         if catch_exceptions is None:
+             catch_exceptions = self.catch_exceptions
+@@ -770,6 +775,9 @@
+                 stderr = outstreams[1].getvalue()
+                 output = outstreams[2].getvalue()
+ 
++        if allowed is not None and exit_code not in allowed:
++            raise AssertionError(f"Exit code {exit_code} not in {sorted(set(allowed))}")
++
+         return Result(
+             runner=self,
+             stdout_bytes=stdout,

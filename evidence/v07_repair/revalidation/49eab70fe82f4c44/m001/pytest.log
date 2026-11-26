@@ -1,0 +1,43 @@
+...FFF.                                                                  [100%]
+=================================== FAILURES ===================================
+_______________________________ test_aware[utc] ________________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+E   AssertionError: assert datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc) is datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=18000)))
+E    +  where datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc) = convert(datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=18000))), None, None)
+E    +    where convert = DateTime.convert
+E    +      where DateTime = <class 'click.types.DateTime'>(timezone_policy='utc')
+E    +        where <class 'click.types.DateTime'> = click.DateTime
+___________________________ test_aware[reject_naive] ___________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:563: in convert
+    return apply_policy(value)
+           ^^^^^^^^^^^^^^^^^^^
+src/click/types.py:560: in apply_policy
+    self.fail("Timezone information is required.", param, ctx)
+src/click/types.py:223: in fail
+    raise BadParameter(message, ctx=ctx, param=param)
+E   click.exceptions.BadParameter: Timezone information is required.
+___________________________ test_reject_and_preserve ___________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py:17: in test_reject_and_preserve
+    assert click.DateTime(timezone_policy="preserve").convert("2025-03-01",None,None).tzinfo is None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:569: in convert
+    return apply_policy(converted)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:560: in apply_policy
+    self.fail("Timezone information is required.", param, ctx)
+src/click/types.py:223: in fail
+    raise BadParameter(message, ctx=ctx, param=param)
+E   click.exceptions.BadParameter: Timezone information is required.
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py::test_aware[utc] - AssertionError: assert datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc) is datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=18000)))
+ +  where datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone.utc) = convert(datetime.datetime(2025, 3, 1, 0, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=18000))), None, None)
+ +    where convert = DateTime.convert
+ +      where DateTime = <class 'click.types.DateTime'>(timezone_policy='utc')
+ +        where <class 'click.types.DateTime'> = click.DateTime
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py::test_aware[reject_naive] - click.exceptions.BadParameter: Timezone information is required.
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py::test_reject_and_preserve - click.exceptions.BadParameter: Timezone information is required.
+3 failed, 4 passed in 0.16s

@@ -1,0 +1,19 @@
+...FF...                                                                 [100%]
+=================================== FAILURES ===================================
+_____________________________ test_accept[5-None] ______________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py:13: in test_accept
+    result=CliRunner().invoke(cli,[str(code)],expected_exit_codes=allowed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/testing.py:778: in invoke
+    if (allowed is None) and exit_code not in allowed:
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: argument of type 'NoneType' is not iterable
+_________________________________ test_reject __________________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py:19: in test_reject
+    with pytest.raises(AssertionError) as exc:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'AssertionError'>
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py::test_accept[5-None] - TypeError: argument of type 'NoneType' is not iterable
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/6f1638abecd117e9/tests/test_feature.py::test_reject - Failed: DID NOT RAISE <class 'AssertionError'>
+2 failed, 6 passed in 0.08s

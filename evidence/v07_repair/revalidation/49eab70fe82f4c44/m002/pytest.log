@@ -1,0 +1,58 @@
+FFFFFFF                                                                  [100%]
+=================================== FAILURES ===================================
+_____________________________ test_utc[2025-03-01] _____________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py:7: in test_utc
+    assert click.DateTime(timezone_policy="utc").convert(value,None,None)==datetime(2025,3,1,tzinfo=timezone.utc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:532: in __init__
+    raise ValueError("Unknown timezone_policy")
+E   ValueError: Unknown timezone_policy
+_______________________________ test_utc[value1] _______________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py:7: in test_utc
+    assert click.DateTime(timezone_policy="utc").convert(value,None,None)==datetime(2025,3,1,tzinfo=timezone.utc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:532: in __init__
+    raise ValueError("Unknown timezone_policy")
+E   ValueError: Unknown timezone_policy
+_____________________________ test_aware[preserve] _____________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:532: in __init__
+    raise ValueError("Unknown timezone_policy")
+E   ValueError: Unknown timezone_policy
+_______________________________ test_aware[utc] ________________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:532: in __init__
+    raise ValueError("Unknown timezone_policy")
+E   ValueError: Unknown timezone_policy
+___________________________ test_aware[reject_naive] ___________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py:12: in test_aware
+    assert click.DateTime(timezone_policy=policy).convert(aware,None,None) is aware
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:532: in __init__
+    raise ValueError("Unknown timezone_policy")
+E   ValueError: Unknown timezone_policy
+___________________________ test_reject_and_preserve ___________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py:17: in test_reject_and_preserve
+    assert click.DateTime(timezone_policy="preserve").convert("2025-03-01",None,None).tzinfo is None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/types.py:532: in __init__
+    raise ValueError("Unknown timezone_policy")
+E   ValueError: Unknown timezone_policy
+_________________________________ test_invalid _________________________________
+/mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py:22: in test_invalid
+    with pytest.raises(ValueError): click.DateTime(timezone_policy="local")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE <class 'ValueError'>
+=========================== short test summary info ============================
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py::test_utc[2025-03-01] - ValueError: Unknown timezone_policy
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py::test_utc[value1] - ValueError: Unknown timezone_policy
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py::test_aware[preserve] - ValueError: Unknown timezone_policy
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py::test_aware[utc] - ValueError: Unknown timezone_policy
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py::test_aware[reject_naive] - ValueError: Unknown timezone_policy
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py::test_reject_and_preserve - ValueError: Unknown timezone_policy
+FAILED ../../../mnt/data/forge_v07/FORGE_AI_v0.7/evidence/v07_repair/packages/tasks/49eab70fe82f4c44/tests/test_feature.py::test_invalid - Failed: DID NOT RAISE <class 'ValueError'>
+7 failed in 0.28s

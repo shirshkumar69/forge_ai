@@ -1,0 +1,11 @@
+--- a/src/click/testing.py
++++ b/src/click/testing.py
+@@ -687,7 +687,7 @@
+             traceback if available.
+         """
+         allowed = None if expected_exit_codes is None else tuple(expected_exit_codes)
+-        if allowed is not None and (not allowed or any(type(code) is not int for code in allowed)):
++        if (not allowed or any(type(code) is not int for code in allowed)):
+             raise ValueError("expected_exit_codes must contain integers")
+         exc_info = None
+         if catch_exceptions is None:
